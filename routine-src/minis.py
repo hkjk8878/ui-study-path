@@ -553,7 +553,7 @@ def baseline_sheet():
     def tabs(on):
         return ('<div style="display:flex;gap:4px;padding:4px 8px;background:#F3F4F6;border-top:1px solid #E5E7EB;font-size:11px">'
                 + ''.join(f'<span style="padding:1px 6px;border-radius:4px;{"background:#fff;font-weight:700;color:#047857" if t == on else "color:#6B7280"}">{E(t)}</span>'
-                          for t in ('정의', '내 일(매일)', '관찰(12/3)')) + '</div>')
+                          for t in ('정의', '내 일(매일)', '관찰(올리기)', '관찰(동료)')) + '</div>')
     def grid(cols, rows):
         h = ''.join(f'<span style="font-weight:700;color:{SUB}">{E(c)}</span>' for c in cols)
         r = ''.join(''.join(f'<span>{E(v)}</span>' for v in row) for row in rows)
@@ -563,7 +563,7 @@ def baseline_sheet():
     b = grid(['시각', '한 일(단계)', '도구', '바뀜', '멈춤 · 물음'],
              [['○:○', '중심업무 열기', '중심업무', '', ''], ['○:○', '시험 앱 열기', '시험 앱', '○', ''], ['합계', '단계 ○', '', '○번', '']])
     return (win('스프레드시트 — 내 일(매일) 탭', a + tabs('내 일(매일)'), '앱 기입표')
-            + win('스프레드시트 — 관찰(12/3) 탭', b + tabs('관찰(12/3)'), '앱 기입표')
+            + win('스프레드시트 — 관찰(올리기) 탭', b + tabs('관찰(올리기)'), '앱 기입표')
             + caption('○ 칸은 내가 잰 숫자를 넣는 자리다. 그림은 칸 일부만 줄여 그렸다 — 칸 이름은 카드 ② · ④대로. 정의 탭에는 1로 세는 기준이 들어간다'))
 
 # ───────────── 11/30 22:00 키패드 레이어 구조
@@ -576,3 +576,21 @@ def keypad_layers():
     pad = ''.join(f'<span style="display:grid;place-items:center;height:22px">{E(k)}</span>' for k in '1 2 3 4 5 6 7 8 9 · 0 ←'.split())
     look = (f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:8px 30px;border-top:1px solid {LINE};font-size:13px;font-weight:700">{pad}</div>')
     return win('레이어 패널 — 키패드 다 만든 구조와 모양', lay + look, '레이어 패널')
+
+# ───────────── 12/1 10:10 HTA 예시 (FigJam 스티키로 그린 모습)
+@mini('hta_example')
+def hta_example():
+    def st(t, n='', red=False, bg='#FEF3C7'):
+        bd = '2px solid #DC2626' if red else '1px solid #E5E7EB'
+        return (f'<div style="background:{bg};border:{bd};border-radius:4px;padding:4px 5px;font-size:10.5px;line-height:1.3;min-height:44px">'
+                f'{E(t)}' + (f'<div style="color:{SUB};font-size:10px">{E(n)}</div>' if n else '') + '</div>')
+    goal = (f'<div style="display:flex;justify-content:center;padding:8px 8px 0">'
+            f'<div style="background:#DBEAFE;border:1px solid #93C5FD;border-radius:4px;padding:4px 10px;font-size:12px;font-weight:700">목표: 시험 정보 전하기</div></div>'
+            f'<div style="text-align:center;color:{SUB};font-size:11px;line-height:1">│</div>')
+    steps = (f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:0 8px 8px">'
+             + st('1 중심업무에 범위 적기', 'P1-03')
+             + st('2 답안지 폰으로 찍기', 'P1-06')
+             + st('3 PC로 옮겨 앱에 올리기', 'P1-07 · 예상과 다름', red=True)
+             + st('4 안 올린 날: 중심업무만', 'P1-09') + '</div>')
+    return (win('예시 — FigJam CASE01 조사 › P1 HTA', goal + steps, '캔버스')
+            + caption('파란 = 목표, 노랑 = 실제 단계(아래 작은 글자 = 근거 카드). 빨간 테두리 = 사례 노트 예상과 다른 곳. 내용은 지어낸 예시다'))
