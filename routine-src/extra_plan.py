@@ -338,7 +338,8 @@ def apply(weeks):
     week5(weeks)   # 11/29 밤 점검: mon_prep 뒤로(앞에 두면 mon_prep이 새 10:10 블록을 옛 글로 덮었다)
     week5b(weeks)
     week5c(weeks)  # 11/30 18:25 사용자 수정 요청 문서: 블록을 시트에 맞춤
-    week5d(weeks)  # 11/30 밤 점검: 12/1 · 12/2 블록 다듬기
+    week5d(weeks)  # 11/30 20:24 P1 미룸: P1 12/1 · P2 12/2 · 관찰 12/3
+    week5n(weeks)  # 11/30 밤 점검(자동): 정리 · 카드 · HTA · 가설 블록 다듬기 — 미룬 날짜에 맞춤
     # (week5b) 11/30 16시: 사용자 시트 일정(P1 화 · P2 수 · 관찰 목)에 맞춤
     # --- 저녁 · 주말 추가 블록 ---
     ev = evening_plan()
@@ -1343,10 +1344,53 @@ def week5c(weeks):
                 b.no_out = True
 
 
-# --- 11/30 밤 점검: 12/1 · 12/2 블록 ---
 def week5d(weeks):
+    # 11/30 20:24 사용자: P1이 바빠 11/30 → 12/1. P2 12/2 · 관찰 12/3 · 후속 12/4 (시트 세션 일정과 같게)
+    days = {x: _day(weeks, x) for x in ('2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03')}
+    for b in days['2026-11-30'].blocks:   # 오늘 블록 수 · 순서는 그대로 둔다(기록 id 보호)
+        if b.t[:5] == '17:00':
+            b.title = '근무 중 · P1 인터뷰 → 12/1로 미룸'
+            b.steps = ('P1 선생님이 바빠 내일(12/1) 13:30 블록으로 옮겼다. 오늘은 할 것 없음.',
+                       f'{SHEET} 세션 일정 탭: P1 날짜 12/1 · 상태 ‘잠정’(Claude가 고쳐 둠).')
+            b.out = '없음'; b.chk = '세션 일정 탭 P1 날짜가 12/1인가.'
+    def setmorning(date, blocks, sess):
+        d = days[date]
+        keep = [b for b in d.blocks if b.t[:2] == '22']
+        d.blocks = list(blocks) + ([sess] if sess else []) + keep
+    p = prep_blocks('2026-12-01')
+    for b in p:
+        b.steps = tuple(s.replace('11/27부터 기억 · 메모로 적을 수 있는 날을 채운다', '11/27부터 아직 빈 날을 기억 · 메모로 채운다') for s in b.steps)
+    rp = [('질문 8개를 그대로 읽기 → 내 말투로 바꾸고 싶은 곳은 ‘질문 수정 기록’ 탭에 한 줄', '탭 맨 위 ‘순서’대로 시작 1 · 2 → 질문 1~8 → 올리는 모습 → 마무리 문장을 처음부터 끝까지 소리 내어 두 번 ¶ 질문은 고치지 않는다(v2 확정)'),
+          ('질문 8개를 소리 내어 두 번 읽고, 이어서 묻기를 연습한다.', '맨 위 순서 · 문장 · 질문을 소리 내어 연습하고, 이어서 묻기를 준비한다.'),
+          ('퇴근 전 1분에 한 줄 적는 알림을 휴대폰에 맞춘다 ¶ 사례 노트 5장에 “측정 시작 11/27” 한 줄', '어제 알림을 안 맞췄으면 퇴근 전 1분 알림 ¶ 폰에서 관찰 탭 · 과업 측정 탭을 열어 오늘 쓸 칸 위치를 확인'),
+          ('이 그림이 목요일 관찰과 비교할 기준', '이 그림이 P1 · P2 이야기와 목요일 관찰을 비교할 기준')]
+    for b in p:
+        for x, y in rp:
+            b.steps = tuple(s.replace(x, y) for s in b.steps)
+    setmorning('2026-12-01', p, interview_session('P1', '2026-12-01'))
+    setmorning('2026-12-02', [tidy('P1', '2026-12-02'), cards('P1', '2026-12-02', '08:30-10:00'), hta_block('2026-12-02')],
+               interview_session('P2', '2026-12-02'))
+    obs = [b for b in days['2026-12-03'].blocks if b.title.startswith('근무 중')][0]
+    setmorning('2026-12-03', [tidy('P2', '2026-12-03'), cards('P2', '2026-12-03', '08:30-10:00', 'P1과 반대로 말한 카드는 테두리를 빨갛게.'), hyp_block('2026-12-03')], obs)
+    for x in ('2026-12-02', '2026-12-03'):
+        for b in days[x].blocks:
+            b.steps = tuple(s.replace(' 정리 표 한 줄을', ' 기록의 사실 하나를').replace('정리 표 줄 수와 카드 수를 맞춰 본다', '답 칸에서 빠진 사실이 없는지 본다').replace('이 표가', '이 칸이') for s in b.steps)
+            for c in ('P1', 'P2'):
+                b.steps = tuple(s.replace(f'{c} 기록의 사실 하나를', f'시트 인터뷰 기록 {c} 답 칸의 사실 하나를') for s in b.steps)
+    for d in days.values():
+        for b in d.blocks:
+            if b.title.startswith('근무 중') or b.title.endswith('기록 다듬기') or (d.date == '2026-12-01' and b.t[:5] in ('08:00', '09:00', '10:10')):
+                b.no_out = True
+    days['2026-11-30'].title = '관찰 준비와 기준선 (P1 인터뷰는 12/1로)'
+    days['2026-12-01'].title = '인터뷰 준비 + 근무 중 P1 인터뷰'
+    days['2026-12-02'].title = 'P1 정리 + 근무 중 P2 인터뷰'
+    days['2026-12-03'].title = 'P2 정리 + 근무 중 관찰'
+
+# --- 11/30 밤 점검: 12/1 · 12/2 블록 ---
+def week5n(weeks):
     d1 = _day(weeks, '2026-12-01'); d2 = _day(weeks, '2026-12-02'); d3 = _day(weeks, '2026-12-03')
-    for d, c in ((d1, 'P1'), (d2, 'P2')):
+    # 11/30 20:24 P1 미룸 뒤: P1 정리 12/2 · P2 정리 12/3 · P1 원문 AI 요약은 12/1 밤
+    for d, c in ((d1, 'P1'), (d2, 'P1'), (d3, 'P2')):
         for b in d.blocks:
             t = b.t[:5]
             if t == '08:00' and b.title.endswith('기록 다듬기'):
@@ -1379,5 +1423,3 @@ def week5d(weeks):
             if t == '22:00' and b.kind == 'AI':
                 b.steps = tuple(s.replace('① P1 인터뷰 원문의 줄마다 번호를 붙인다(1, 2, 3…)', '① 시트 인터뷰 기록 탭 P1 답 칸을 복사해 메모장에 붙이고 줄마다 번호(1, 2, 3…)')
                                  .replace('P1 · 학생A로 바꾼다 학원 이름도 지운다', 'P1 · 학생A로 바꾼다. 학원 이름 · 과목처럼 누군지 알 수 있는 말도 지운다') for s in b.steps)
-    for b in d3.blocks:
-        b.steps = tuple(s.replace('내 HTA와 P1 · P2 HTA(12/1 · 12/2)', '내 HTA와 P1 HTA(12/1) · P2 카드(12/2)').replace('P1 · P2 HTA와 나란히 둔다', 'P1 HTA(12/1)와 나란히 둔다') for s in b.steps)
