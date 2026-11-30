@@ -53,7 +53,7 @@ def minutes(b, weekend):
 
 def records(b):
     r = records_check(b) or {}
-    r['output'] = out_fields(b.kind, b.out, b.title, getattr(b, 'when', ''))
+    r['output'] = [] if getattr(b, 'no_out', False) else out_fields(b.kind, b.out, b.title, getattr(b, 'when', ''))  # no_out: 기록은 시트에(11/30)
     for t in getattr(b, 'extra_tables', ()):
         f = {'key': t['key'], 'label': t['t'], 'kind': 'table', 'columns': t['c'], 'example': t['ex'], 'rows': t['n'], 'tip': t['tip']}
         if t['fixed']: f['fixed'] = t['fixed']
