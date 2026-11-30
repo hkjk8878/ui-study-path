@@ -69,6 +69,7 @@ COMP_EN = {'계좌 카드 행': 'list-item', '키패드 버튼': 'keypad-button'
 
 def copy_block(n, app, screen, learn, comp, first=False, page=None):
     name, _ = APPS[app]
+    page_arg = page
     en = COMP_EN.get(comp, 'card')
     page = page or f'{n:02d} {name}-{screen}'
     rows = []
@@ -84,10 +85,21 @@ def copy_block(n, app, screen, learn, comp, first=False, page=None):
     ]
     if comp == '키패드 버튼':
         rows = rows[:3] + KEYPAD_ROWS(screen) + rows[5:]
+    struct = None
+    if comp == '상품 목록 행':   # 11/30 밤 점검: 공통 ③(한 방향으로만 묶기)대로 하면 사진과 글자 3줄이 한 줄로 쌓인다
+        rows = rows[:3] + LISTROW_ROWS(screen) + rows[5:]
+        struct = '만들 구조\n' + T(['Frame', 'Auto layout 방향', 'W', 'H', '안에 들어가는 것'],
+            [f'{screen}-기본', 'Vertical ↓', '390', '844', 'header · content · tab-bar'],
+            ['content (화면 가운데)', 'Vertical ↓ · Gap 0', 'Fill', 'Fill', 'list-item 4개'],
+            ['list-item (부품)', 'Horizontal → · 위쪽 정렬', 'Fill', 'Hug', 'leading(사진 사각형) · 글자 묶음 content'],
+            ['글자 묶음 content', 'Vertical ↓', 'Fill', 'Hug', 'title · description · price 글자'])
+    if not first and n >= 3 and page_arg is None:
+        rows = [['⓪', '파일 확인 (없을 때만)', '어디: Figma 홈(파일 목록 화면) ¶ 파일 UI 따라 만들기가 있으면 열고 ①로 ¶ 없으면: 오른쪽 위 + 버튼(또는 Create) → Design → 맨 위 가운데 파일 이름 Untitled 클릭 → UI 따라 만들기 → Enter (2분)']] + rows
     steps = [
         f'오늘 할 일: {name} ‘{screen}’ 화면을 똑같이 만든다 → 캡처 위에 50%로 겹쳐 본다 → 원본과 내 화면의 여백 · 간격 · 글자 크기를 비교한다.\n왜: 익히는 것 — {learn}. 연습용이라 포트폴리오에는 넣지 않는다.',
         ('새로 만드는 것: 파일 ‘UI 따라 만들기’, ' if first else '이미 있는 것: 파일 ‘UI 따라 만들기’(11/27에 만듦) · 새로 만드는 것: ') + f'페이지 {page}, 부품 {en}, 화면 Frame {screen}-기본',
         '그림:copy_canvas',
+    ] + ([struct] if struct else []) + [
         '순서표\n' + T(['순서', '만드는 것', '하는 일 (시간)'], *rows),
         '결과 기록\n' + MEASURE(),
         '막히면: 그 기능 이름만 유튜브에서 찾아 5~10분 영상 하나만 본다(예: “Figma auto layout 가로 스크롤”). 강의를 처음부터 다시 듣지 않는다.',
@@ -96,6 +108,15 @@ def copy_block(n, app, screen, learn, comp, first=False, page=None):
           out=f'{name} {screen} 따라 만든 화면, 재기 표', chk='겹쳐 봤을 때 여백 · 간격 · 글자 크기가 원본과 같은가. 다른 곳이 남았다면 왜 다른지 한 줄.')
     b.why = '잘 만든 실제 화면을 같은 값으로 다시 만들면 Figma 조작이 손에 붙고, 간격 · 글자 위계 같은 규칙이 몸에 들어온다. 연습용이며 포트폴리오에는 넣지 않는다.'
     return b
+
+# 11/30 밤 점검: 당근 목록 행은 사진(왼쪽) + 글자 3줄(오른쪽 세로)이라 두 단계로 묶는다
+def LISTROW_ROWS(screen):
+    return [
+      ['③-1', '글자 3줄 묶음', '어디: 캔버스 › 캡처 아래 빈 곳 ¶ T → 빈 곳 클릭 → 캡처 첫 상품 제목 입력 → Esc ¶ 같은 방법으로 글자 2개 더: 동네 · 올린 시간, 가격 ¶ 글자 크기: Typography 칸 → ②에서 맞춘 제목 · 본문 크기, 가격은 Bold ¶ 레이어 이름 더블클릭: 제목 → title · 동네 · 시간 → description · 가격 → price ¶ 세 글자 Shift+클릭 → Shift+A → Auto layout 칸 방향 → Vertical(↓) · Gap 칸 → 캡처에서 잰 줄 사이 ¶ 감싼 Frame 이름 더블클릭 → content → Enter ¶ 제목 · 동네 · 가격이 위에서부터 세로로 보이면 성공 (7분)'],
+      ['③-2', 'list-item 부품', '어디: 캔버스 › ③-1 왼쪽 ¶ R → 빈 곳 끌기 → W · H 칸 → 캡처 사진 한 변을 R로 잰 값 · Corner radius 칸 → 잰 모서리 ¶ 사각형 이름 더블클릭 → leading → Enter ¶ leading과 content Shift+클릭 → Shift+A → 방향 → Horizontal(→) · Gap 칸 → 사진 ↔ 글자 사이 잰 값 ¶ 정렬 상자(점 9개) 왼쪽 위 점 → 글자가 사진 위쪽에 맞춰진다 ¶ Padding 칸 위아래 → 캡처 행 위아래 여백 · W 칸 → 390 ¶ content 선택 → W 칸 ▾ → Fill container ¶ 감싼 Frame 이름 더블클릭 → list-item → Ctrl+Alt+K(Create component) ¶ 왼쪽에 사진 사각형, 오른쪽에 글자 3줄 · 레이어 패널 list-item 앞이 ◆이면 성공 (8분)'],
+      ['④-1', '화면 Frame · header', f'어디: 캔버스 › 캡처 오른쪽 ¶ F → 빈 곳 끌기 → 오른쪽 W 칸 390 · H 칸 844 ¶ Frame 이름 더블클릭 → {screen}-기본 → Enter → Shift+A → 방향 ↓(Vertical) · Gap 0 ¶ 맨 위 줄: T → 캡처 왼쪽 위 동네 이름 입력 → Esc → Shift+A → 감싼 Frame 이름 더블클릭 → header → W 칸 ▾ Fill container · Padding 칸 좌우 → ②에서 잰 좌우 여백 ¶ header를 Frame 안 맨 위로 끌어 파란 가로선에서 놓기 (5분)'],
+      ['④-2', 'content · tab-bar', '어디: 캔버스 · 왼쪽 Assets 탭(Alt+2) ¶ Assets에서 ◆ list-item을 header 아래 빈 곳에 4번 끌어 놓기 ¶ 4개 Shift+클릭 → Shift+A → 방향 Vertical(↓) · Gap 0 → 감싼 Frame 이름 더블클릭 → content ¶ content를 {screen}-기본 안 header 아래 파란 선에서 놓기 → W · H 칸 ▾ 둘 다 Fill container ¶ 왜: 가운데 content가 남는 높이를 다 차지해서 탭이 화면 맨 아래에 붙는다 ¶ 안의 list-item 4개 선택 → W 칸 ▾ → Fill container ¶ 아래 탭: T로 캡처 아래 탭 글자 5개 → 5개 Shift+클릭 → Shift+A → 방향 Horizontal(→) → 감싼 Frame 이름 더블클릭 → tab-bar → W Fill · Gap 칸 ▾ → Auto ¶ tab-bar를 content 아래 파란 선에서 놓기 ¶ 행 사이 얇은 구분선 · 글쓰기 떠 있는 버튼은 오늘 만들지 않는다 ¶ 위 동네 이름 → 상품 4줄 → 맨 아래 탭 5개 순서로 보이면 성공 (12분)'.format(screen=screen)],
+    ]
 
 # 11/28 밤 점검: 키패드는 3×4 판이라 공통 ③ · ④(세로로만 쌓기)를 그대로 따르면 숫자 12개가 한 줄로 쌓인다 → 이 회차만 바꾼다
 def KEYPAD_ROWS(screen):
@@ -317,6 +338,7 @@ def apply(weeks):
     week5(weeks)   # 11/29 밤 점검: mon_prep 뒤로(앞에 두면 mon_prep이 새 10:10 블록을 옛 글로 덮었다)
     week5b(weeks)
     week5c(weeks)  # 11/30 18:25 사용자 수정 요청 문서: 블록을 시트에 맞춤
+    week5d(weeks)  # 11/30 밤 점검: 12/1 · 12/2 블록 다듬기
     # (week5b) 11/30 16시: 사용자 시트 일정(P1 화 · P2 수 · 관찰 목)에 맞춤
     # --- 저녁 · 주말 추가 블록 ---
     ev = evening_plan()
@@ -1319,3 +1341,43 @@ def week5c(weeks):
             if (x == '2026-11-30' and b.t[:5] in ('08:00', '08:40', '10:10', '17:00')) or b.title.startswith('근무 중') or b.title.endswith('기록 다듬기') \
                or (x == '2026-12-03' and b.t[:5] in ('08:00', '09:00')):
                 b.no_out = True
+
+
+# --- 11/30 밤 점검: 12/1 · 12/2 블록 ---
+def week5d(weeks):
+    d1 = _day(weeks, '2026-12-01'); d2 = _day(weeks, '2026-12-02'); d3 = _day(weeks, '2026-12-03')
+    for d, c in ((d1, 'P1'), (d2, 'P2')):
+        for b in d.blocks:
+            t = b.t[:5]
+            if t == '08:00' and b.title.endswith('기록 다듬기'):
+                b.steps = tuple(s.replace('다듬는다. 새 표 · 새 탭은 만들지 않는다.', '다듬는다 → 한 말과 [내 생각]이 섞인 줄이 없는지 본다. 새 표 · 새 탭은 만들지 않는다.')
+                                 .replace('이 비었으면 관찰 탭을 보고 채운다', '이 비었으면 관찰 탭을 보고 채운다(올리는 모습을 12/3으로 미뤘으면 비워 둔다)') for s in b.steps)
+                b.steps = (b.steps[0], f'{c} 인터뷰를 아직 못 했으면: 이 블록과 08:30 카드는 인터뷰 다음 날 아침에 한다. 오늘은 기준선(매일) 탭 빈 날만 채운다.') + tuple(b.steps[1:])
+            if t == '08:30':
+                other = '중심업무에 적으면 끝난 줄 안다 “여기다 쓰면 다 된 줄 알았어요”'
+                new = other if c == 'P1' else '수업 끝나고 쉬는 시간에 폰으로 올린다 “쉬는 시간 말고는 못 해요”'
+                b.steps = tuple(s.replace('답 칸의 사실 하나를 스티키 카드 한 장으로 만든다(사실 하나만)', '답 칸과 관찰 탭 ' + c + ' 줄의 사실을 하나씩 스티키 카드 한 장에 옮긴다')
+                                 .replace('| 카드 만들기 |', '| 카드 만들기 (65분) |').replace('| 좋은 카드인지 |', '| 좋은 카드인지 (20분) |')
+                                 .replace(f'{c}-01 | 분홍 | ' + other, f'{c}-01 | 분홍 | ' + new)
+                                 .replace('P1과 반대로 말한 카드는 테두리를 빨갛게.', 'P1과 반대로 말한 카드는 번호 뒤에 ↔P1-03처럼 반대 카드 번호를 적는다(스티키에는 테두리 색 기능이 없다).')
+                                 .replace('어디: FigJam 파일 CASE01 조사 ¶', '어디: FigJam 파일 CASE01 조사 ¶ ' + ('빈 곳 왼쪽 위부터 ¶' if c == 'P1' else 'P1 카드 아래 빈 곳 ¶')) for s in b.steps)
+                b.steps = tuple(s for s in b.steps if not s.startswith('카드 예')) + ('카드 예 (지어낸 예시 · 그대로 쓰지 않는다)\n' + T(['번호', '색', '내용'], [f'{c}-01', '분홍', new]),)
+            if t == '10:10' and b.title.startswith('P1 실제 순서'):
+                b.why = '내가 예상한 순서(가설 2)와 P1의 실제 순서가 다른 곳이 문제의 위치다.'
+                b.steps = (
+                    '오늘 할 일: P1이 답안지를 올리는 순서를 HTA(목표 아래 단계를 나눈 그림)로 그린다 → 단계마다 근거 카드 번호가 있는지 확인한다 → 사례 노트 4장 가설 2의 예상 순서(답안지 찍기 → 앱 열기 → 업로드)와 다른 곳을 찾는다.\n'
+                    '왜: 내가 예상한 순서와 실제 순서가 다른 곳이 문제의 위치다. 사례 페이지 ‘지금 과정’ 그림의 재료가 된다.',
+                    '용어: HTA(계층적 과업 분석) = 맨 위에 목표, 그 아래 목표를 이루는 단계를 차례로 나눠 적는 그림 · 4가지 경우 = 사례 노트 2장 표(중심업무 · 시험 앱에 올렸나 ○✕). 위 자료(NN/g)는 12/4 08:00에 읽는다. 오늘은 아래 예시 그림만 본다.',
+                    '올리는 모습을 아직 못 봤으면(12/3으로 미룸): 인터뷰에서 말한 순서로만 그리고, 12/3 관찰 뒤 다른 곳을 표시한다.',
+                    '그림:hta_example',
+                    ST(['①', '그리기 (30분)', '어디: FigJam CASE01 조사 › 08:30 P1 카드 오른쪽 빈 곳 ¶ S → 빈 곳 클릭 → 맨 위에 목표 ‘시험 정보 전하기’ → Esc ¶ 그 아래 한 줄로 단계 스티키(왼쪽부터 순서대로) ¶ 선은 긋지 않아도 된다(위 = 목표, 아래 = 단계 위치로 충분) ¶ 단계 스티키 둘째 줄에 근거 카드 번호(P1-07 등) ¶ 목표 아래 단계가 왼쪽부터 순서대로 보이면 성공'],
+                       ['②', '비교 (20분)', '가설 2 예상 순서(찍기 → 앱 열기 → 업로드)와 다른 단계: 스티키 선택 → 색 동그라미 → 분홍 ¶ 4가지 경우(○○ · ○✕ · ✕○ · ✕✕) 중 P1이 말한 최근 날은 어디였는지 목표 스티키 옆에 한 줄']),
+                    '다른 곳\n' + T(['단계', '예상(가설 2)', '실제(카드)'], ['답안지 올리기', '찍어서 바로 앱에 올림', '폰으로 찍어 PC로 옮김 (P1-07)']))
+            if t == '10:10' and b.title.startswith('가설'):
+                b.steps = tuple(s.replace('| ① | 판정 |', '| ① | 판정 (35분) |').replace('| ② | 새 가설 |', '| ② | 새 가설 (15분) |')
+                                 .replace('가설마다 맞는 카드 · 반대 카드 번호를 적는다', '어디: FigJam CASE01 조사(P1 · P2 카드) → 앱 기입표 ¶ 가설마다 맞는 카드 · 반대 카드 번호를 적는다 ¶ 두 사람 모두 맞는 카드가 있고 반대 카드가 없으면 → 맞다 ¶ 반대 카드만 있으면 → 아니다 ¶ 한 사람뿐이거나 둘 다 있으면 → 아직 모름') for s in b.steps)
+            if t == '22:00' and b.kind == 'AI':
+                b.steps = tuple(s.replace('① P1 인터뷰 원문의 줄마다 번호를 붙인다(1, 2, 3…)', '① 시트 인터뷰 기록 탭 P1 답 칸을 복사해 메모장에 붙이고 줄마다 번호(1, 2, 3…)')
+                                 .replace('P1 · 학생A로 바꾼다 학원 이름도 지운다', 'P1 · 학생A로 바꾼다. 학원 이름 · 과목처럼 누군지 알 수 있는 말도 지운다') for s in b.steps)
+    for b in d3.blocks:
+        b.steps = tuple(s.replace('내 HTA와 P1 · P2 HTA(12/1 · 12/2)', '내 HTA와 P1 HTA(12/1) · P2 카드(12/2)').replace('P1 · P2 HTA와 나란히 둔다', 'P1 HTA(12/1)와 나란히 둔다') for s in b.steps)

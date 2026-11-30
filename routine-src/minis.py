@@ -581,7 +581,8 @@ def keypad_layers():
 @mini('hta_example')
 def hta_example():
     def st(t, n='', red=False, bg='#FEF3C7'):
-        bd = '2px solid #DC2626' if red else '1px solid #E5E7EB'
+        bd = '1px solid #E5E7EB'
+        if red: bg = '#FBCFE8'
         return (f'<div style="background:{bg};border:{bd};border-radius:4px;padding:4px 5px;font-size:10.5px;line-height:1.3;min-height:44px">'
                 f'{E(t)}' + (f'<div style="color:{SUB};font-size:10px">{E(n)}</div>' if n else '') + '</div>')
     goal = (f'<div style="display:flex;justify-content:center;padding:8px 8px 0">'
@@ -593,4 +594,4 @@ def hta_example():
              + st('3 PC로 옮겨 앱에 올리기', 'P1-07 · 예상과 다름', red=True)
              + st('4 안 올린 날: 중심업무만', 'P1-09') + '</div>')
     return (win('예시 — FigJam CASE01 조사 › P1 HTA', goal + steps, '캔버스')
-            + caption('파란 = 목표, 노랑 = 실제 단계(아래 작은 글자 = 근거 카드). 빨간 테두리 = 사례 노트 예상과 다른 곳. 내용은 지어낸 예시다'))
+            + caption('파란 = 목표, 노랑 = 실제 단계(아래 작은 글자 = 근거 카드). 분홍 = 가설 2 예상과 다른 곳(스티키 색만 바꾼다). 내용은 지어낸 예시다'))
