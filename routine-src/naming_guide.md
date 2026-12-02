@@ -200,6 +200,7 @@
 | annotation 안 · 명세 (11/25 추가) | `badge`(번호 동그라미) 안 `number` 글자 · `description` 글자 / 주석 묶음 `notes` / 명세 Frame `명세-할 일 추가` | 7장 속성 이름과 같게 · 화면 Frame 한국어 ‘화면-상태’ |
 | 문서 카드 | `button-guide` · `rule-table` · `rule-row` · `examples` · `do` · `dont` · `changelog` | 그 밖 규칙 |
 | 그 밖 | 무엇인지 + 하이픈: `add-bar` · `date-text` · `settings-list` | Figma 도움말 예시 형식 |
+| 화면 안 큰 사진 자리 (12/2 추가) | `product-image` (상품 사진 사각형 · UI 따라 만들기 당근 상품 상세 맨 위, 폭 Fill · 높이는 캡처에서 잰 값) | 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) |
 
 ---
 

@@ -93,11 +93,18 @@ def copy_block(n, app, screen, learn, comp, first=False, page=None):
             ['content (화면 가운데)', 'Vertical ↓ · Gap 0', 'Fill', 'Fill', 'list-item 4개'],
             ['list-item (부품)', 'Horizontal → · 위쪽 정렬', 'Fill', 'Hug', 'leading(사진 사각형) · 글자 묶음 content'],
             ['글자 묶음 content', 'Vertical ↓', 'Fill', 'Hug', 'title · description · price 글자'])
+    if comp == '아래 고정 바':   # 12/2 밤 점검: 공통 ③ · ④(세로로만 쌓기)대로 하면 바가 화면 아래에 붙지 않고, 버튼이 오른쪽 끝에 가지 않는다
+        rows = rows[:3] + BOTTOMBAR_ROWS(screen) + rows[5:]
+        struct = '만들 구조\n' + T(['Frame', 'Auto layout 방향', 'W', 'H', '안에 들어가는 것'],
+            [f'{screen}-기본', 'Vertical ↓ · Gap 0', '390', '844', 'product-image · content · bottom-bar'],
+            ['product-image (사각형)', '–', 'Fill', '캡처에서 잰 사진 높이', '사진 자리'],
+            ['content', 'Vertical ↓', 'Fill', 'Fill', '판매자 · 제목 · 설명 글자'],
+            ['bottom-bar (부품)', 'Horizontal → · 가운데 정렬', 'Fill', 'Hug', 'icon · price(W Fill) · button'])
     if not first and n >= 3 and page_arg is None:
         rows = [['⓪', '파일 확인 (없을 때만)', '어디: Figma 홈(파일 목록 화면) ¶ 파일 UI 따라 만들기가 있으면 열고 ①로 ¶ 없으면: 오른쪽 위 + 버튼(또는 Create) → Design → 맨 위 가운데 파일 이름 Untitled 클릭 → UI 따라 만들기 → Enter (2분)']] + rows
     steps = [
         f'오늘 할 일: {name} ‘{screen}’ 화면을 똑같이 만든다 → 캡처 위에 50%로 겹쳐 본다 → 원본과 내 화면의 여백 · 간격 · 글자 크기를 비교한다.\n왜: 익히는 것 — {learn}. 연습용이라 포트폴리오에는 넣지 않는다.',
-        ('새로 만드는 것: 파일 ‘UI 따라 만들기’, ' if first else '이미 있는 것: 파일 ‘UI 따라 만들기’(11/27에 만듦) · 새로 만드는 것: ') + f'페이지 {page}, 부품 {en}, 화면 Frame {screen}-기본',
+        ('새로 만드는 것: 파일 ‘UI 따라 만들기’, ' if first else '이미 있는 것: 파일 ‘UI 따라 만들기’(11/27에 만듦) · 새로 만드는 것: ') + f'페이지 {page}, 부품 {en}, 화면 Frame {screen}-기본' + (', 사진 자리 사각형 product-image' if comp == '아래 고정 바' else ''),
         '그림:copy_canvas',
     ] + ([struct] if struct else []) + [
         '순서표\n' + T(['순서', '만드는 것', '하는 일 (시간)'], *rows),
@@ -116,6 +123,15 @@ def LISTROW_ROWS(screen):
       ['③-2', 'list-item 부품', '어디: 캔버스 › ③-1 왼쪽 ¶ R → 빈 곳 끌기 → W · H 칸 → 캡처 사진 한 변을 R로 잰 값 · Corner radius 칸 → 잰 모서리 ¶ 사각형 이름 더블클릭 → leading → Enter ¶ leading과 content Shift+클릭 → Shift+A → 방향 → Horizontal(→) · Gap 칸 → 사진 ↔ 글자 사이 잰 값 ¶ 정렬 상자(점 9개) 왼쪽 위 점 → 글자가 사진 위쪽에 맞춰진다 ¶ Padding 칸 위아래 → 캡처 행 위아래 여백 · W 칸 → 390 ¶ content 선택 → W 칸 ▾ → Fill container ¶ 감싼 Frame 이름 더블클릭 → list-item → Ctrl+Alt+K(Create component) ¶ 왼쪽에 사진 사각형, 오른쪽에 글자 3줄 · 레이어 패널 list-item 앞이 ◆이면 성공 (8분)'],
       ['④-1', '화면 Frame · header', f'어디: 캔버스 › 캡처 오른쪽 ¶ F → 빈 곳 끌기 → 오른쪽 W 칸 390 · H 칸 844 ¶ Frame 이름 더블클릭 → {screen}-기본 → Enter → Shift+A → 방향 ↓(Vertical) · Gap 0 ¶ 맨 위 줄: T → 캡처 왼쪽 위 동네 이름 입력 → Esc → Shift+A → 감싼 Frame 이름 더블클릭 → header → W 칸 ▾ Fill container · Padding 칸 좌우 → ②에서 잰 좌우 여백 ¶ header를 Frame 안 맨 위로 끌어 파란 가로선에서 놓기 (5분)'],
       ['④-2', 'content · tab-bar', '어디: 캔버스 · 왼쪽 Assets 탭(Alt+2) ¶ Assets에서 ◆ list-item을 header 아래 빈 곳에 4번 끌어 놓기 ¶ 4개 Shift+클릭 → Shift+A → 방향 Vertical(↓) · Gap 0 → 감싼 Frame 이름 더블클릭 → content ¶ content를 {screen}-기본 안 header 아래 파란 선에서 놓기 → W · H 칸 ▾ 둘 다 Fill container ¶ 왜: 가운데 content가 남는 높이를 다 차지해서 탭이 화면 맨 아래에 붙는다 ¶ 안의 list-item 4개 선택 → W 칸 ▾ → Fill container ¶ 아래 탭: T로 캡처 아래 탭 글자 5개 → 5개 Shift+클릭 → Shift+A → 방향 Horizontal(→) → 감싼 Frame 이름 더블클릭 → tab-bar → W Fill · Gap 칸 ▾ → Auto ¶ tab-bar를 content 아래 파란 선에서 놓기 ¶ 행 사이 얇은 구분선 · 글쓰기 떠 있는 버튼은 오늘 만들지 않는다 ¶ 위 동네 이름 → 상품 4줄 → 맨 아래 탭 5개 순서로 보이면 성공 (12분)'.format(screen=screen)],
+    ]
+
+# 12/2 밤 점검: 당근 상품 상세 = 위 큰 사진 · 가운데 글자 · 맨 아래 고정 바(하트 · 가격 · 채팅하기)
+def BOTTOMBAR_ROWS(screen):
+    return [
+      ['③-1', '채팅하기 버튼', '어디: 캔버스 › 캡처 아래 빈 곳 ¶ T → 빈 곳 클릭 → 채팅하기 입력 → Esc ¶ 글자 선택한 채 Shift+A → 글자를 감싼 Frame이 생긴다 ¶ 감싼 Frame 이름 더블클릭 → button → Enter ¶ Fill 칸 + → I(스포이트) → 캡처 버튼 바탕색 클릭 ¶ 글자 레이어 선택 → Fill 칸 → I → 캡처 버튼 글자색 클릭 ¶ button 선택 → Padding 칸 → 캡처에서 잰 버튼 안쪽 여백 · Corner radius 칸 → 잰 모서리 ¶ 색이 칠해진 채팅하기 버튼이 보이면 성공 (5분)'],
+      ['③-2', 'bottom-bar 부품', '어디: 캔버스 › ③-1 버튼 왼쪽 ¶ O → Shift 누른 채 끌어 원 → W · H 칸 → 24 → 레이어 이름 더블클릭 → icon (하트 자리) ¶ T → 원과 버튼 사이 빈 곳 클릭 → 캡처의 가격 입력 → Esc → Typography 칸 굵기 → Bold → 레이어 이름 → price ¶ 왼쪽부터 원 · 가격 · 버튼 순서로 놓였는지 본다(Auto layout은 놓인 순서대로 묶는다) ¶ 셋 Shift+클릭 → Shift+A → Auto layout 칸 방향 → Horizontal(→) · Gap 칸 → 잰 간격 ¶ 정렬 상자(점 9개) 가운데 점 → 세 개가 세로 가운데로 맞춰진다 ¶ Padding 칸 → 캡처 바의 위아래 · 좌우 여백 · W 칸 → 390 ¶ price 선택 → W 칸 ▾ → Fill container ¶ 왜: price가 남는 폭을 다 차지해서 버튼이 오른쪽 끝에 붙는다 ¶ 감싼 Frame 이름 더블클릭 → bottom-bar → Ctrl+Alt+K(Create component) ¶ 왼쪽에 하트 자리 · 가격, 오른쪽 끝에 버튼 · 레이어 패널 bottom-bar 앞이 ◆이면 성공 (10분)'],
+      ['④-1', '화면 Frame · 사진 자리', f'어디: 캔버스 › 캡처 오른쪽 ¶ F → 빈 곳 끌기 → 오른쪽 W 칸 390 · H 칸 844 ¶ Frame 이름 더블클릭 → {screen}-기본 → Enter ¶ 선택한 채 Shift+A → Auto layout 칸 방향 ↓(Vertical) · Gap 칸 0 · Padding 칸 0 ¶ R → Frame 안 맨 위를 끌어 사각형 → W 칸 ▾ → Fill container · H 칸 → 캡처에서 R로 잰 사진 높이 ¶ 사각형 이름 더블클릭 → product-image → Enter ¶ 사진 위 ← · 홈 아이콘은 오늘 만들지 않는다 ¶ 화면 맨 위에 폭 가득 회색 사진 자리가 보이면 성공 (7분)'],
+      ['④-2', 'content · bottom-bar 넣기', f'어디: 캔버스 · 왼쪽 Assets 탭(Alt+2) ¶ T로 캡처 사진 아래 글자를 위에서부터: 판매자 이름 · 동네 → 상품 제목(Bold) → 카테고리 · 올린 시간 → 설명 2줄 ¶ 글자 모두 Shift+클릭 → Shift+A → 방향 Vertical(↓) · Gap 칸 → 잰 줄 사이 · Padding 칸 좌우 → ②에서 잰 좌우 여백 ¶ 감싼 Frame 이름 더블클릭 → content ¶ content를 {screen}-기본 안 product-image 아래 파란 가로선에서 놓기 → W · H 칸 ▾ 둘 다 Fill container ¶ 왜: content가 남는 높이를 다 차지해서 bottom-bar가 화면 맨 아래에 붙는다 ¶ Assets에서 ◆ bottom-bar를 content 아래 파란 가로선에서 놓기 → W 칸 ▾ → Fill container ¶ 잘못 들어갔으면 레이어 패널에서 bottom-bar를 {screen}-기본 안 맨 아래로 끌기 ¶ 위에서부터 사진 → 글자 → 맨 아래 가격 · 채팅하기 바 순서면 성공 (10분)'],
     ]
 
 # 11/28 밤 점검: 키패드는 3×4 판이라 공통 ③ · ④(세로로만 쌓기)를 그대로 따르면 숫자 12개가 한 줄로 쌓인다 → 이 회차만 바꾼다
@@ -342,6 +358,7 @@ def apply(weeks):
     week5n(weeks)  # 11/30 밤 점검(자동): 정리 · 카드 · HTA · 가설 블록 다듬기 — 미룬 날짜에 맞춤
     week5e(weeks)  # 12/1 밤 점검: 사례 노트 → 시트 탭(가설 · 과업 분석(HTA)), 결과 예시, 12/3 AI 블록
     week5f(weeks)  # 12/2 08:27 사용자: 실무 기준으로 고친 시트(관찰 → 인터뷰 9~16번 · 핵심 발견 → 가설 탭)에 12/2~12/6 블록을 맞춤
+    week5g(weeks)  # 12/2 밤 점검: 12/3 · 12/4를 시트 rev 279에 맞춤
     # (week5b) 11/30 16시: 사용자 시트 일정(P1 화 · P2 수 · 관찰 목)에 맞춤
     # --- 저녁 · 주말 추가 블록 ---
     ev = evening_plan()
@@ -1593,3 +1610,59 @@ def week5f(weeks):
            ['②', '새 가설 (15분)', '이번 주 새로 보인 이유가 있으면 5번 이후로 추가 · 결과 아직']),
         '채운 예 (지어낸 예시): 가설 1 | 맞음 | P1 · P2 모두 중심업무가 익숙 · 중심업무만 2건/주 (12/6 바뀜: P2 인터뷰로 반대 근거 없음)'],
         '가설 탭 결과 · 근거', '바뀐 판정에 이유가 적혀 있는가.', '판정이 바뀐 과정 자체가 면접에서 조사 역량의 근거가 된다.', '2026-12-06'))
+
+
+# --- 12/2 밤 점검: 12/3 · 12/4 블록을 시트 rev 279에 맞춤 ---
+#  · HTA 탭 31행 아래 표 근거 표기 = ‘질문 4’(시트 머리글 · 사용자가 적은 방식), ‘#4’ 아님
+#  · 인터뷰 기록 10 · 11번은 시각 칸(과업 측정 탭이 자동으로 가져감) → 날짜 ‘12/3’은 13번 칸 앞에만
+#  · 관련 가설 없음 = ‘새’ 또는 빈 칸(사용법 22행)
+#  · 12/4 08:00 강의: As-is는 12/5, 이해 블록 형식(예시 그림 + 내 작업에 대입)
+def week5g(weeks):
+    d3 = _day(weeks, '2026-12-03'); d4 = _day(weeks, '2026-12-04'); d5 = _day(weeks, '2026-12-05')
+    def fix(b, pairs):
+        out = []
+        for s in b.steps:
+            for a, z in pairs:
+                s = s.replace(a, z)
+            out.append(s)
+        b.steps = tuple(out)
+    for b in d3.blocks:
+        t = b.t[:5]
+        if t == '08:30':
+            fix(b, [('어디에도 안 맞으면 관련 가설 칸에 ‘새’ → 12/3 10:10에 새 가설로 다룬다',
+                     '어디에도 안 맞으면 관련 가설 칸에 ‘새’ → 10:10에 새 가설로 다룬다'),
+                    ('과업 분석(HTA) 탭 31행 아래 표 P2 칸: 1 · 4 · 5 · 8 · 13번에서 단계를 순서대로 · 칸 끝에 근거 줄(#4) · 근거 없으면 [추정]',
+                     '과업 분석(HTA) 탭 31행 아래 표 D열(P2 칸): 인터뷰 1 · 4 · 5 · 8 · 13번 P2 답에서 단계를 33행부터 한 칸에 하나씩 ¶ 칸 끝에 몇 번 질문 답인지(P1 칸처럼 ‘질문 4’) · 답에 없고 짐작이면 [추정] ¶ B열 단계 이름은 P1 기준이라 P2와 달라도 된다 · 줄이 모자라면 53행부터 이어서')])
+        if t == '10:10':
+            fix(b, [('핵심 발견에서 관련 가설이 ‘새’인 줄이 있으면', '핵심 발견에서 관련 가설이 ‘새’이거나 빈 줄이 있으면')])
+        if t == '13:30':
+            fix(b, [('같은 9~16번 칸에 적고 칸 앞에 ‘12/3’',
+                     '같은 9~16번 칸에 적는다 ¶ 10 · 11번 칸에는 시각만(예: 14:02) · 날짜 ‘12/3’은 13번 본 것 칸 맨 앞에만 ¶ 왜: 10 · 11번은 과업 측정 탭이 걸린 분을 계산하는 칸이라 글자가 섞이면 계산이 안 된다'),
+                    ('과업 측정 탭 출시 전 줄이 자동으로 찼는지 · 세션 일정 상태 ‘확정’',
+                     '과업 측정 탭 출시 전 줄(2 · 3행) 시작 · 끝 · 걸린 분이 자동으로 찼는지 ¶ 거친 화면 수(H열)만 직접 · 세션 일정 탭 관찰 · 채점 담당 줄 상태 ‘확정’')])
+    for b in d4.blocks:
+        t = b.t[:5]
+        if t == '08:00' and b.kind == '강의':
+            b.title = '과업 분석 다시 보기 (NN/g 글)'
+            b.why = '목표 → 단계 → 순서를 정하는 규칙(계획)으로 나눠 보면, 선생님 순서에서 빠졌거나 짐작한 단계가 보인다. 오늘 08:30 말과 행동 비교의 기준이 된다.'
+            b.out = '앱 기입표 강의 메모'
+            b.guide = '글로 된 자료다(영상 없음). 위 그림은 시트 P1 칸 실제 내용을 틀에 맞춰 묶은 예다.'
+            b.steps = (
+                '오늘 할 일: NN/g 글에서 과업 분석이 무엇을 나누는지 읽는다 → 아래 예시 그림과 시트 과업 분석(HTA) 탭 P1 순서를 나란히 본다 → 빠진 것(목표 · 언제 시작하나 · 언제 끝났다고 보나)을 찾는다.\n'
+                '왜: 오늘 08:30 말과 행동 비교, 12/5 지금 흐름(As-is) 그림이 이 틀을 그대로 쓴다.',
+                '자료에서 알아 갈 것: 과업을 목표 · 시작하는 일 · 단계 · 끝난 상태로 나누는 법, 단계 순서를 정하는 규칙(계획). 영상이 아니라 글이다(밤 점검 때 페이지를 열어 보지 못했다 — 글에 이 말이 없으면 아래 예시 그림으로 대신한다).',
+                '그림:hta_parts_example',
+                ST(['①', '읽기 (15분)', '위 자료 링크 → 글에서 과업 분석을 나누는 부분 · HTA(계층적 과업 분석) 부분까지 ¶ 목표 · 시작 · 단계 · 끝 · 계획에 해당하는 문장만 기입표에 한 줄씩'],
+                   ['②', '내 시트에 대입 (15분)', '시트 과업 분석(HTA) 탭 31행 아래 P1 순서(1~20줄)를 본다 ¶ 목표 · 시작하는 일(수업에서 시험을 낸 뒤) · 끝난 상태(업로드 확인)가 표에 있나? ¶ 없는 것은 F열 메모에 한 줄 · 위쪽 내 HTA처럼 계획 줄(“없으면 6 → 7 …”)이 필요한 곳 한 곳 표시']),
+                '대입 예 (지어낸 예시): 끝난 상태가 없다 → ‘18 앱이 종료됨’ 뒤 다시 켜기를 반복하니 언제 끝났는지가 사람마다 다를 수 있다')
+        if t == '08:30':
+            b.steps = (b.steps[0] + '\n왜: 사람은 자기 행동을 정확히 말하지 못한다. 말과 본 것이 다른 곳이 가장 강한 근거다.',
+                       '13번(본 것)이 빈 사람은 비교를 건너뛰고 10:10 빈 곳 찾기에 넣는다(P1은 9번 칸에 적은 본 것을 써도 된다).') + tuple(b.steps[1:])
+            fix(b, [('[추정] 단계를 13번 본 것으로 바꾸고 근거 줄을 #13으로', '[추정] 단계를 13번 본 것으로 바꾸고 칸 끝을 ‘질문 13’으로')])
+        if t == '10:10':
+            b.steps = (b.steps[0] + '\n왜: 빈 곳을 그대로 두면 다음 주 문제 정의가 짐작이 된다. 오늘 오후 13:30 후속 질문에서 바로 묻는다.',) + tuple(b.steps[1:])
+        if t == '13:30':
+            b.steps = (b.steps[0] + ' 왜: 기억이 남아 있을 때 짧게 물어야 답이 정확하다.',) + tuple(b.steps[1:])
+    for b in d5.blocks:
+        if b.t[:5] == '13:00':
+            fix(b, [('단계마다 HTA 번호나 근거 줄(#13)', '단계마다 HTA 번호나 근거(질문 13)')])

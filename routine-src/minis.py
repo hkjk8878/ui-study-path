@@ -595,3 +595,20 @@ def hta_example():
              + st('4 안 올린 날: 중심업무만', 'P1-09') + '</div>')
     return (win('예시 — FigJam CASE01 조사 › P1 HTA', goal + steps, '캔버스')
             + caption('파란 = 목표, 노랑 = 실제 단계(아래 작은 글자 = 근거 카드). 분홍 = 가설 2 예상과 다른 곳(스티키 색만 바꾼다). 내용은 지어낸 예시다'))
+
+# ───────────── 12/4 08:00 과업 분석 틀 예시 (시트 HTA 탭 P1 칸을 목표 · 시작 · 단계 · 끝 · 계획으로 묶은 모습)
+@mini('hta_parts_example')
+def hta_parts_example():
+    def bx(t, n='', bg='#FEF3C7', bd='#E5E7EB'):
+        return (f'<div style="background:{bg};border:1px solid {bd};border-radius:4px;padding:4px 5px;font-size:10.5px;line-height:1.3;min-height:40px">'
+                f'{E(t)}' + (f'<div style="color:{SUB};font-size:10px">{E(n)}</div>' if n else '') + '</div>')
+    top = (f'<div style="display:flex;justify-content:center;padding:8px 8px 0">'
+           f'<div style="background:#DBEAFE;border:1px solid #93C5FD;border-radius:4px;padding:4px 10px;font-size:12px;font-weight:700">목표: 시험 정보 올리기</div></div>'
+           f'<div style="text-align:center;color:{SUB};font-size:11px;line-height:1.2">시작: 수업에서 시험을 냄 ↓</div>')
+    steps = (f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px 8px">'
+             + bx('1 시험 촬영', '질문 4') + bx('2~5 시험 찾기', '질문 1') + bx('6~14 시험 추가', '질문 1 · 4')
+             + bx('15~19 업로드 확인', '질문 1 · 8') + '</div>')
+    plan = (f'<div style="padding:0 8px 4px;font-size:10.5px"><span style="background:#E0E7FF;border-radius:3px;padding:1px 4px">계획</span> 그 반 시험이 이미 있으면 → 6~14 건너뜀</div>'
+            f'<div style="padding:0 8px 8px">' + bx('끝: 언제 끝났다고 보나? → 표에 없음', bg='#FBCFE8') + '</div>')
+    return (win('예시 — 시트 과업 분석(HTA) 탭 P1 순서를 틀에 맞춰 묶은 모습', top + steps + plan, '시트')
+            + caption('파랑 = 목표, 노랑 = 단계 묶음(작은 글자 = 몇 번 질문 답), 보라 = 계획(순서를 정하는 규칙), 분홍 = 표에 없는 것. P1 칸 실제 내용을 묶은 예다'))
