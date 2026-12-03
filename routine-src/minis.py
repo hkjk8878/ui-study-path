@@ -612,3 +612,60 @@ def hta_parts_example():
             f'<div style="padding:0 8px 8px">' + bx('끝: 언제 끝났다고 보나? → 표에 없음', bg='#FBCFE8') + '</div>')
     return (win('예시 — 시트 과업 분석(HTA) 탭 P1 순서를 틀에 맞춰 묶은 모습', top + steps + plan, '시트')
             + caption('파랑 = 목표, 노랑 = 단계 묶음(작은 글자 = 몇 번 질문 답), 보라 = 계획(순서를 정하는 규칙), 분홍 = 표에 없는 것. P1 칸 실제 내용을 묶은 예다'))
+
+# ───────────── 12/5 09:00 정보가 많은 PC 화면 → 휴대폰 390 (다 만든 모습 예시)
+@mini('dense_to_mobile')
+def dense_to_mobile():
+    # 왼쪽: PC 주 보기(7칸 표) — 회색 덩어리
+    cols = ''
+    ev = {1: [(18, 22)], 2: [(8, 14), (40, 16)], 4: [(26, 20)], 5: [(10, 12), (34, 12)]}
+    for i in range(7):
+        boxes = ''.join(f'<div style="position:absolute;left:2px;right:2px;top:{t}px;height:{h}px;background:#93C5FD;border-radius:2px"></div>'
+                        for t, h in ev.get(i, []))
+        cols += f'<div style="position:relative;flex:1;border-left:1px solid #E5E7EB;height:70px">{boxes}</div>'
+    pc = (f'<div style="width:150px;border:1px solid #9CA3AF;border-radius:6px;background:#fff;font-size:9px">'
+          f'<div style="padding:2px 5px;border-bottom:1px solid #E5E7EB;color:#374151">PC 주 보기 (캡처 · 원본)</div>'
+          f'<div style="display:flex;padding:0 2px 3px">{cols}</div></div>')
+    def li(t, a, b):
+        return (f'<div style="display:flex;gap:5px;padding:3px 5px;border:1.5px dashed #0D99FF;border-radius:4px;margin:2px 4px;background:#fff">'
+                f'<span style="color:{SUB}">{E(t)}</span><span><b>{E(a)}</b><br><span style="color:{SUB}">{E(b)}</span></span></div>')
+    dt = lambda t: f'<div style="padding:3px 6px 0;color:{SUB};font-weight:700">{E(t)}</div>'
+    ph = (f'<div style="width:150px;border:1px solid #9CA3AF;border-radius:10px;background:#F9FAFB;font-size:9px;padding-bottom:4px">'
+          f'<div style="display:flex;justify-content:space-between;padding:4px 6px;border-bottom:1px solid #E5E7EB;font-weight:700;font-size:10px">'
+          f'<span>12월 1주</span><span style="color:{BLUE}">오늘</span></div>'
+          + dt('12월 1일 (화)') + li('14:30', '인터뷰 P1', '상담실') + dt('12월 2일 (수)') + li('09:00', '단어 시험', '3층 2반') + li('14:50', '인터뷰 P2', '상담실')
+          + '</div>')
+    top = f'<div style="display:flex;gap:6px;padding:8px;align-items:center">{pc}{_arrow("같은 정보를<br>390으로")}{ph}</div>'
+    tree = (row(ic('frame') + '<b>일정 목록-기본</b>', '390 × 844')
+            + row(ic('frame') + 'header', '가로 →', indent=1)
+            + row(ic('frame') + 'content', '세로 ↓ · Fill', indent=1)
+            + row(ic('text') + 'date-text', '12월 1일 (화)', indent=2)
+            + row(ic('inst') + 'list-item', '시각 · 제목 · 장소', hl=True, indent=2)
+            + row(ic('text') + 'date-text', '12월 2일 (수)', indent=2)
+            + row(ic('inst') + 'list-item × 2', '', hl=True, indent=2))
+    return (win('캔버스 — 다 만들면 (왼쪽 원본 · 오른쪽 새로 만든 화면)', top, '캔버스')
+            + win('레이어 패널 — 같은 화면의 구조', tree, '레이어 패널')
+            + caption('PC의 7칸 표가 휴대폰에서는 날짜별 목록이 된다. 파란 점선 = list-item 부품(◇ 같은 부품을 여러 번). 일정 내용은 지어낸 예시다'))
+
+# ───────────── 12/5 13:00 지금 흐름(As-is) — 담당자별 3줄 그림 예시
+@mini('asis_lanes_example')
+def asis_lanes_example():
+    def bx(t, n='', bg='#FFFFFF', bd='#9CA3AF'):
+        return (f'<div style="background:{bg};border:1.5px solid {bd};border-radius:4px;padding:3px 4px;font-size:10px;line-height:1.25;min-width:52px">'
+                f'{E(t)}' + (f'<div style="color:{SUB};font-size:9px">{E(n)}</div>' if n else '') + '</div>')
+    ar = f'<span style="color:{SUB};font-size:11px">→</span>'
+    red = f'<span style="color:#DC2626;font-weight:700;font-size:11px">→</span>'
+    def lane(name, inner):
+        return (f'<div style="display:flex;border-top:1px dashed #9CA3AF">'
+                f'<div style="width:46px;flex:none;background:#F3F4F6;font-size:10px;font-weight:700;padding:4px">{E(name)}</div>'
+                f'<div style="display:flex;flex-wrap:wrap;gap:3px;align-items:center;padding:5px 4px">{inner}</div></div>')
+    dia = ('<div style="width:26px;height:26px;transform:rotate(45deg);border:1.5px solid #7C3AED;background:#F3E8FF;margin:4px 6px;'
+           'display:grid;place-items:center"><span style="transform:rotate(-45deg);font-size:8px">답지?</span></div>')
+    t = lane('선생님', bx('시험 촬영', '1 · 질문 4') + ar + bx('시험 찾기', '2~5 · 질문 9') + ar + bx('시험 추가', '6~14 · 질문 9') + ar
+             + bx('앱 꺼짐', '18 · 질문 9', bg='#FBCFE8', bd='#DB2777'))
+    m = lane('나 (시험지)', bx('추가 시험 확인', '3') + ar + dia
+             + bx('있음 4.1', '1분 8초') + bx('범위만 4.2', '3분 30초') + red + bx('중심업무만 4.4', '약 6분', bd='#DC2626') + bx('미기재 E', '학생이 와서'))
+    c = lane('채점', bx('답지 보고 채점', '6.1') + bx('백지 답지 없음', '6.2 · 채점 막힘', bg='#FBCFE8', bd='#DB2777'))
+    note = (f'<div style="font-size:10px;color:{SUB};padding:4px 6px 6px">선생님 ‘시험 추가’ → 내 ‘추가 시험 확인’으로 줄을 넘는 선 1개 = 정보가 넘어가는 곳</div>')
+    return (win('예시 — FigJam CASE01 조사 › 지금 흐름 (줄 3개)', t + m + c + note, '캔버스')
+            + caption('흰 상자 = 단계(작은 글자 = HTA 번호 · 근거), 보라 마름모 = 갈라지는 곳, 빨간 테두리 · 선 = 가장 오래 걸리는 길, 분홍 = 막히는 곳. 시트 HTA 탭 내용을 줄여 그린 예다'))
