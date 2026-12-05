@@ -669,3 +669,57 @@ def asis_lanes_example():
     note = (f'<div style="font-size:10px;color:{SUB};padding:4px 6px 6px">선생님 ‘시험 추가’ → 내 ‘추가 시험 확인’으로 줄을 넘는 선 1개 = 정보가 넘어가는 곳</div>')
     return (win('예시 — FigJam CASE01 조사 › 지금 흐름 (줄 3개)', t + m + c + note, '캔버스')
             + caption('흰 상자 = 단계(작은 글자 = HTA 번호 · 근거), 보라 마름모 = 갈라지는 곳, 빨간 테두리 · 선 = 가장 오래 걸리는 길, 분홍 = 막히는 곳. 시트 HTA 탭 내용을 줄여 그린 예다'))
+
+# ───────────── 12/7 어피니티 — 시트 가설 탭에서 묶는 모습 (F열 묶음 · H~K 묶음 정리)
+@mini('affinity_sheet_example')
+def affinity_sheet_example():
+    def g(cols, rows, tmpl):
+        h = ''.join(f'<span style="font-weight:700;color:{SUB}">{E(c)}</span>' for c in cols)
+        r = ''
+        for row_ in rows:
+            for i, v in enumerate(row_):
+                st = ''
+                if isinstance(v, tuple): v, st = v
+                r += f'<span style="{st}">{E(v)}</span>'
+        return f'<div style="display:grid;grid-template-columns:{tmpl};gap:3px 5px;padding:6px 8px;font-size:10px;line-height:1.3">{h}{r}</div>'
+    grp = 'background:#DBEAFE;border-radius:3px;padding:0 3px'
+    idea = 'background:#F3F4F6;color:#6B7280;border-radius:3px;padding:0 3px'
+    a = g(['행', '핵심 발견 (줄임)', '누구', 'F열 묶음'],
+          [['13', '갤럭시에는 바로 찍기 기능이 없다', 'P1', ('(내가 정함)', 'color:#9CA3AF')],
+           ['15', '사진 확인 뒤 뒤로 가면 앱이 꺼진다', 'P1', ('확인하려다 앱이 꺼져 다시 연다', grp)],
+           ['18', '[추측] 답지 사진 칸을 맨 위로', '', ('아이디어', idea)]],
+          '22px 1fr 26px 1fr')
+    b = g(['H 묶음 이름', 'I 줄 수', 'J 누구', 'K 표시'],
+          [[('확인하려다 앱이 꺼져 다시 연다', grp), '1 (자동)', 'P1', '1인 근거'],
+           ['(내 묶음 2)', '', '', ''], ['(내 묶음 3)', '', '', '']],
+          '1.6fr 44px 40px 1fr')
+    return (win('시트 가설 탭 — 핵심 발견 줄마다 F열에 묶음 이름', a, '시트')
+            + win('같은 탭 H~K열 — 묶음 정리 (I8칸 = 초점 질문)', b, '시트')
+            + caption('파랑 = 한 묶음(같은 원인), 회색 = 해결 아이디어 줄(근거 수에 넣지 않음). 13행은 ‘사진’ 단어가 같아도 원인이 달라 다른 묶음이다. 묶음 하나만 예로 채웠다 — 나머지는 내가 정한다'))
+
+# ───────────── 12/7 22:00 당근 채팅방 — 레이어 구조와 모양
+@mini('chat_layers')
+def chat_layers():
+    lay = (row(ic('frame') + '<b>채팅방-기본</b>', '↓ 세로 · 390×844')
+           + row(ic('frame') + 'header', '→ 가로 · W Fill', indent=1)
+           + row(ic('frame') + 'content', '↓ 세로 · W · H Fill', indent=1)
+           + row(ic('frame') + 'message-row', '→ 왼쪽 정렬 · W Fill', indent=2)
+           + row(ic('inst') + 'chat-bubble', '상대 말', hl=True, indent=3)
+           + row(ic('frame') + 'message-row', '→ 오른쪽 정렬 · W Fill', indent=2)
+           + row(ic('inst') + 'chat-bubble', '내 말 · Fill만 바꿈', hl=True, indent=3)
+           + row(ic('frame') + 'input-bar', '→ 가로 · W Fill', indent=1)
+           + row(ic('frame') + 'text-field', 'W Fill', indent=2))
+    def bub(t, right=False):
+        bg = '#16A34A' if right else '#F3F4F6'; fg = '#fff' if right else INK
+        j = 'flex-end' if right else 'flex-start'
+        return (f'<div style="display:flex;justify-content:{j};border:1px dashed #C7D2FE;margin:2px 0">'
+                f'<span style="background:{bg};color:{fg};border-radius:10px;padding:3px 8px;font-size:10px">{E(t)}</span></div>')
+    look = (f'<div style="width:170px;margin:8px auto;border:1px solid #9CA3AF;border-radius:10px;overflow:hidden;font-size:10px">'
+            f'<div style="padding:4px 6px;border-bottom:1px solid #E5E7EB;font-weight:700">상대 이름</div>'
+            f'<div style="padding:4px 6px;min-height:90px">{bub("안녕하세요 아직 있나요?")}{bub("네 있어요", True)}{bub("몇 시에 가능하세요?")}{bub("7시요", True)}</div>'
+            f'<div style="display:flex;gap:4px;align-items:center;padding:4px 6px;border-top:1px solid #E5E7EB">'
+            f'<span style="width:14px;height:14px;border-radius:7px;background:#D1D5DB"></span>'
+            f'<span style="flex:1;background:#F3F4F6;border-radius:10px;padding:2px 6px;color:#9CA3AF">메시지 보내기</span></div></div>')
+    return (win('레이어 패널 — 다 만든 구조', lay, '레이어 패널')
+            + win('캔버스 — 다 만든 모양 (점선 = message-row 폭)', look, '캔버스')
+            + caption('말풍선 부품은 하나(◆ chat-bubble). 왼쪽 · 오른쪽은 감싼 줄 message-row의 정렬로, 내 말 색은 인스턴스 Fill만 바꾼다. 대화는 지어낸 예시다'))

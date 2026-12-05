@@ -200,6 +200,7 @@
 | annotation 안 · 명세 (11/25 추가) | `badge`(번호 동그라미) 안 `number` 글자 · `description` 글자 / 주석 묶음 `notes` / 명세 Frame `명세-할 일 추가` | 7장 속성 이름과 같게 · 화면 Frame 한국어 ‘화면-상태’ |
 | 문서 카드 | `button-guide` · `rule-table` · `rule-row` · `examples` · `do` · `dont` · `changelog` | 그 밖 규칙 |
 | 그 밖 | 무엇인지 + 하이픈: `add-bar` · `date-text` · `settings-list` | Figma 도움말 예시 형식 |
+| 채팅 화면 (12/5 추가) | 말풍선 부품 `chat-bubble` 안 글자 `message` · 말풍선을 감싸 왼쪽(상대) · 오른쪽(내 것)으로 정렬하는 줄 `message-row` · 맨 아래 입력창 묶음 `input-bar`(안에 `icon` · `text-field`) — UI 따라 만들기 당근 채팅방 | message: 위 toast 안 `message`와 같은 말(SEED snackbar message) · message-row · input-bar: 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) · text-field: 6장 입력칸 이름 |
 | 화면 안 큰 사진 자리 (12/2 추가) | `product-image` (상품 사진 사각형 · UI 따라 만들기 당근 상품 상세 맨 위, 폭 Fill · 높이는 캡처에서 잰 값) | 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) |
 
 ---
