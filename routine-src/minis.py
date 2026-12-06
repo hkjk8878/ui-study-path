@@ -684,18 +684,35 @@ def affinity_sheet_example():
         return f'<div style="display:grid;grid-template-columns:{tmpl};gap:3px 5px;padding:6px 8px;font-size:10px;line-height:1.3">{h}{r}</div>'
     grp = 'background:#DBEAFE;border-radius:3px;padding:0 3px'
     idea = 'background:#F3F4F6;color:#6B7280;border-radius:3px;padding:0 3px'
-    a = g(['행', '핵심 발견 (줄임)', '누구', 'F열 묶음'],
-          [['13', '갤럭시에는 바로 찍기 기능이 없다', 'P1', ('(내가 정함)', 'color:#9CA3AF')],
-           ['15', '사진 확인 뒤 뒤로 가면 앱이 꺼진다', 'P1', ('확인하려다 앱이 꺼져 다시 연다', grp)],
-           ['18', '[추측] 답지 사진 칸을 맨 위로', '', ('아이디어', idea)]],
+    a = g(['행', '핵심 발견 (줄임)', '누구', 'G열 묶음'],
+          [['13', '갤럭시에는 바로 찍기 기능이 없다', 'E', ('(내가 정함)', 'color:#9CA3AF')],
+           ['15', '사진 확인 뒤 뒤로 가면 앱이 꺼진다', 'E', ('확인하려다 앱이 꺼져 다시 연다', grp)],
+           ['18', '[추측] 답지 사진 칸을 맨 위로', '나', ('아이디어', idea)]],
           '22px 1fr 26px 1fr')
-    b = g(['H 묶음 이름', 'I 줄 수', 'J 누구', 'K 표시'],
-          [[('확인하려다 앱이 꺼져 다시 연다', grp), '1 (자동)', 'P1', '1인 근거'],
+    b = g(['I 묶음 이름', 'J 줄 수', 'K 누구', 'L 표시'],
+          [[('확인하려다 앱이 꺼져 다시 연다', grp), '1 (자동)', 'E', '1인 근거'],
            ['(내 묶음 2)', '', '', ''], ['(내 묶음 3)', '', '', '']],
           '1.6fr 44px 40px 1fr')
-    return (win('시트 가설 탭 — 핵심 발견 줄마다 F열에 묶음 이름', a, '시트')
-            + win('같은 탭 H~K열 — 묶음 정리 (I8칸 = 초점 질문)', b, '시트')
+    return (win('시트 가설 탭 — 핵심 발견 줄마다 G열에 묶음 이름', a, '시트')
+            + win('같은 탭 I~L열 — 묶음 정리 (J8칸 = 초점 질문)', b, '시트')
             + caption('파랑 = 한 묶음(같은 원인), 회색 = 해결 아이디어 줄(근거 수에 넣지 않음). 13행은 ‘사진’ 단어가 같아도 원인이 달라 다른 묶음이다. 묶음 하나만 예로 채웠다 — 나머지는 내가 정한다'))
+
+
+@mini('problem_sheet_example')
+def problem_sheet_example():
+    def g(cols, rows, tmpl):
+        h = ''.join(f'<span style="font-weight:700;color:{SUB}">{E(c)}</span>' for c in cols)
+        r = ''.join(f'<span>{E(v)}</span>' for row_ in rows for v in row_)
+        return f'<div style="display:grid;grid-template-columns:{tmpl};gap:3px 6px;padding:6px 8px;font-size:10px;line-height:1.35">{h}{r}</div>'
+    a = g(['칸', '예 (시트 실제 줄로 쓴 후보 하나)'],
+          [['I 후보', '갤럭시를 쓰는 E는 수업 사이에 올릴 때 사진첩을 거치고, 확인 뒤 앱이 꺼져 다시 열어야 해서 올리기를 미룬다'],
+           ['J 영향', 'E 4분 · 18화면 · 멈춤 2 (관찰) ↔ A 2분 · 13화면 · 멈춤 1 (관찰)'],
+           ['K 근거 줄', '13 · 15 · 17행 (E만)'],
+           ['L 반례', '24행: 12/3 고친 뒤 E “잘 되고 편하다” · A(아이폰)는 바로 찍힘'],
+           ['M 모르는 것', '고친 뒤 E가 실제로 더 올리는지 → 기준선 2주차(12/7~)로 확인']],
+          '62px 1fr')
+    return (win('시트 가설 탭 I20 아래 — 문제 후보 (12/8)', a, '시트')
+            + caption('후보 하나 = 한 줄. 영향 숫자 뒤에 (관찰) · (말)을 붙여 어디서 나온 숫자인지 나눈다. 나머지 후보 2~4개는 내 묶음에서 내가 쓴다'))
 
 # ───────────── 12/7 22:00 당근 채팅방 — 레이어 구조와 모양
 @mini('chat_layers')
