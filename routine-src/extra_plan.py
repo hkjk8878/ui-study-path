@@ -406,6 +406,7 @@ def apply(weeks):
         _day(weeks, date).blocks.append(_extra(task_block(n, prob)))
     for b in _day(weeks, '2026-12-07').blocks:   # 12/7 18:00 문제 정의를 끼워 넣어도 22:00 기록 id가 밀리지 않게
         if b.t.startswith('22:00'): b.bid = 'w06d0b3'
+    week6e(weeks)   # 12/7 18:26 사용자: 12/21 이후 CASE01을 12/16부터 당김(추가 블록이 붙은 뒤에 돌아야 빈 시간을 안다)
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -2334,3 +2335,39 @@ def week6d(weeks):
                              '· 판단: 일어남(행 번호) · 드묾 · 근거 없음'),
                         AP.S(3, '상태 표에 넣기', 10, 'FigJam · Figma', '‘일어남’만 상태 표에 줄을 더하고, 와이어에 그 상태 화면이 없으면 내일 만든다'),
                         AP.REC('빠진 예외 찾기', '학원에 없는 ‘결제 실패’를 넣음', '시트에 근거 없어 기각', '1번 · 0번 · 45분'))
+
+
+def week6e(weeks):
+    # 12/7 18:26 사용자: “당기자! 일단 당겨 보고 안 되면 밀게.”
+    # 요일 · 시간 틀을 지키려고 12/23 이후 CASE 블록을 그대로 7일(같은 요일) 앞당긴다.
+    # 12/16~12/22 옛 블록은 지운다: 12/9~12/15에서 이미 하는 것(To-be · 화면 목록 · 와이어 A · B · 연결 · 확인)이고,
+    # 12/21~12/22 키트 v0 · A · B 중간 해상도는 와이어로 먼저 테스트하고 고른 안만 키트 v1(12/28 → 12/21)에서 만든다.
+    # 저녁 추가 블록 · AI(22:00) · 근무 중 세션은 원래 날짜에 둔다(주간 기록은 주 내용과 같이 당김). 마지막 주(4/12~4/18)는 여유 주.
+    import datetime as dt
+    def fixed(b): return getattr(b, 'extra', False) or b.kind == 'AI'
+    alld = [d for w in weeks for d in w.days if d.date >= '2026-12-16']
+    case = {}
+    for d in alld:
+        case[d.date] = sorted([b for b in d.blocks if not fixed(b)], key=lambda b: b.t)
+        d.blocks = [b for b in d.blocks if fixed(b)]
+    for d in alld:
+        src = (dt.date.fromisoformat(d.date) + dt.timedelta(days=7)).isoformat()
+        if src in case:
+            d.blocks += case[src]
+        else:
+            wk = dt.date.fromisoformat(d.date).weekday() >= 5
+            has_rec = any('주간 기록' in b.title for b in d.blocks)
+            slots = (['09:00-11:00', '13:00-14:00'] + ([] if has_rec else ['14:10-15:00'])) if wk else ['08:00-10:00', '10:10-11:00']
+            for t in slots:
+                b = _new(t, '점검', '여유 (밀린 블록 하기)', [], [
+                    '오늘 할 일: 앞에서 밀린 블록이 있으면 한다 → 없으면 포트폴리오 페이지를 다시 읽고 고칠 곳을 적는다.\n'
+                    '왜: 12/7에 일정을 한 주 당기면서 생긴 여유 주다. 일정이 밀리면 여기서 받는다.'],
+                    '밀린 블록 결과물', '밀린 블록이 없어졌는가.', '일정이 밀릴 때를 위한 여유.', d.date)
+                b.no_out = True
+                d.blocks.append(b)
+    # 주 소개 글도 한 주씩 당긴다(W8부터). 마지막 주는 여유 주.
+    ws = [w for w in weeks if w.n >= 8]
+    for a, b in zip(ws, ws[1:]):
+        a.goal, a.outputs = b.goal, b.outputs
+    ws[-1].goal = '여유 주 — 12/7에 일정을 한 주 당기면서 생겼다. 밀린 블록을 하고, 없으면 포트폴리오를 다듬는다.'
+    ws[-1].outputs = [('밀린 블록 결과물', '밀린 것이 없는가')]
