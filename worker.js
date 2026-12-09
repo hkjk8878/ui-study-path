@@ -9,6 +9,30 @@ const IMAGE_PREFIX = 'ui-study-path:image:';
 const HTML_PREFIX = 'ui-study-path:html:';
 const IMAGE_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const MAX_IMAGE_SIZE = 1024 * 1024;
+/* 목록(list) 아끼기: 무료 플랜은 list가 하루 1,000번.
+   매번 list 하지 않고, '항목 → 버전' 목록을 키 하나(MANIFEST)에 저장해 두고 그것만 읽는다.
+   혹시 어긋나도 1시간마다 한 번 list로 다시 맞춘다 (하루 최대 24번). */
+const MANIFEST = 'ui-study-path:manifest';
+const MANIFEST_MAX_AGE = 60 * 60 * 1000;
+async function rebuildManifest(env){
+  const v={}; let cursor;
+  do{
+    const page=await env.STUDY_KV.list({prefix:PREFIX,limit:1000,...(cursor?{cursor}:{})});
+    page.keys.forEach(r=>{ const k=r.name.slice(PREFIX.length); if(KEY_PATTERN.test(k)) v[k]=r.metadata?.version||'0' });
+    cursor=page.list_complete?undefined:page.cursor;
+  }while(cursor);
+  const m={at:Date.now(),v};
+  await env.STUDY_KV.put(MANIFEST,JSON.stringify(m));
+  return m;
+}
+async function readManifest(env){
+  try{ const raw=await env.STUDY_KV.get(MANIFEST); return raw?JSON.parse(raw):null }catch{ return null }
+}
+async function getManifest(env){
+  const m=await readManifest(env);
+  if(!m||!m.v||Date.now()-(m.at||0)>MANIFEST_MAX_AGE) return rebuildManifest(env);
+  return m;
+}
 function cors(request){
   const origin=request.headers.get('Origin')||'*';
   return {
@@ -98,6 +122,8 @@ export default {
         if(!body||!KEY_PATTERN.test(body.entry_key)||!body.payload||typeof body.payload!=='object'||Array.isArray(body.payload))return result(request,{error:'저장 항목 형식이 잘못됐어요.'},400);
         const version=Date.now().toString(36)+'-'+crypto.randomUUID().slice(0,8);
         await env.STUDY_KV.put(PREFIX+body.entry_key,JSON.stringify(body.payload),{metadata:{version}});
+        const m=await readManifest(env);              // 목록에도 이 항목의 새 버전을 적어 둠 (없으면 다음 불러오기 때 새로 만듦)
+        if(m&&m.v){ m.v[body.entry_key]=version; await env.STUDY_KV.put(MANIFEST,JSON.stringify(m)); }
         return result(request,{ok:true,version});
       }catch(error){return result(request,{error:String(error.message||error)},400)}
     }
@@ -105,20 +131,16 @@ export default {
       let known={};
       try{const body=await readBody(request,50000);if(body?.known&&typeof body.known==='object'&&!Array.isArray(body.known))known=body.known;}
       catch{return result(request,{error:'불러오기 요청 형식이 잘못됐어요.'},400)}
-      const entries=[];let cursor;let pageCount=0;
-      do{
-        const page=await env.STUDY_KV.list({prefix:PREFIX,limit:1000,...(cursor?{cursor}:{})});
-        const changed=page.keys.filter(record=>{const k=record.name.slice(PREFIX.length);return KEY_PATTERN.test(k) && known[k]!==record.metadata?.version});
-        const rows=await Promise.all(changed.map(async record=>{
-          const value=await env.STUDY_KV.get(record.name);
-          if(value===null)return null;
-          try{return {entry_key:record.name.slice(PREFIX.length),payload:JSON.parse(value),version:record.metadata?.version||'0'}}catch{return null}
-        }));
-        entries.push(...rows.filter(Boolean));
-        cursor=page.list_complete?undefined:page.cursor;pageCount++;
-        if(pageCount>=3)break;
-      }while(cursor);
-      return result(request,{entries,partial:Boolean(cursor)});
+      const m=await getManifest(env);                 // list 대신 저장해 둔 목록 사용
+      const changed=Object.keys(m.v).filter(k=>known[k]!==m.v[k]);
+      const take=changed.slice(0,3000);
+      const rows=await Promise.all(take.map(async k=>{
+        const value=await env.STUDY_KV.get(PREFIX+k);
+        if(value===null)return null;
+        try{return {entry_key:k,payload:JSON.parse(value),version:m.v[k]||'0'}}catch{return null}
+      }));
+      const entries=rows.filter(Boolean);
+      return result(request,{entries,partial:changed.length>take.length});
     }
     return result(request,{error:'요청을 찾을 수 없습니다.'},404);
   }
