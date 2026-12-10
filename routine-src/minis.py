@@ -822,3 +822,184 @@ def figjam_ideas_example():
             + card('오늘 수업 반 먼저', 'Q2 · 반 · 날짜 화면 2개가 없어진다') + '</div>')
     return (win('예시 — FigJam ‘아이디어’ 섹션', body, '캔버스')
             + caption('왼쪽 = 올린 종이 사진, 오른쪽 노란 메모 = 이름 · 어느 질문인지. 8칸 3장 + 크게 그린 3~4장이 다 있으면 끝'))
+
+# ───────────── 12/11 해결 방향 고르기 · 12/12 To-be · 화면 목록 (12/10 밤 점검) — 카드마다 결과 예시
+def _grid(cols, rows, tmpl, fs=10):
+    h = ''.join(f'<span style="font-weight:700;color:{SUB}">{E(c)}</span>' for c in cols)
+    r = ''
+    for row_ in rows:
+        for v in row_:
+            st = ''
+            if isinstance(v, tuple): v, st = v
+            r += f'<span style="{st}">{E(v)}</span>'
+    return (f'<div style="display:grid;grid-template-columns:{tmpl};gap:3px 5px;padding:6px 8px;'
+            f'font-size:{fs}px;line-height:1.3">{h}{r}</div>')
+
+_PICK_COLS = ['안', '① 잊지 않게', '② 화면 5개 이하', '③ 1/8까지']
+_PICK_ROWS = [
+    ('반 목록형', '△ 목록에 ‘아직’이 보여 생각남', '○ 반 · 날짜 고르는 화면이 없음', '○ 지금 반 목록을 고쳐 씀', 'A'),
+    ('만들기형', '△ 들어와야 보임', '△ 반은 한 번 고름', '○ 버튼 하나 더', 'B'),
+    ('사진만 올리면 끝', '△', '○ 화면 2개', '× 사진에서 반 · 날짜 읽기 어려움', '버림'),
+]
+def _pick_table(stage):
+    ok = 'color:#15803D;font-weight:700'
+    rows = []
+    for name, c1, c2, c3, res in _PICK_ROWS:
+        if stage == 1:
+            rows.append([name, '', '', ''])
+        else:
+            st = ''
+            if stage == 3:
+                st = ('background:#DCFCE7;border-radius:3px;padding:0 3px;font-weight:700' if res == 'A' else
+                      'background:#DBEAFE;border-radius:3px;padding:0 3px;font-weight:700' if res == 'B' else
+                      'color:#9CA3AF;text-decoration:line-through')
+            rows.append([(name + (f' → {res}' if stage == 3 else ''), st), c1, c2, c3])
+    return _grid(_PICK_COLS, rows, '1fr 1fr 1fr 1fr', 9.5)
+
+@mini('pick_criteria_example')
+def pick_criteria_example():
+    crit = (f'<div style="font-size:10px;padding:4px 8px 0;color:{SUB}">'
+            f'① = HMW 1 · 목표 답지 없음 38% → 10% 이하 (전후 비교 G5)<br>'
+            f'② = HMW 2 · 3 · 목표 거친 화면 E 18 · A 13 → 5개 이하 (G13 · G14)<br>'
+            f'③ = 1/8 출시까지 내가 앱에 만들 수 있나</div>')
+    return (win('예시 — FigJam 아이디어 섹션 옆 표 (칸 이름만 채운 모습)', crit + _pick_table(1), '캔버스')
+            + caption('줄 = 어제 크게 그린 안, 칸 = 기준 3개. 기준은 새로 지어내지 않고 HMW와 목표 숫자에서 가져온다'))
+
+@mini('pick_score_example')
+def pick_score_example():
+    return (win('예시 — 칸마다 ○ · △ · × 와 이유 한 줄', _pick_table(2), '캔버스')
+            + caption('이유가 없는 ○는 면접에서 설명할 수 없다. 화면 수는 12/10 테스트 화면 끝에 뜬 ‘화면 N개’가 있으면 그 숫자를 쓴다'))
+
+@mini('pick_ab_example')
+def pick_ab_example():
+    return (win('예시 — A · B를 고른 뒤 (줄은 지우지 않는다)', _pick_table(3), '캔버스')
+            + caption('초록 = A, 파랑 = B, 회색 줄 = 버린 안. A와 B는 올리는 순서가 다르다(반 먼저 ↔ 사진 먼저). 예시 안 이름 · 점수는 내 표로 바꾼다'))
+
+@mini('decision_row_example')
+def decision_row_example():
+    g = _grid(['행', '날짜', '정할 것', '선택지', '고른 것', '이유', '결과'],
+              [['17', '12/8', '문제 문장 확정 전 검토', '…', '…', '…', '…'],
+               [('18', 'font-weight:700'), ('12/11', 'background:#FEF3C7'), ('해결 방향', 'background:#FEF3C7'),
+                ('반 목록형 / 만들기형 / 사진만', 'background:#FEF3C7'), ('A 반 목록형 + B 만들기형', 'background:#FEF3C7'),
+                ('②에서 화면이 가장 적고 1/8까지 가능', 'background:#FEF3C7'), ('(비워 둠)', 'color:#9CA3AF')],
+               ['19', ('질문 수정 기록 ↓', 'color:#9CA3AF'), '', '', '', '', '']],
+              '18px 30px 1fr 1fr 1fr 1fr 34px', 9)
+    return (win('예시 — 시트 결정 기록 탭 18행', g, '시트')
+            + caption('노란 칸 = 오늘 쓰는 곳. 결과 칸은 테스트(12/16~) 뒤에 채운다. 19행부터는 질문 수정 기록이라, 다음 결정은 19행 위에 행을 끼워 넣는다'))
+
+def _lane(name, inner, w=40):
+    return (f'<div style="display:flex;border-top:1px dashed #9CA3AF">'
+            f'<div style="width:{w}px;flex:none;background:#F3F4F6;font-size:9.5px;font-weight:700;padding:4px">{E(name)}</div>'
+            f'<div style="display:flex;flex-wrap:wrap;gap:3px;align-items:center;padding:5px 4px">{inner}</div></div>')
+def _bx(t, kind='', n=''):
+    st = {'': ('#fff', '#9CA3AF', ''), 'new': ('#DCFCE7', '#15803D', ''), 'gone': ('#F9FAFB', '#D1D5DB', 'text-decoration:line-through;color:#9CA3AF'),
+          'pink': ('#FBCFE8', '#DB2777', '')}[kind]
+    return (f'<div style="background:{st[0]};border:1.5px solid {st[1]};border-radius:4px;padding:2px 4px;font-size:9.5px;line-height:1.25;{st[2]}">'
+            f'{E(t)}' + (f'<div style="color:{SUB};font-size:8.5px">{E(n)}</div>' if n else '') + '</div>')
+_AR = f'<span style="color:{SUB};font-size:10px">→</span>'
+
+@mini('tobe_setup_example')
+def tobe_setup_example():
+    left = (f'<div style="flex:1;border:1px solid #D1D5DB;border-radius:4px;padding:4px;font-size:9px;background:#fff">'
+            f'<b>화이트보드 · 지금 흐름</b><br><span style="color:{SUB}">사례 요약 12행 링크 · 보기만</span>'
+            + _lane('선생님', _bx('촬영') + _AR + _bx('날짜 · 스크롤', 'pink') + _AR + _bx('반 선택', 'pink'), 34) + '</div>')
+    right = (f'<div style="flex:1;border:1.5px solid #9CA3AF;border-radius:6px;padding:4px;font-size:9px;background:#fff">'
+             f'<b>FigJam 섹션 · 바뀐 흐름 A</b>'
+             + _lane('선생님', f'<span style="color:{SUB}">(여기에 그린다)</span>', 34)
+             + _lane('나', f'<span style="color:{SUB}">답지 있음 길만</span>', 34)
+             + _lane('채점', f'<span style="color:{SUB}">답지 보고 채점</span>', 34) + '</div>')
+    return (win('예시 — 왼쪽 창 화이트보드, 오른쪽 창 FigJam', f'<div style="display:flex;gap:6px;padding:6px">{left}{right}</div>', '캔버스')
+            + caption('화이트보드는 복사가 안 된다. 옆에 띄워 놓고 FigJam에 줄 3개만 새로 만든다'))
+
+@mini('tobe_a_example')
+def tobe_a_example():
+    now = _lane('지금', _bx('촬영') + _AR + _bx('앱 · 날짜 · 스크롤', 'gone') + _AR + _bx('시험 추가 · 반 선택', 'gone') + _AR + _bx('사진첩에서 찾기', 'gone') + _AR + _bx('올리기'))
+    a = _lane('A안', _bx('오늘 반 목록', 'new', '‘아직’ 반이 위') + _AR + _bx('+ → 사진 고르기', 'new') + _AR + _bx('확인 (반 · 날짜 채워짐)', 'new') + _AR + _bx('올리기'))
+    left = _lane('남은 막힘', _bx('수업 끝나고 잊음', 'pink', 'HMW 1 · A로도 못 풂 → 메모'))
+    return (win('예시 — 바뀐 흐름 A 선생님 줄', now + a + left, '캔버스')
+            + caption('회색 줄은 비교용(지운 단계). 초록 = 바뀐 단계, 분홍 = 아직 남은 막힘. 예시는 12/10 후보 A(반 목록형)대로 그렸다 — 내가 고른 A로 바꾼다'))
+
+@mini('tobe_b_example')
+def tobe_b_example():
+    b = _lane('B안', _bx('오늘 올린 시험 목록') + _AR + _bx('+ 만들기 → 사진 고르기', 'new') + _AR + _bx('반 고르기 (오늘 반만)', 'new') + _AR + _bx('날짜 자동', 'new') + _AR + _bx('올리기'))
+    diff = (f'<div style="font-size:9.5px;color:{SUB};padding:3px 6px 6px">A = 반 먼저 → 사진 · B = 사진 먼저 → 반. 순서가 달라야 테스트에서 비교할 게 생긴다</div>')
+    return (win('예시 — 바뀐 흐름 B 선생님 줄', b + diff, '캔버스')
+            + caption('12/10 후보 B(만들기형)대로 그린 예. 반 고르는 화면이 하나 남는다는 점이 A와 다르다'))
+
+@mini('tobe_compare_example')
+def tobe_compare_example():
+    t = (f'<div style="padding:6px 8px;font-size:10.5px;line-height:1.5">'
+         f'<b>선생님이 거치는 화면</b> — 지금 E 18 · A 13 → <span style="background:#DCFCE7;padding:0 3px">A안 ○</span> → '
+         f'<span style="background:#DBEAFE;padding:0 3px">B안 ○</span> (목표 5개 이하)<br>'
+         f'<span style="color:{SUB}">○ = 바뀐 흐름에서 화면이 바뀌는 곳 수. 테스트 화면 끝 ‘화면 N개’가 있으면 그 숫자</span></div>')
+    return (win('예시 — 세 그림 맨 위 한 줄', t, '캔버스')
+            + caption('숫자는 내가 센 값으로 채운다. 목표(전후 비교 G13 · G14)보다 많으면 어느 상자 때문인지 한 마디'))
+
+_SCR = [('오늘 반 목록', '○', '×', '반 · 수업 시간 · 올림/아직', '기본 · 빈(오늘 수업 없음) · 완료'),
+        ('사진 미리보기', '○', '○', '고른 사진 · N장 올리기', '기본 · 올리는 중 · 오류'),
+        ('확인', '○', '○', '반 · 날짜 · 시험 종류', '기본 · 빈 칸 오류'),
+        ('반 고르기', '×', '○', '오늘 반만 · 검색칸', '기본 · 검색 결과 없음')]
+def _scr_table(stage):
+    rows = []
+    for n, a, b, info, st in _SCR:
+        rows.append([n, a, b] + ([info, st] if stage == 2 else ['', '']))
+    return _grid(['화면', 'A', 'B', '보여 줄 정보', '상태'], rows, '1fr 16px 16px 1.2fr 1.2fr', 9)
+
+@mini('screen_list_example')
+def screen_list_example():
+    return (win('예시 — FigJam 표, 화면 이름과 A · B만 채운 모습', _scr_table(1), '캔버스')
+            + caption('흐름 상자 중 화면이 바뀌는 것만 줄로. 휴대폰 사진 고르기 창은 앱 화면이 아니라 줄에 넣지 않는다'))
+
+@mini('screen_state_example')
+def screen_state_example():
+    return (win('예시 — 정보 · 상태까지 채운 모습', _scr_table(2), '캔버스')
+            + caption('상태는 이 화면에서 실제로 생길 수 있는 것만. 누가 보나 칸은 표 맨 아래 한 줄로 따로 적어도 된다(선생님만 올림 · 나와 L은 보기만)'))
+
+@mini('screen_check_example')
+def screen_check_example():
+    g = _grid(['HMW (사례 요약 18행)', '푸는 화면', '있나'],
+              [['1 잊지 않기', '오늘 반 목록 ‘아직’ 표시', ('✓', 'color:#15803D;font-weight:700')],
+               ['2 반 · 날짜 헤매지 않기', '확인 (반 · 날짜 채워짐)', ('✓', 'color:#15803D;font-weight:700')],
+               ['3 사진 찾는 시간 줄이기', '+ → 바로 사진 고르기', ('✓', 'color:#15803D;font-weight:700')],
+               ['(빠진 것)', '올린 뒤 고치기 · 지우기', ('없음 → 줄 추가', 'color:#DC2626')]],
+              '1.2fr 1.3fr 70px', 9.5)
+    return (win('예시 — 표 옆 메모 (빠진 것 확인)', g, '캔버스')
+            + caption('질문마다 그 문제를 푸는 화면이 표에 있으면 ✓. 없으면 줄을 더하거나, 이번엔 안 푼다고 이유 한 줄'))
+
+@mini('option_layers')
+def option_layers():
+    lay = (row(ic('frame') + '<b>메뉴 옵션 선택-기본</b>', '↓ · 390×844')
+           + row(ic('frame') + 'header', '메뉴 이름 · 가격', indent=1)
+           + row(ic('frame') + 'content', '↓ · W Fill · H Fill', indent=1)
+           + row(ic('frame') + 'option-group', '↓ · W Fill', indent=2)
+           + row(ic('text') + 'title', '가격 (필수)', indent=3)
+           + row(ic('inst') + 'list-item × 2', 'W Fill', hl=True, indent=3)
+           + row(ic('frame') + 'option-group', '추가 선택 (선택)', indent=2)
+           + row(ic('frame') + 'bottom-bar', '→ · 담기 button W Fill', indent=1))
+    item = (row(ic('comp') + '<b>list-item</b>', '→ 가로 · 세로 가운데', hl=True)
+            + row(ic('frame') + 'radio-button / checkbox', '20×20', indent=1)
+            + row(ic('text') + 'label', 'W Fill (가운데를 채움)', indent=1)
+            + row(ic('text') + 'price', '+500원 · 오른쪽 끝', indent=1))
+    look = (f'<div style="width:180px;margin:6px auto;border:1px solid #9CA3AF;border-radius:8px;font-size:10px;overflow:hidden">'
+            f'<div style="padding:4px 6px;font-weight:700">가격 <span style="color:#DC2626;font-weight:400">필수</span></div>'
+            f'<div style="display:flex;gap:4px;align-items:center;padding:2px 6px;border:1px dashed #C7D2FE"><span>◉</span><span style="flex:1">기본</span><span>9,000원</span></div>'
+            f'<div style="display:flex;gap:4px;align-items:center;padding:2px 6px;border:1px dashed #C7D2FE"><span>○</span><span style="flex:1">곱빼기</span><span>+2,000원</span></div>'
+            f'<div style="padding:4px 6px;font-weight:700">추가 선택 <span style="color:{SUB};font-weight:400">선택</span></div>'
+            f'<div style="display:flex;gap:4px;align-items:center;padding:2px 6px;border:1px dashed #C7D2FE"><span>☐</span><span style="flex:1">치즈 추가</span><span>+500원</span></div>'
+            f'<div style="background:#22C3C3;color:#fff;text-align:center;padding:4px;margin:4px 6px;border-radius:4px">담기</div></div>')
+    return (win('list-item 부품 안', item, '레이어 패널')
+            + win('레이어 패널 — 다 만든 화면 구조', lay, '레이어 패널')
+            + win('캔버스 — 다 만든 모양 (점선 = list-item 한 줄)', look, '캔버스')
+            + caption('label이 W Fill이라 가격이 늘 오른쪽 끝에 붙는다. 필수 줄은 radio-button, 선택 줄은 checkbox만 바꾼 같은 list-item. 메뉴 이름 · 가격은 지어낸 예다'))
+
+@mini('weekly_case01_example')
+def weekly_case01_example():
+    g = _grid(['항목', '예'],
+              [['이번 주 결과물', 'As-is 완성 · HMW 3개 · 스케치 · A/B 결정 · To-be · 화면 목록'],
+               ['넘친 블록 · 몇 분', '12/11 평가표 +20분'],
+               ['못 끝낸 것 → 언제', 'B 흐름 → 12/13 오전 앞 30분'],
+               ['사례에 쓸 결정', '문제: 반 · 날짜에서 헤맴 → 선택지: 반 목록형 · 만들기형 → 고른 이유: 화면 수 → 결과: 테스트 뒤'],
+               ['채용 기준 빈 칸', '코드 프로토타입 → 12/10 테스트 화면으로 채움']],
+              '86px 1fr', 9.5)
+    return (win('예시 — 앱 ‘주간 회고’ 채운 모습', g, '앱 기입표')
+            + caption('숫자 · 날짜는 예시다. 이번 주에 실제로 한 것으로 바꿔 적는다'))
