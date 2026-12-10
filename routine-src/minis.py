@@ -740,3 +740,85 @@ def chat_layers():
     return (win('레이어 패널 — 다 만든 구조', lay, '레이어 패널')
             + win('캔버스 — 다 만든 모양 (점선 = message-row 폭)', look, '캔버스')
             + caption('말풍선 부품은 하나(◆ chat-bubble). 왼쪽 · 오른쪽은 감싼 줄 message-row의 정렬로, 내 말 색은 인스턴스 Fill만 바꾼다. 대화는 지어낸 예시다'))
+
+# ───────────── 12/10 해결 아이디어 스케치 — 카드마다 결과 예시
+def _paper(inner, w='100%'):
+    return (f'<div style="width:{w};box-sizing:border-box;background:#FFFEF7;border:1px solid #D6D3C4;border-radius:3px;'
+            f'padding:6px 8px;font-size:10.5px;line-height:1.45;font-family:inherit">{inner}</div>')
+
+def _ph(lines, h=64, w=46):
+    """손으로 대충 그린 휴대폰 화면 (lines = 화면 안 글자 줄)"""
+    body = ''.join(f'<div style="border:1px solid #9CA3AF;border-radius:2px;padding:0 2px;margin:2px 0;font-size:7.5px;line-height:1.25;'
+                   f'background:{bg}">{E(t)}</div>' for t, bg in lines)
+    return (f'<div style="width:{w}px;height:{h}px;border:1.5px solid #374151;border-radius:6px;padding:4px 3px;box-sizing:border-box;'
+            f'background:#fff;overflow:hidden;margin:0 auto">{body}</div>')
+
+@mini('similar_app_memo_example')
+def similar_app_memo_example():
+    rows = [('카카오톡 사진 보내기', '사진을 고르면 그 자리에 바로 ‘전송’ 버튼이 뜬다 → 다른 화면으로 안 넘어간다'),
+            ('당근 판매글 쓰기', '사진 · 제목 · 가격을 한 화면에서 위에서 아래로 채운다'),
+            ('휴대폰 기본 캘린더', '새 일정을 누르면 오늘 날짜가 미리 골라져 있다')]
+    body = ''.join(f'<div style="margin:2px 0"><b>{E(a)}</b><br><span style="color:{SUB}">{E(b)}</span></div>' for a, b in rows)
+    return (win('예시 — 메모장 (앱마다 한 줄)', f'<div style="padding:6px 8px;font-size:11px;line-height:1.4">{body}</div>', '캔버스')
+            + caption('캡처 3장 + 이 메모 3줄이면 끝. ③에서 아이디어가 막히면 이 방법을 가져다 그린다'))
+
+@mini('hmw_paper_example')
+def hmw_paper_example():
+    q = [('시험 앱을 잊거나 미룬다', '어떻게 하면 선생님이 중심업무에 적을 때 시험 앱도 잊지 않고 올릴 수 있을까?'),
+         ('반 · 날짜를 찾다 헤맨다', '어떻게 하면 선생님이 반과 날짜를 찾느라 헤매지 않고 바로 올릴 수 있을까?'),
+         ('답지가 없으면 나와 L이 막힌다', '어떻게 하면 답지가 늦게 와도 나와 L이 시험 준비와 채점을 미루지 않을 수 있을까?')]
+    inner = ''.join(f'<div style="margin:3px 0"><span style="color:{SUB};font-size:9.5px">문제 {i+1} · {E(p)}</span><br>'
+                    f'<b>Q{i+1}. {E(t)}</b></div>' for i, (p, t) in enumerate(q))
+    bad = (f'<div style="margin-top:5px;padding-top:4px;border-top:1px dashed #D6D3C4;font-size:9.5px">'
+           f'<span style="color:#DC2626">✕ 어떻게 하면 <u>알림</u>으로 답지를 올리게 할까?</span> ← 답(알림)이 이미 정해져 있다</div>')
+    return (win('예시 — 종이 맨 위에 적은 질문 3개', _paper(inner + bad), '캔버스')
+            + caption('회색 작은 글자 = 사례 요약 5행에서 가져온 문제, 굵은 글자 = 종이에 적는 질문'))
+
+@mini('crazy8_example')
+def crazy8_example():
+    cells = [
+        ('오늘 수업 반이 맨 위', [('오늘 수업', '#DBEAFE'), ('중2 A반', '#fff'), ('중3 B반', '#fff'), ('전체 반 ▾', '#F3F4F6')]),
+        ('내 반만 보기', [('내 반 4개', '#DBEAFE'), ('중2 A', '#fff'), ('중3 B', '#fff')]),
+        ('올린 반은 체크', [('중2 A ✓', '#DCFCE7'), ('중3 B', '#fff'), ('고1 C ✓', '#DCFCE7')]),
+        ('날짜는 오늘로 미리', [('사진', '#F3F4F6'), ('날짜: 오늘', '#DBEAFE'), ('올리기', '#1F2937')]),
+        ('사진 먼저, 반은 나중', [('📷 찍기', '#F3F4F6'), ('반 고르기', '#fff'), ('끝', '#fff')]),
+        ('최근 올린 반 다시', [('최근: 중2 A', '#DBEAFE'), ('다른 반', '#fff')]),
+        ('반을 검색', [('🔍 중2', '#F3F4F6'), ('중2 A반', '#fff'), ('중2 B반', '#fff')]),
+        ('한 화면에 다', [('반 ▾', '#fff'), ('날짜 ▾', '#fff'), ('사진 +', '#F3F4F6'), ('올리기', '#1F2937')]),
+    ]
+    grid = ''.join(
+        f'<div style="border:1px dashed #B8B4A3;padding:4px 2px 3px;text-align:center">'
+        f'<div style="font-size:8px;color:{SUB};text-align:left">{i+1}</div>'
+        + _ph([(t, bg if bg != '#1F2937' else '#E5E7EB') for t, bg in ph])
+        + f'<div style="font-size:8.5px;margin-top:2px;line-height:1.2">{E(name)}</div></div>'
+        for i, (name, ph) in enumerate(cells))
+    inner = (f'<div style="font-size:10px;font-weight:700;margin-bottom:4px">Q2. 반과 날짜를 헤매지 않고 바로 올리려면?</div>'
+             f'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px dashed #B8B4A3">{grid}</div>')
+    return (win('예시 — A4 한 장, 질문 2를 8칸 채운 모습', _paper(inner), '캔버스')
+            + caption('접은 선 = 점선 칸. 칸마다 1분, 휴대폰 화면 네모 + 글자 몇 개 + 아래 한 줄 이름. 이 정도로 대충 그리면 된다. 같은 방식으로 Q1 · Q3도 한 장씩'))
+
+@mini('big_sketch_example')
+def big_sketch_example():
+    ph = (f'<div style="width:120px;border:2px solid #374151;border-radius:12px;padding:8px 6px;margin:0 auto;font-size:9.5px;line-height:1.3;background:#fff">'
+          f'<div style="font-weight:700;margin-bottom:4px">답지 올리기</div>'
+          f'<div style="border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px;margin:3px 0;background:#DBEAFE">오늘 수업 반<br>중2 A ✓ · 중3 B</div>'
+          f'<div style="border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px;margin:3px 0">날짜: 오늘 (12/10)</div>'
+          f'<div style="border:1px dashed #9CA3AF;border-radius:3px;height:34px;display:grid;place-items:center;margin:3px 0;color:{SUB}">📷 답지 사진</div>'
+          f'<div style="background:#374151;color:#fff;border-radius:3px;text-align:center;padding:3px;margin-top:4px">올리기</div></div>')
+    note = (f'<div style="margin-top:6px;font-size:10px"><b>이름:</b> 오늘 수업 반 먼저 (Q2 · 칸 1 + 3 + 4 합침)<br>'
+            f'<b>무엇이 줄어드나:</b> 반 목록 스크롤과 날짜 고르는 화면 2개가 없어진다</div>')
+    return (win('예시 — 새 종이에 크게 다시 그린 안 하나', _paper(ph + note), '캔버스')
+            + caption('8칸 그림 몇 개를 합쳐도 된다. 화면 아래 두 줄(이름 · 무엇이 줄어드나)이 있으면 끝. 이렇게 3~4장'))
+
+@mini('figjam_ideas_example')
+def figjam_ideas_example():
+    def card(t, s):
+        return (f'<div style="display:flex;gap:5px;align-items:center;margin:3px 0">'
+                f'<div style="width:46px;height:34px;background:#E5E7EB;border:1px solid #9CA3AF;display:grid;place-items:center;font-size:8px;color:{SUB}">종이 사진</div>'
+                f'<div style="background:#FEF3C7;padding:3px 5px;font-size:9.5px;line-height:1.3">{E(t)}<br><span style="color:{SUB}">{E(s)}</span></div></div>')
+    body = (f'<div style="margin:6px;border:1.5px solid #9CA3AF;border-radius:6px;padding:4px 6px">'
+            f'<div style="font-size:10px;font-weight:700;color:{SUB}">아이디어</div>'
+            + card('8칸 · Q1', '크레이지 8 한 장') + card('8칸 · Q2', '크레이지 8 한 장') + card('8칸 · Q3', '크레이지 8 한 장')
+            + card('오늘 수업 반 먼저', 'Q2 · 반 · 날짜 화면 2개가 없어진다') + '</div>')
+    return (win('예시 — FigJam ‘아이디어’ 섹션', body, '캔버스')
+            + caption('왼쪽 = 올린 종이 사진, 오른쪽 노란 메모 = 이름 · 어느 질문인지. 8칸 3장 + 크게 그린 3~4장이 다 있으면 끝'))
