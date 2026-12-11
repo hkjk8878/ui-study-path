@@ -1003,3 +1003,139 @@ def weekly_case01_example():
               '86px 1fr', 9.5)
     return (win('예시 — 앱 ‘주간 회고’ 채운 모습', g, '앱 기입표')
             + caption('숫자 · 날짜는 예시다. 이번 주에 실제로 한 것으로 바꿔 적는다'))
+
+# ═════════════ 12/11 밤 점검 — 12/13 와이어 A · 연결 · 앱 뜯어보기 ═════════════
+GRAY = '#E5E5E5'
+def _wf(name, body, w=104, hl=False, tag_=''):
+    """회색 와이어 화면 한 장: 위에 Frame 이름, 안은 회색 상자와 실제 문구"""
+    bd = BLUE if hl else '#9CA3AF'
+    return (f'<div style="width:{w}px;flex:none">'
+            f'<div style="font-size:8.5px;color:{SUB};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{E(name)}'
+            + (f' <span style="color:#fff;background:{BLUE};border-radius:3px;padding:0 3px">{E(tag_)}</span>' if tag_ else '') + '</div>'
+            f'<div style="border:1.5px solid {bd};border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px">{body}</div></div>')
+def _g(t, bold=False, h=None, center=False, dark=False):
+    st = f'background:{"#6B7280" if dark else GRAY};color:{"#fff" if dark else INK};border-radius:3px;padding:2px 4px;'
+    if h: st += f'min-height:{h}px;'
+    if bold: st += 'font-weight:700;'
+    if center: st += 'text-align:center;'
+    return f'<div style="{st}">{E(t)}</div>'
+def _gr(a, b='＋'):
+    return (f'<div style="display:flex;justify-content:space-between;align-items:center;background:{GRAY};border-radius:3px;padding:2px 4px">'
+            f'<span>{E(a)}</span><b>{E(b)}</b></div>')
+
+def _wire_list(): return _g('오늘 시험 올리기', True) + _g('12/14(월) 오늘') + _gr('TPG 14:10 · 아직') + _gr('TPC 15:30 · 아직') + _gr('TPH 16:50 · 올림', '✓')
+def _wire_preview(): return _g('TPG 답지 올리기', True) + _g('사진 2장', h=56, center=True) + _g('시험 종류: 단어') + _g('2장 올리기', center=True, dark=True)
+def _wire_done(): return _g('TPG 올렸어요', True) + _g('12/14 · 단어 · 사진 2장', h=40) + _g('반 목록으로', center=True, dark=True)
+
+@mini('wire_frames_example')
+def wire_frames_example():
+    sec = (f'<div style="border:1.5px dashed #9CA3AF;border-radius:6px;padding:4px 6px 8px;background:#FAFAFA">'
+           f'<div style="font-size:9.5px;font-weight:700;margin-bottom:4px">와이어 A <span style="color:{SUB};font-weight:400">(Section)</span></div>'
+           f'<div style="display:flex;gap:6px">'
+           + _wf('A-오늘 반 목록', '', 70, hl=True) + _wf('A-사진 미리보기', '', 70) + _wf('A-완료', '', 70) + '</div></div>')
+    lay = (row(ic('frame') + '<b>와이어 A</b>', 'Section') + row(ic('frame') + 'A-오늘 반 목록', '390×844', indent=1, hl=True)
+           + row(ic('frame') + 'A-사진 미리보기', '390×844', indent=1) + row(ic('frame') + 'A-완료', '390×844', indent=1))
+    return (win('캔버스 — 섹션 안에 빈 화면 Frame (화면 목록 순서대로)', f'<div style="padding:6px">{sec}</div>', '캔버스')
+            + win('레이어 패널 — 같은 모습', lay, '레이어 패널')
+            + caption('Frame 이름 = A- + FigJam 화면 목록의 화면 이름. 화면 이름 · 개수는 예시다. 내 화면 목록의 A ○ 줄대로 만든다'))
+
+@mini('wire_gray_example')
+def wire_gray_example():
+    body = (f'<div style="display:flex;gap:6px;padding:6px;overflow:hidden">'
+            + _wf('A-오늘 반 목록', _wire_list()) + _wf('A-사진 미리보기', _wire_preview()) + _wf('A-완료', _wire_done()) + '</div>')
+    return (win('예시 — 회색 상자 + 실제 문구로 채운 화면', body, '캔버스')
+            + caption('버튼에 ‘확인’ · ‘다음’ 대신 하는 일을 그대로 쓴다(‘2장 올리기’). 반 이름 · 시간은 예시, 진한 회색 = 누르는 버튼'))
+
+@mini('wire_state_example')
+def wire_state_example():
+    err = _g('TPG 답지 올리기', True) + _g('사진을 올리지 못했어요. 인터넷을 확인해 주세요', h=40) + _g('다시 올리기', center=True, dark=True)
+    emp = _g('오늘 시험 올리기', True) + _g('12/13(일) 오늘') + _g('오늘은 수업이 없어요', h=50, center=True)
+    body = (f'<div style="display:flex;gap:6px;padding:6px;overflow:hidden">'
+            + _wf('A-사진 미리보기', _wire_preview()) + _wf('A-사진 미리보기-오류', err, hl=True) + _wf('A-오늘 반 목록-빈', emp, hl=True) + '</div>')
+    return (win('예시 — 기본 화면을 복제해 내용만 바꾼 상태 화면 (파란 테두리)', body, '캔버스')
+            + caption('상태 이름은 화면 목록 표 ‘상태’ 칸에서 그대로 가져온다. 상태 화면은 기본 화면 바로 아래에 둔다'))
+
+@mini('wire_memo_example')
+def wire_memo_example():
+    g = _grid(['막히던 곳 (사례 요약 5행)', 'A에서는'],
+              [['반 목록에서 멈춤 (E · A)', '오늘 수업 반만 보인다'],
+               ['‘이미 올렸나’ 끝까지 스크롤', '반마다 올림 / 아직이 보인다'],
+               ['날짜 고를 때 달력 탭과 헷갈림 (A)', '날짜 고르는 화면이 없다(오늘로 채워짐)'],
+               [('거친 화면 수', 'font-weight:700'), ('지금 E 18 · A 13 → A안 ○ (목표 5, 전후 비교 G13 · G14)', 'font-weight:700')]],
+              '1fr 1fr', 9.5)
+    return (win('예시 — 섹션 와이어 A 안 메모', g, '캔버스')
+            + caption('오른쪽 칸은 내가 그린 A대로 적는다. 못 푼 곳은 ‘A로도 못 풂’이라고 그대로 둔다'))
+
+@mini('proto_start_example')
+def proto_start_example():
+    tabs = (f'<div style="display:flex;gap:10px;padding:4px 8px;border-bottom:1px solid {LINE};font-weight:700">'
+            f'<span style="color:{OLD}">Design</span><span style="border-bottom:2px solid {INK}">Prototype</span></div>')
+    b = (tabs + row('<b>Flow starting point</b>', f'<span style="border:1.5px solid {BLUE};border-radius:3px;padding:0 5px;font-weight:700">+</span>', hl=True, note='눌러서 추가')
+         + row('▷ ' + rename('Flow 1', '답지 올리기'), indent=1))
+    can = (f'<div style="padding:6px 8px;font-size:10px"><span style="background:{BLUE};color:#fff;border-radius:3px;padding:1px 5px">▷ 답지 올리기</span>'
+           f'<div style="width:80px;height:60px;border:1.5px solid {BLUE};border-radius:6px;margin-top:3px;font-size:9px;padding:3px;color:{SUB}">A-오늘 반 목록</div></div>')
+    return (win('오른쪽 패널 — A-오늘 반 목록 Frame을 선택한 뒤', b, 'Prototype 탭')
+            + win('캔버스 — 성공하면 Frame 위에 파란 이름표', can, '캔버스')
+            + caption('이름은 패널 칸이나 캔버스 이름표를 더블클릭해서 바꾼다(Figma 도움말 Create and manage prototype flows)'))
+
+@mini('proto_link_example')
+def proto_link_example():
+    a = _wf('A-오늘 반 목록', _g('오늘 시험 올리기', True) + f'<div style="display:flex;justify-content:space-between;align-items:center;background:{GRAY};border:1.5px solid {BLUE};border-radius:3px;padding:2px 4px"><span>TPG · 아직</span><b>＋</b></div>' + _gr('TPC · 아직'), 96)
+    arr = (f'<div style="align-self:center;text-align:center;color:{BLUE};font-size:9px;min-width:40px">'
+           f'<span style="display:inline-grid;place-items:center;width:14px;height:14px;border-radius:7px;background:{BLUE};color:#fff">+</span><br>──→<br>끌어 놓기</div>')
+    bfr = _wf('A-사진 미리보기', _wire_preview(), 96, hl=True)
+    def fld(k, v, hl=False):
+        return row(f'<span style="color:{SUB}">{E(k)}</span>', f'<b style="color:{NEW if hl else INK}">{E(v)}</b>', hl=hl)
+    pop = fld('Trigger', 'On click') + fld('Action', 'Navigate to') + fld('도착 Frame', 'A-사진 미리보기', True)
+    return (win('캔버스 — TPG 줄 + 상자를 선택하면 오른쪽 끝에 파란 +', f'<div style="display:flex;gap:4px;padding:6px">{a}{arr}{bfr}</div>', '캔버스')
+            + win('끌어 놓으면 뜨는 Interaction 창 — 이 세 칸인지 확인만', pop, 'Prototype 탭'))
+
+@mini('proto_back_example')
+def proto_back_example():
+    t = (f'<div style="padding:6px 8px;font-size:10px;line-height:1.6">'
+         f'<span style="color:{BLUE}">──→</span> 앞으로: 반 목록 → 사진 미리보기 → 완료<br>'
+         f'<span style="color:#9333EA">←──</span> 뒤로: 사진 미리보기의 ‹ · 취소 → 반 목록<br>'
+         f'<span style="background:{BLUE};color:#fff;border-radius:3px;padding:0 4px">▷ 올리기 실패</span> 두 번째 시작점: A-사진 미리보기-오류<br>'
+         f'<span style="color:{BLUE}">──→</span> 오류 화면 ‘다시 올리기’ → 완료</div>')
+    return (win('예시 — 다 이은 연결 (흐름 2개)', t, '캔버스')
+            + caption('버튼 하나에는 On click 연결이 하나뿐이라 ‘올리기’에서 오류로 가는 선을 따로 못 만든다. 그래서 오류 화면을 두 번째 흐름의 시작점으로 둔다'))
+
+@mini('proto_present_example')
+def proto_present_example():
+    side = (f'<div style="width:86px;flex:none;border-right:1px solid {LINE};padding:4px;font-size:9px">'
+            f'<b>Flows</b><div style="background:{HL};padding:2px 3px;margin-top:3px">답지 올리기</div><div style="padding:2px 3px">올리기 실패</div></div>')
+    scr = _wf('', _g('오늘 시험 올리기', True) + f'<div style="background:{GRAY};border:2px solid {BLUE};border-radius:3px;padding:2px 4px">TPG · 아직 ＋</div>' + _gr('TPC · 아직'), 100)
+    memo = (f'<div style="font-size:9.5px;padding:4px 6px;align-self:center;color:{INK}">빈 곳을 누르면<br>누를 수 있는 곳에<br><b style="color:{BLUE}">파란 테두리</b>가 보인다</div>')
+    note = (f'<div style="padding:5px 8px;font-size:10px;border-top:1px solid {LINE}">섹션 메모 예: 끝까지 0분 40초 · 누른 횟수 3번 '
+            f'<span style="color:{SUB}">(지금 E 4분 · A 2분, 전후 비교 11 · 12행)</span></div>')
+    return (win('Present 화면 — 왼쪽 Flows 목록에서 흐름을 골라 누르기', f'<div style="display:flex;gap:6px;padding:6px">{side}{scr}{memo}</div>' + note, '캔버스')
+            + caption('왼쪽 목록이 안 보이면 아래 막대 왼쪽 끝의 사이드바 버튼을 누른다. 시간 · 횟수는 예시다'))
+
+@mini('tear_capture_example')
+def tear_capture_example():
+    shots = ''.join(f'<div style="width:52px;flex:none;text-align:center;font-size:8.5px"><div style="height:80px;border:1px solid #9CA3AF;border-radius:6px;background:#F9FAFB;'
+                    f'display:grid;place-items:center;color:{SUB}">{E(t)}</div>캡처 {i}</div>' for i, t in enumerate(['글쓰기 +', '사진 고르기', '제목 · 가격', '자세한 설명', '올리기 전'], 1))
+    return (win('예시 — 화면이 바뀔 때마다 캡처하고 번호를 붙인 모습', f'<div style="display:flex;gap:4px;padding:6px;overflow:hidden">{shots}</div>', '캔버스')
+            + caption('화면 이름은 예시다. 실제로 지나간 화면 그대로 찍고, 마지막 ‘올리기’는 누르지 않는다'))
+
+@mini('tear_answer_example')
+def tear_answer_example():
+    g = _grid(['질문', '내 답 (예시)'],
+              [['어떤 문제를 풀려고', '물건 사진만 찍으면 팔 글이 빨리 써지게 — 캡처 2'],
+               ['누구를 위한 것', '처음 파는 사람 — 캡처 3: 칸마다 예문이 있다'],
+               ['다른 방법은', '추측: 사진에서 제목을 자동으로 채우기'],
+               ['무엇을 포기했나', '한 화면에 칸이 많다 — 캡처 3 · 4'],
+               ['무엇으로 성공을 쟀나', '추측: 글쓰기를 시작한 사람 중 올린 비율']],
+              '1fr 1.6fr', 9.5)
+    return (win('예시 — 앱 기입표 「뜯어보기」', g, '앱 기입표')
+            + caption('답 끝에 근거 캡처 번호, 화면에서 못 본 것은 앞에 ‘추측:’. 답은 지어낸 예시다'))
+
+@mini('tear_check_example')
+def tear_check_example():
+    g = _grid(['줄', '끝이 근거나 추측인가', '고친 뒤'],
+              [['1', ('✓ 캡처 2', 'color:#15803D;font-weight:700'), ''],
+               ['4', ('✗ “칸이 많다”만 있음', 'color:#DC2626'), '→ “… — 캡처 3 · 4”'],
+               ['5', ('✓ 추측:', 'color:#15803D;font-weight:700'), '']],
+              '24px 1fr 1fr', 9.5)
+    return (win('예시 — 다섯 줄을 다시 읽고 고친 모습', g, '앱 기입표')
+            + caption('근거 번호도 ‘추측:’도 없는 줄만 고친다'))
