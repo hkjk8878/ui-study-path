@@ -957,7 +957,7 @@ def screen_state_example():
 
 @mini('screen_check_example')
 def screen_check_example():
-    g = _grid(['HMW (사례 요약 18행)', '푸는 화면', '있나'],
+    g = _grid(['HMW', '푸는 화면', '있나'],
               [['1 잊지 않기', '오늘 반 목록 ‘아직’ 표시', ('✓', 'color:#15803D;font-weight:700')],
                ['2 반 · 날짜 헤매지 않기', '확인 (반 · 날짜 채워짐)', ('✓', 'color:#15803D;font-weight:700')],
                ['3 사진 찾는 시간 줄이기', '+ → 바로 사진 고르기', ('✓', 'color:#15803D;font-weight:700')],
@@ -995,7 +995,7 @@ def option_layers():
 @mini('weekly_case01_example')
 def weekly_case01_example():
     g = _grid(['항목', '예'],
-              [['이번 주 결과물', 'As-is 완성 · HMW 3개 · 스케치 · A/B 결정 · To-be · 화면 목록'],
+              [['이번 주 결과물', '지금 흐름 · HMW 3개 · A · B 테스트 화면 · 바뀐 흐름 A · B · 화면 목록'],
                ['넘친 블록 · 몇 분', '12/11 평가표 +20분'],
                ['못 끝낸 것 → 언제', 'B 흐름 → 12/13 오전 앞 30분'],
                ['사례에 쓸 결정', '문제: 반 · 날짜에서 헤맴 → 선택지: 반 목록형 · 만들기형 → 고른 이유: 화면 수 → 결과: 테스트 뒤'],
