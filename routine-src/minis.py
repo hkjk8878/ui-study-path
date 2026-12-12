@@ -1146,3 +1146,9 @@ def tobe_done_a():
     return ('<img src="/assets/examples/tobe-a.png" alt="바뀐 흐름 A 완성 예시" '
             'style="width:100%;max-width:360px;border:1px solid #D1D5DB;border-radius:8px;display:block;margin:6px 0">'
             + caption('12/12에 만든 바뀐 흐름 A. 크게 보려면 시트 사례 요약의 ‘A 그림’ 링크'))
+
+
+@mini('screen_list_ai')
+def screen_list_ai():
+    return ('<img src="/assets/examples/screen-list-ai.png" alt="화면 목록 · 상태 AI 초안" style="width:100%;max-width:560px;border:1px solid #D1D5DB;border-radius:8px;display:block;margin:6px 0">'
+            + caption('12/12 AI 초안. 테스트 화면 A · B 기준. 크게 보려면 시트 사례 요약의 ‘표 그림’ 링크'))
