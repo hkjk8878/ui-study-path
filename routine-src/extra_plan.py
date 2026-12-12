@@ -412,6 +412,7 @@ def apply(weeks):
     week6h(weeks)   # 12/8 14:31 사용자: 성공 기준을 목표 3줄(30분)로 줄임
     week6i(weeks)   # 12/10 밤 점검: 12/11 · 12/12 카드마다 예시 그림 · 결정 기록 18행 · To-be FigJam · 메뉴 옵션 구조 · 12/21 이후 옛 주제 · 1월 사례 쓰기 순서
     week6j(weeks)   # 12/11 밤 점검: 12/13 와이어 A · 연결 · 뜯어보기 카드마다 예시 그림, A안 화면 이름, 오류 길 = 두 번째 흐름
+    week6k(weeks)   # 12/12 14:03 사용자: 새 블록 형식(목적 · 넣을 곳 · 할 일 3개 · 다 된 모습 그림) — 12/12 09:00부터
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -2977,3 +2978,29 @@ def week6j(weeks):
     # 일 제목(옛 계획 이름)을 실제 블록에 맞춤
     _day(weeks, '2026-12-13').title = '와이어프레임 A · 연결'
     _day(weeks, '2026-12-12').title = 'To-be 흐름 · 화면 목록'
+
+
+def week6k(weeks):
+    # 12/12 사용자 요청: 블록은 목적 한 줄 + 넣을 곳(포트폴리오 › 사례 페이지 › 단계) + 할 일 3개 이하 + 다 된 모습 그림.
+    # 따라 하는 조작(Figma · FigJam)만 따로 자세히. 행 번호 · 칸 이름 · ‘재료/쓸 곳’ 나열 금지.
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    tb = find('2026-12-12', '09:00')
+    tb.title = '바뀐 흐름 A · B 그리기'
+    tb.why = 'A안·B안으로 바꾸면 선생님 일이 얼마나 줄어드는지 한눈에 보이게 한다.'
+    tb.purpose_label = '목적'
+    tb.place = '포트폴리오 › 사례 페이지 › 9 해결안'
+    tb.steps = (
+        '① 지금 흐름 그림을 옆에 띄우고, 선생님 줄에 A안 순서대로 상자를 놓는다. 바뀐 단계는 초록.\n'
+        '② 지금 흐름에서 없어진 단계는 점선, A안으로도 남는 문제는 분홍으로 적는다.\n'
+        '③ A를 복사해 B안으로 고치고, 맨 위에 화면 수 한 줄을 쓴다(테스트 HTML 끝 “화면 N개”).',
+        '다 된 모습 (A안 · B도 같은 모양으로 한 장 더)\n그림:tobe_done_a',
+        'FigJam 조작\n'
+        '섹션: 아래 도구 막대 Section(Shift+S) → 빈 곳 끌기 → 이름 더블클릭\n'
+        '상자: 도형 → 사각형 → 글자 입력 · 색은 위 막대에서\n'
+        '복사: 섹션 선택 → Ctrl+D',
+    )
+    tb.out = 'FigJam 바뀐 흐름 A · B (두 장)'
+    # chk는 기록 칸 라벨이라 그대로 둔다(verify_past)

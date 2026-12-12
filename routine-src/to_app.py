@@ -28,7 +28,9 @@ def sched(b, weekend, steps=None):
     steps = list(b.steps) if steps is None else steps
     out = []
     if getattr(b, 'why', ''):
-        out.append(f'<section class="sx sx-why" style="background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px"><h4 style="margin:0 0 4px;color:#B45309">학습 목표</h4><p style="margin:0">{E(b.why)}</p></section>')
+        _pl = getattr(b, 'place', '')
+        _place = (f'<p style="margin:6px 0 0"><span style="display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E">넣을 곳: {E(_pl)}</span></p>' if _pl else '')
+        out.append(f'<section class="sx sx-why" style="background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px"><h4 style="margin:0 0 4px;color:#B45309">{E(getattr(b, "purpose_label", "학습 목표"))}</h4><p style="margin:0">{E(b.why)}</p>{_place}</section>')
     if b.res:
         rows = ''.join(f'<tr><td style="{TD}"><a target="_blank" rel="noopener noreferrer" href="{E(R[k][1])}">{E(R[k][0])}</a></td><td style="{TD}">{E(R[k][2])}</td></tr>' for k in b.res)
         out.append(f'<section class="sx sx-res"><h4>강의·자료</h4><table style="width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0"><thead><tr><th style="{TH}">자료 · 제목을 누르면 열림</th><th style="{TH};width:34%">길이·범위</th></tr></thead><tbody>{rows}</tbody></table></section>')

@@ -1139,3 +1139,10 @@ def tear_check_example():
               '24px 1fr 1fr', 9.5)
     return (win('예시 — 다섯 줄을 다시 읽고 고친 모습', g, '앱 기입표')
             + caption('근거 번호도 ‘추측:’도 없는 줄만 고친다'))
+
+
+@mini('tobe_done_a')
+def tobe_done_a():
+    return ('<img src="/assets/examples/tobe-a.png" alt="바뀐 흐름 A 완성 예시" '
+            'style="width:100%;max-width:360px;border:1px solid #D1D5DB;border-radius:8px;display:block;margin:6px 0">'
+            + caption('12/12에 만든 바뀐 흐름 A. 크게 보려면 시트 사례 요약의 ‘A 그림’ 링크'))
