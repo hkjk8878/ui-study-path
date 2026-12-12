@@ -203,6 +203,7 @@
 | 채팅 화면 (12/5 추가) | 말풍선 부품 `chat-bubble` 안 글자 `message` · 말풍선을 감싸 왼쪽(상대) · 오른쪽(내 것)으로 정렬하는 줄 `message-row` · 맨 아래 입력창 묶음 `input-bar`(안에 `icon` · `text-field`) — UI 따라 만들기 당근 채팅방 | message: 위 toast 안 `message`와 같은 말(SEED snackbar message) · message-row · input-bar: 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) · text-field: 6장 입력칸 이름 |
 | 화면 안 큰 사진 자리 (12/2 추가) | `product-image` (상품 사진 사각형 · UI 따라 만들기 당근 상품 상세 맨 위, 폭 Fill · 높이는 캡처에서 잰 값) | 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) |
 | 칩 한 줄 · 가게 카드 (12/7 추가) | 칩 부품 `chip`을 가로로 늘어놓은 줄 `chip-group` · 가게 카드 `card` 안 사진 사각형 `store-image` · 글자 묶음 `content`(`title` · `description`) — UI 따라 만들기 배민 가게 목록 | chip · card: Material 3 컴포넌트 이름 · chip-group: 위 `button-group`과 같은 ‘부품-group’ 형식 · store-image: 위 `product-image`와 같은 ‘그 밖’ 규칙 |
+| 2열 상품 목록 (12/12 추가) | 상품 카드 `card` 두 장을 가로로 묶은 줄 `product-row`(card는 각각 W Fill) — UI 따라 만들기 29CM 상품 목록(2열) | 위 `message-row`와 같은 ‘무엇-row’ 형식 |
 | 메뉴 옵션 (12/10 추가) | 옵션 한 줄 부품 `list-item` 안 `radio-button`(필수 · 동그라미) 또는 `checkbox`(선택 · 네모) · `label`(옵션 이름, W Fill) · `price` / 제목과 줄을 묶은 `option-group` · 맨 아래 `bottom-bar` 안 `button` — UI 따라 만들기 배민 메뉴 옵션 선택 | radio-button: Material 3 · Carbon · Primer 컴포넌트 이름(6장 규칙) · label: 8장 버튼 안 이름과 같게 · option-group: 위 ‘그 밖’ 규칙 |
 
 ---
