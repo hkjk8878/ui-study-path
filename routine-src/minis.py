@@ -1281,3 +1281,48 @@ def pilot_done():
                ['과업 1 · 2 사이에 첫 화면으로 돌아가기', '과업 2를 올리기 화면에서 시작해 헤맴']], '1.5fr 1fr', 9.5)
     return (win('다 된 모습 — 테스트 계획 메모 맨 아래 ‘파일럿으로 고친 점’', g, '앱 기입표')
             + caption('고친 점은 사례 페이지 테스트 방법 단락에 한 줄로 들어간다. 내용은 지어낸 예시다'))
+
+
+# ═════════════ 12/15 일정 조정 — 저녁에 A 프로토타입 연결 · B 만들기형 3장 (형진 님 실제 와이어 A 화면 이름) ═════════════
+def _arr(c=None, t='→'):
+    return f'<div style="align-self:center;color:{c or BLUE};font-size:11px;flex:none">{t}</div>'
+
+@mini('proto_a_real_done')
+def proto_a_real_done():
+    tag = lambda t: f'<span style="background:{BLUE};color:#fff;border-radius:3px;padding:0 4px;font-size:8.5px">▷ {E(t)}</span>'
+    lst = _g('시험 목록', True) + _gr('TPG 14:10 · 아직', '＋') + _gr('TPC 15:30 · 아직', '＋') + _g('반 설정 ⚙', center=True)
+    add = _g('시험 추가', True) + _g('반 · 날짜') + _g('시험 내용', h=18) + _g('다음', center=True, dark=True)
+    up = _g('올리기', True) + _g('답지 사진', h=30, center=True) + _g('올리기', center=True, dark=True)
+    line = (f'<div style="display:flex;gap:3px;align-items:flex-start"><div>{tag("답지 올리기")}{_wf("시험 목록", lst, 66)}</div>'
+            + _arr() + _wf('시험 추가', add, 66) + _arr() + _wf('올리기', up, 66) + '</div>')
+    pop = _g('재시험 대상 올릴까요?', True) + _g('취소 · 올리기', center=True)
+    cls = _g('반 설정', True) + _g('내 반 고르기', h=22) + _g('저장', center=True, dark=True)
+    extra = (f'<div style="display:flex;gap:6px;margin-top:6px;align-items:flex-start">'
+             f'<div style="font-size:9px;color:{SUB};width:70px">시험 목록의 재시험 버튼 → <b style="color:#9333EA">Open overlay</b></div>'
+             + _wf('재시험 창', pop, 70, hl=True, tag_='창') +
+             f'<div style="font-size:9px;color:{SUB};width:60px">반 설정 ⚙ → Navigate to</div>' + _wf('반 설정', cls, 66) + '</div>')
+    return (win('다 된 모습 — 와이어 A 섹션 (화면 이름은 내 파일 그대로)', f'<div style="padding:6px;overflow:hidden">{line}{extra}</div>', '캔버스')
+            + caption('파란 화살표 = 누르면 넘어가는 연결. 재시험 창은 화면 위에 뜨는 창이라 Open overlay로 잇는다. 화면 안 문구는 예시다'))
+
+@mini('overlay_link_example')
+def overlay_link_example():
+    def fld(k, v, hl=False):
+        return row(f'<span style="color:{SUB}">{E(k)}</span>', f'<b style="color:{NEW if hl else INK}">{E(v)}</b>', hl=hl)
+    pop = (fld('Trigger', 'On click') + fld('Action', 'Open overlay', True) + fld('도착 Frame', '재시험 창')
+           + fld('Position', 'Center') + fld('Close when clicking outside', '체크', True))
+    return (win('재시험 버튼에서 + 를 재시험 창으로 끌어 놓은 뒤 뜨는 Interaction 창', pop, 'Prototype 탭')
+            + caption('Action 칸 Navigate to ▾ → Open overlay로 바꾸면 Position 칸이 나타난다. 창의 취소 버튼은 Interactions 칸 + → On click → Close overlay'))
+
+@mini('b_make_three_done')
+def b_make_three_done():
+    first = _g('시험 목록', True) + _g('TPH 16:50 · 올림 ✓') + _g('', h=34) + f'<div style="text-align:right"><span style="background:#6B7280;color:#fff;border-radius:10px;padding:1px 6px">＋ 만들기</span></div>'
+    pick = _g('사진 고르기', True) + _g('📷 찍기') + _g('최근 사진', h=40, center=True) + _g('다음', center=True, dark=True)
+    conf = _g('확인', True) + _g('반 ▾ TPG') + _g('날짜 ▾ 오늘') + _g('사진 1장', h=18, center=True) + _g('올리기', center=True, dark=True)
+    secB = (f'<div style="border:1.5px dashed #9CA3AF;border-radius:6px;padding:4px;background:#FAFAFA">'
+            f'<div style="font-size:9px;font-weight:700"><span style="background:{BLUE};color:#fff;border-radius:3px;padding:0 4px">▷ B 답지 올리기</span> 와이어 B</div>'
+            f'<div style="display:flex;gap:3px;align-items:flex-start">' + _wf('B-첫 화면', first, 72, hl=True, tag_='A 복제') + _arr()
+            + _wf('B-사진 고르기', pick, 72, hl=True, tag_='새') + _arr() + _wf('B-확인', conf, 72, hl=True, tag_='새') + '</div></div>')
+    note = (f'<div style="font-size:9.5px;padding:4px 6px">A와 다른 점: A는 반 줄의 ＋에서 시작(반 → 사진), B는 ＋ 만들기에서 시작(사진 → 반 · 날짜). '
+            f'반 설정 · 재시험 창은 A 것을 같이 쓰니 B에는 다시 그리지 않는다.</div>')
+    return (win('다 된 모습 — 와이어 B 3장과 연결', secB + note, '캔버스')
+            + caption('상자 · 버튼은 A에서 만든 컴포넌트를 Assets에서 끌어 쓴다. 문구는 예시다'))
