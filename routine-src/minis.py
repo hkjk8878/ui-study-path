@@ -1326,3 +1326,21 @@ def b_make_three_done():
             f'반 설정 · 재시험 창은 A 것을 같이 쓰니 B에는 다시 그리지 않는다.</div>')
     return (win('다 된 모습 — 와이어 B 3장과 연결', secB + note, '캔버스')
             + caption('상자 · 버튼은 A에서 만든 컴포넌트를 Assets에서 끌어 쓴다. 문구는 예시다'))
+
+@mini('upload_states_example')
+def upload_states_example():
+    red = lambda t: f'<div style="font-size:8px;color:#DC2626">{E(t)}</div>'
+    redbox = lambda t, h: f'<div style="background:#F3F4F6;border:1.5px solid #DC2626;border-radius:3px;padding:2px 4px;min-height:{h}px">{E(t)}</div>'
+    base = (_g('TPG 답지 올리기', True) + _lab('날짜') + _g('오늘') + _lab('내용') + _g('예: 단어 Day 12', h=16)
+            + _lab('답지 사진') + _g('＋ 사진', h=22, center=True) + _lab('사진이나 내용을 넣으면 올릴 수 있어요')
+            + _g('올리기 (흐리게)', center=True))
+    miss = (_g('TPG 답지 올리기', True) + _lab('날짜') + _g('오늘') + _lab('내용') + redbox('', 16)
+            + _lab('답지 사진') + redbox('＋ 사진', 22) + red('사진이나 내용 중 하나는 꼭 넣어 주세요') + _g('올리기 (흐리게)', center=True))
+    fail = (_g('TPG 답지 올리기', True) + f'<div style="background:#FEE2E2;border-radius:3px;padding:2px 4px;font-size:8.5px">사진을 올리지 못했어요. 인터넷 연결을 확인하고 다시 올려 주세요</div>'
+            + _lab('답지 사진') + _g('사진 2장 (그대로)', h=22, center=True) + _g('다시 올리기', center=True, dark=True))
+    done = _g('TPG 답지를 올렸어요 ✓', True) + _g('', h=40) + _g('시험 목록으로', center=True, dark=True)
+    body = (f'<div style="display:flex;gap:5px;padding:6px;overflow-x:auto">'
+            + _wf('올리기-기본', base, 92) + _wf('올리기-빠짐', miss, 92, hl=True, tag_='새')
+            + _wf('올리기-실패', fail, 92, hl=True, tag_='새') + _wf('올리기-완료', done, 80, hl=True, tag_='새') + '</div>')
+    return (win('다 된 모습 — 올리기 화면 하나를 상황별로 4장', body, '캔버스')
+            + caption('기본 = 처음 연 화면. 빠짐 = 사진 · 내용 둘 다 없이 올리기를 눌렀을 때(빨간 테두리 + 빨간 안내). 실패 = 인터넷이 끊겨 못 올렸을 때(넣은 사진은 그대로). 완료 = 다 올렸을 때. 이미 있는 화면은 다시 만들지 않는다'))
