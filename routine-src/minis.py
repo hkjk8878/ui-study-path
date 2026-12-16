@@ -1417,3 +1417,18 @@ def test_day2_done():
               '50px 26px 1fr 1fr 40px 1fr', 8.5)
     return (win('다 된 모습 — 시트 A · B 테스트 표에 T3 4줄 추가', g, '앱 기입표')
             + caption('숫자 · 한 말은 지어낸 예시다. 한 말은 “따옴표”, 내 생각은 [대괄호]로 따로 적는다'))
+
+@mini('test_prep_html_done')
+def test_prep_html_done():
+    memo = _grid(['', '휴대폰 메모 한 장'],
+                 [['과업 1', '“오늘 TPG 단어 시험 답지를 여기서 올려 주세요.”'],
+                  ['과업 2', '“TPC 반 답지도 올렸는지 확인하고, 안 올렸으면 올려 주세요.”'],
+                  ['A 주소', '[앱 주소]/test/a-class-list.html'],
+                  ['B 주소', '[앱 주소]/test/b-create-button.html'],
+                  ['순서', 'T1 A → B · T2 B → A (오늘 13:30) · T3 A → B (내일 13:30)'],
+                  ['물을 것', '끝나고 “둘 중 어느 쪽이 더 편하셨어요? 왜요?” 하나만']], '52px 1fr', 9.5)
+    msg = (f'<div style="padding:6px 8px;font-size:10px"><span style="background:#FEF3C7;border-radius:8px;padding:3px 7px;display:inline-block">'
+           f'선생님, 오늘 1시 30분에 10분만 시간 괜찮으실까요? 시험 앱 올리는 화면 두 가지를 눌러 봐 주시면 돼요.</span></div>')
+    return (win('다 된 모습 1 — 휴대폰 메모 (테스트 때 이것만 보고 진행)', memo, '앱 기입표')
+            + win('다 된 모습 2 — 선생님께 보낸 확인 메시지 (예)', msg, '캔버스')
+            + caption('테스트는 Figma가 아니라 이미 만든 테스트 화면 A · B(휴대폰 브라우저)로 한다. 반 이름 · 문장은 예시다'))

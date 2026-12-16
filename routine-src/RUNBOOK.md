@@ -135,6 +135,8 @@ python3 md_gen.py                                 # out_md/ → 프로젝트 문
 
 - 12/16 밤 점검(extra_plan.week7d): 12/17 08:00은 week7c가 파일럿을 할 일 뒤에 ‘먼저 …’로 붙여 순서가 거꾸로였다 → 파일럿을 할 일 ①로 넣고 3개로 다시 씀. 그림 test_ready_done 과업 2 문장을 12/16 10:10 과업 문장과 같게. 12/18 전부 새 형식: 하루 제목 ‘A · B 테스트 2일차 (T3)’, 08:00 핵심 발견 줄은 직접(본 사람이 써야 근거) · A · B 숫자는 AI 정리 후 확인만, 13:30 T3는 T1 · T2 블록과 같은 진행, 22:00 쿠팡 장바구니 CART_ROWS(list-item = checkbox · product-image · info W Fill, list H Fill로 bottom-bar를 아래에). 그림 test_day1_sum_done · test_day2_done. 시트에 ‘A · B 테스트 표’는 아직 없다(12/16 10:10에 AI가 만들 예정).
 
+- (12/17 00:35 형진 님 요청 · extra_plan.week7e) 12/16은 와이어 A 전체만 끝냄. 테스트는 테스트 화면 HTML(test/a-class-list.html · b-create-button.html)로 한다. 12/17 08:00-09:00 테스트 준비(과업 · 확인 메시지 · 기록 표 · 파일럿), 09:10 A 프로토타입 연결(bid w07d3n0), 12/18 13:50 E · A 빠른 확인(bid w07d4n0), 12/18 22:00 B 3장, 따라 만들기 10 → 12/20 22:00.
+
 ## 4. 하지 말 것
 - 오늘까지의 블록 기록 칸(recordSections) · 블록 id · 블록 순서 바꾸기
 - 실제 ‘하루’ 앱 코드 수정, 사용자 개인정보를 AI에 올리기
