@@ -419,6 +419,7 @@ def apply(weeks):
     week7a(weeks)   # 12/15 00:05 사용자 결정: 12/15 · 12/16 저녁에 A 프로토타입 연결 · B 3장, 따라 만들기 8 · 9와 AI 예외 찾기는 주말(12/19 · 12/20)로
     week7b(weeks)   # 12/15 밤 점검: 12/16 파일럿은 A로만(B는 그날 밤), 12/17 블록 전부 새 형식(목적 · 넣을 곳 · 할 일 3개 · 다 된 모습)
     week7c(weeks)   # 12/15 23:39 사용자 결정: 12/16 오전 = 와이어 A 마무리 + A 연결, 10:10 = 과업 · 선생님 부탁, 파일럿은 12/17 오전으로
+    week7d(weeks)   # 12/16 밤 점검: 12/17 08:00 파일럿을 할 일 ①로, 12/18 블록 전부 새 형식(테스트 2일차)
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -3637,3 +3638,89 @@ def week7c(weeks):
     st = [x.replace('어제 파일럿에서 고친 과업 문장', '파일럿에서 고친 과업 문장') if isinstance(x, str) else x for x in r.steps]
     st.insert(1, '먼저 파일럿 15분: 가족이나 지인에게 폰으로 A를 열어 주고 과업 1을 시켜 본다(없으면 처음 보는 사람이라 생각하고 직접). 문장을 되물으면 그 부분을 고친다. 그만큼 아래 ① · ②를 조금씩 줄인다.')
     r.steps = tuple(st)
+
+
+def week7d(weeks):
+    # 12/16 밤 점검. 12/17 08:00: week7c가 파일럿을 할 일 ①②③ 뒤에 ‘먼저 …’로 붙여서 순서가 거꾸로 보였다 → 할 일 3개 안에 넣어 다시 씀.
+    # 12/18 블록 전부를 12/12 새 형식으로. 하루 제목 ‘저해상도 와이어 A’는 12/7 당기기 전 옛 이름 → 테스트 2일차.
+    # 08:00 숫자 비교는 AI에게 맡기고(12/12 형진 님: 표 작업은 AI, 판단만) 핵심 발견 줄은 직접 쓴다(본 사람이 써야 하는 근거).
+    # 22:00 쿠팡 장바구니: 공통 ③ · ④대로 하면 아래 결제 바가 화면 아래에 붙지 않는다 → CART_ROWS. 시간 · 기록 칸 라벨(out · chk)은 그대로.
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+
+    pr = find('2026-12-17', '08:00')
+    figma = [x for x in pr.steps if isinstance(x, str) and x.startswith('Figma 조작')]
+    assert len(figma) == 1
+    pr.steps = (
+        '① 먼저 파일럿을 15분만 한다. 가족이나 지인에게 폰으로 A를 열어 주고 과업 1을 시켜 보고, 해 줄 사람이 없으면 처음 보는 사람이라 생각하고 직접 해 본다. 과업 문장을 되물은 곳은 문장이 헷갈린 곳이니 바로 고친다(25분).\n'
+        '② A 흐름 ‘답지 올리기’와 B 흐름 ‘B 답지 올리기’로 과업 1 · 2를 끝까지 눌러 보고, 멈추는 곳은 다시 잇는다. A와 B에서 같은 것을 가리키는 말도 하나로 맞춘다. 예를 들어 A는 ‘답지 사진’인데 B는 ‘답안 이미지’라면 둘 다 ‘답지 사진’으로 바꾼다. 어젯밤 B를 다 못 만들었으면 이 시간에 마저 만든다(95분).\n'
+        '③ 휴대폰에서 두 흐름이 열리는지 확인하고, 고친 과업 문장과 보는 순서(T1 A → B, T2 B → A)를 휴대폰 메모 한 장에 옮긴다. 휴대폰에서 안 열리면 노트북을 충전해 둔다(50분).',
+        '다 된 모습\n그림:test_ready_done',
+        '용어: 파일럿(pilot)은 진짜 테스트 전에 한 번 미리 해 보는 연습 테스트다. 화면보다 과업 문장과 진행 순서가 헷갈리지 않는지 보는 게 목적이다.',
+        figma[0],
+    )
+
+    _day(weeks, '2026-12-18').title = 'A · B 테스트 2일차 (T3)'
+
+    sm = find('2026-12-18', '08:00')
+    sm.title = 'T1 · T2 결과 정리 (핵심 발견 · A · B 숫자)'
+    sm.purpose_label = '목적'
+    sm.place = '포트폴리오 › 사례 페이지 › 10 테스트 결과 (발견 단락)'
+    sm.why = '어제 본 것을 오늘 오후 T3 전에 정리해 둬야, T3에서 무엇이 아직 모르는 것인지 알고 그 부분을 지켜볼 수 있다.'
+    sm.steps = (
+        '① 어제 T1 · T2 메모를 다시 읽고, 본 것만 한 줄에 하나씩 가설 탭 핵심 발견 맨 아래에 적는다. 예를 들어 “T1은 B에서 반을 고르는 곳에서 멈췄다 (12/17)”처럼 쓰고, 내 생각은 넣지 않는다. 직접 본 사람이 써야 근거가 된다(80분).\n'
+        '② 채팅에 “A · B 테스트 표로 T1 · T2 숫자 나란히 정리해 줘”라고 보내면 AI가 표 옆에 안마다 걸린 시간, 멈춘 곳 수, 도움 없이 끝낸 사람 수를 적는다. 형진 님은 메모와 숫자가 맞는지만 확인한다(30분).\n'
+        '③ 어젯밤 AI 점검에서 ‘아직 모름’으로 둔 것과 T1 · T2가 다르게 행동한 곳을 보고, 오늘 T3에서 특히 지켜볼 곳 하나를 휴대폰 메모에 적는다(40분).',
+        '다 된 모습\n그림:test_day1_sum_done',
+        '본 것과 생각 나누기: “반 목록에서 10초 멈췄다”는 본 것이고, “반이 많아서 헷갈린 것 같다”는 내 생각이다. 핵심 발견 줄에는 본 것만 쓰고, 생각은 ③ 메모에 “T3에서 확인”으로 남긴다.',
+    )
+
+    t3 = find('2026-12-18', '13:30')
+    t3.purpose_label = '목적'
+    t3.place = '포트폴리오 › 사례 페이지 › 10 테스트 결과 (T3 결과)'
+    t3.why = 'T1 · T2만으로는 순서 때문인지 안 때문인지 가릴 수 없다. T3까지 같은 과업으로 재야 12/19에 한 안을 고를 근거가 생긴다.'
+    t3.steps = (
+        '① 시작할 때 “이름 없이 메모만 할게요. 녹음은 안 하고, 앱을 시험하는 거라 틀려도 괜찮아요”라고 말씀드리고 허락을 받는다.\n'
+        '② 과업 문장을 읽어 드리고 A → B 순서로 하게 한다. 묻지 않고 지켜보면서 시작 · 끝 시각, 멈춘 곳은 [멈춤], 한 말은 “따옴표”로 적는다. 오전에 정한 지켜볼 곳은 더 자세히 본다(7분).\n'
+        '③ “둘 중 어느 쪽이 더 편하셨어요? 왜요?” 하나만 묻고, 끝나고 10분 안에 시트 A · B 테스트 표에 옮긴다.',
+        '다 된 모습\n그림:test_day2_done',
+        '용어: 멈춘 곳은 5초 넘게 손이 멈추거나, 앞 화면으로 되돌아가거나, “이거 어디 눌러요?”처럼 물은 곳이다. 선생님이 물으면 바로 알려 드리지 말고 “어디일 것 같으세요?”로 되묻는다.',
+    )
+
+    cp = find('2026-12-18', '22:00')
+    cp.purpose_label = '목적'
+    cp.place = '연습용 (포트폴리오에는 넣지 않음)'
+    cp.why = '상품이 여러 개 쌓이는 장바구니를 같은 값으로 다시 만들면, 체크 상자와 사진, 가격이 한 줄에 놓이는 목록 행과 아래에 붙는 결제 바를 손으로 익힌다.'
+    rest = [x for x in cp.steps if isinstance(x, str) and (x.startswith('순서표') or x.startswith('막히면'))]
+    assert len(rest) == 2
+    ls = rest[0].split('\n')
+    i3 = next(k for k, l in enumerate(ls) if l.startswith('| ③ |'))
+    i4 = next(k for k, l in enumerate(ls) if l.startswith('| ④ |'))
+    assert i4 == i3 + 1
+    ls[i3:i4 + 1] = [T(['a', 'b', 'c'], r).split('\n')[1] for r in CART_ROWS('장바구니')]
+    rest[0] = '\n'.join(ls).replace('순서표', 'Figma 조작 (따라 하기)', 1)
+    cp.steps = (
+        '① 쿠팡 ‘장바구니’ 화면을 캡처해 Figma에 놓고, 여백과 간격, 글자 크기를 잰다.\n'
+        '② 체크 상자와 상품 사진, 이름 · 가격을 한 줄에 놓은 상품 행 부품과 아래 결제 바를 만들고, 상품 행을 쌓아 화면을 똑같이 만든다.\n'
+        '③ 내 화면을 캡처 위에 50%로 겹쳐 보고, 다른 곳을 고친 뒤 기입표에 원본과 내 값을 적는다.',
+        '다 된 모습\n그림:copy_canvas',
+        '만들 구조\n' + T(['Frame', 'Auto layout 방향', 'W', 'H', '안에 들어가는 것'],
+            ['장바구니-기본', 'Vertical ↓ · Gap 0', '390', '844', 'header · list · bottom-bar'],
+            ['header', 'Horizontal →', 'Fill', 'Hug', '제목 글자 · 전체 선택 checkbox'],
+            ['list', 'Vertical ↓', 'Fill', 'Fill', 'list-item 여러 개'],
+            ['list-item (부품)', 'Horizontal → · 위쪽 정렬', 'Fill', 'Hug', 'checkbox · 사진 · 글자 묶음(W Fill)'],
+            ['bottom-bar', 'Horizontal → · 가운데 정렬', 'Fill', 'Hug', '총 금액 글자 · button(W Fill)']),
+        *rest,
+    )
+
+
+# 12/16 밤 점검: 쿠팡 장바구니 = 위 제목 · 전체 선택, 가운데 상품 행(체크 · 사진 · 이름 · 가격 · 수량) 여러 개, 맨 아래 고정 결제 바(총 금액 · 구매하기)
+def CART_ROWS(screen):
+    return [
+      ['③-1', '상품 행 부품 list-item', '어디: 캔버스 › 캡처 아래 빈 곳 ¶ R → Shift 누른 채 끌어 정사각형 → W · H 칸 20 → 레이어 이름 더블클릭 → checkbox ¶ R → 캡처 상품 사진 크기로 끌기 → 레이어 이름 더블클릭 → product-image ¶ T로 상품 이름 · 가격 · 수량 글자를 위에서부터 만든다(가격은 Typography 칸 굵기 → Bold) ¶ 세 글자 Shift+클릭 → Shift+A → 방향 Vertical(↓) · Gap 칸 → 잰 줄 사이 → 감싼 Frame 이름 더블클릭 → info ¶ 왼쪽부터 checkbox · product-image · info 순서로 놓였는지 본다(Auto layout은 놓인 순서대로 묶는다) ¶ 셋 Shift+클릭 → Shift+A → 방향 Horizontal(→) · Gap 칸 → 잰 간격 · Padding 칸 → 잰 안쪽 여백 ¶ 정렬 상자(점 9개) 위 왼쪽 점 → 체크 · 사진 · 글자의 윗줄이 맞는다 ¶ info 선택 → W 칸 ▾ → Fill container ¶ 감싼 Frame 이름 더블클릭 → list-item → Ctrl+Alt+K(Create component) ¶ 왼쪽 체크, 가운데 사진, 오른쪽 이름 · 가격 · 수량이 한 줄이고 레이어 패널 list-item 앞이 ◆이면 성공 (10분)'],
+      ['③-2', '아래 결제 바 bottom-bar', '어디: 캔버스 › list-item 아래 빈 곳 ¶ T → 구매하기 입력 → Esc → 글자 선택한 채 Shift+A → 감싼 Frame 이름 더블클릭 → button ¶ button Fill 칸 + → I(스포이트) → 캡처 버튼 바탕색 · 글자 Fill → I → 캡처 버튼 글자색 · Padding 칸 → 잰 버튼 안쪽 여백 · 정렬 상자 가운데 점 ¶ T → 캡처의 총 금액 글자 입력 → button 왼쪽에 놓기 ¶ 총 금액 · button Shift+클릭 → Shift+A → 방향 Horizontal(→) · Gap 칸 → 잰 간격 · 정렬 상자 가운데 점 · Padding 칸 → 캡처 바의 여백 ¶ 감싼 Frame 이름 더블클릭 → bottom-bar ¶ button 선택 → W 칸 ▾ → Fill container ¶ 왜: 버튼이 남는 폭을 다 차지해서 총 금액 옆으로 길게 늘어난다 ¶ 왼쪽 총 금액, 오른쪽에 넓은 구매하기 버튼이 보이면 성공 (6분)'],
+      ['④-1', '화면 Frame · header', f'어디: 캔버스 › 캡처 오른쪽 ¶ F → 빈 곳 끌기 → 오른쪽 W 칸 390 · H 칸 844 ¶ Frame 이름 더블클릭 → {screen}-기본 → Enter ¶ 선택한 채 Shift+A → Auto layout 칸 방향 ↓(Vertical) · Gap 칸 0 · Padding 칸 0 ¶ T → 장바구니 입력, Ctrl+D로 checkbox 하나 복제 → 둘 Shift+클릭 → Shift+A → 방향 Horizontal(→) · Padding 칸 좌우 → ②에서 잰 좌우 여백 → 감싼 Frame 이름 더블클릭 → header ¶ header를 {screen}-기본 안에 끌어 놓기 → W 칸 ▾ → Fill container ¶ 화면 맨 위에 장바구니 제목 줄이 폭 가득 보이면 성공 (5분)'],
+      ['④-2', 'list · bottom-bar 넣기', f'어디: 캔버스 · 왼쪽 Assets 탭(Alt+2) ¶ Assets에서 ◆ list-item을 캔버스 빈 곳에 캡처 상품 수만큼(보통 3개) 끌어 놓기 ¶ 셋 Shift+클릭 → Shift+A → 방향 Vertical(↓) · Gap 칸 → 잰 행 사이 → 감싼 Frame 이름 더블클릭 → list ¶ list를 {screen}-기본 안 header 아래 파란 가로선에서 놓기 → W · H 칸 ▾ 둘 다 Fill container ¶ 왜: list가 남는 높이를 다 차지해서 bottom-bar가 화면 맨 아래에 붙는다 ¶ list 안 list-item마다 W 칸 ▾ → Fill container ¶ ③-2의 bottom-bar를 list 아래 파란 가로선에서 놓기 → W 칸 ▾ → Fill container ¶ 잘못 들어갔으면 레이어 패널에서 bottom-bar를 {screen}-기본 안 맨 아래로 끌기 ¶ 상품마다 이름 · 가격 글자는 Instance 안 글자를 더블클릭해 캡처대로 바꾼다 ¶ 위에서부터 제목 줄 → 상품 행 3개 → 맨 아래 결제 바 순서면 성공 (11분)'],
+    ]
