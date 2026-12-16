@@ -118,6 +118,16 @@ for w in WEEKS:
                 rs['output'] = sforms + extra
             if rs and d.date >= '2026-11-25' and not b.title.startswith('✓'):
                 import style_ko; style_ko.records(rs)
+            ff = getattr(b, 'form_fix', None)
+            if ff and rs:
+                rs = copy.deepcopy(rs)
+                for _fs in rs.values():
+                    for _f in _fs:
+                        if _f.get('label') in ff:
+                            _u = dict(ff[_f['label']])
+                            assert len(_u.get('example', _f['columns'])) == len(_f['columns']), (_f['label'], d.date)
+                            if 'fixed' in _u: _u['rows'] = len(_u['fixed'])
+                            _f.update(_u)
             if rs: blk['recordSections'] = rs
             at = attach(b)
             if at: blk['attachments'] = at
