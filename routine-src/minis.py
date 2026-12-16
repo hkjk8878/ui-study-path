@@ -1250,7 +1250,7 @@ def edge_case_done():
     g = _grid(['AI가 낸 예외', '판단', '근거'],
               [['사진 올리기 실패', ('일어남', 'color:#15803D;font-weight:700'), '이미 상태 화면 있음'],
                ['같은 시험을 두 번 올림', ('일어남', 'color:#15803D;font-weight:700'), '인터뷰에서 ‘올렸는지 몰라 끝까지 내림’'],
-               ['반을 잘못 고름 (B)', ('드묾', 'color:#B45309;font-weight:700'), '근거 한 번뿐 → 12/17 테스트에서 봄'],
+               ['반을 잘못 고름 (B)', ('드묾', 'color:#B45309;font-weight:700'), '근거 한 번뿐 → 12/18 테스트에서 봄'],
                ['결제 실패', ('근거 없음', 'color:#DC2626'), '학원 앱에 결제가 없음']], '1.3fr 64px 1.4fr', 9.5)
     return (win('다 된 모습 — 앱 기입표 「실제로 생기나」', g, '앱 기입표')
             + caption('‘일어남’만 화면 목록 표에 더한다. 그림은 AI가 고치고, 와이어에 없는 상태 화면은 12/20 남은 화면 때 그린다. 판단은 예시다'))
@@ -1440,10 +1440,56 @@ def test_prep_wire_done():
                   ['과업 2', '“TPC 반 답지도 올렸는지 확인하고, 안 올렸으면 올려 주세요.”'],
                   ['언제', '12/18(금) 13:30부터 한 분씩 10분 (T1 → T2 → T3)'],
                   ['순서', 'T1 A → B · T2 B → A · T3 A → B'],
-                  ['화면', 'Figma 프로토타입 링크 (흐름 ‘답지 올리기’ · ‘B 답지 올리기’) — 12/18 아침에 붙여 넣기'],
+                  ['화면', '폰 테스트 링크 A · B (와이어 화면 그대로) — 12/18 아침에 붙여 넣기'],
                   ['물을 것', '끝나고 “둘 중 어느 쪽이 더 편하셨어요? 왜요?” 하나만']], '52px 1fr', 9.5)
     msg = (f'<div style="padding:6px 8px;font-size:10px"><span style="background:#FEF3C7;border-radius:8px;padding:3px 7px;display:inline-block">'
            f'선생님, 내일(금) 1시 30분 이후에 10분만 시간 괜찮으실까요? 시험 앱 올리는 화면 두 가지를 눌러 봐 주시면 돼요.</span></div>')
     return (win('다 된 모습 1 — 휴대폰 메모 (12/18 테스트 때 이것만 보고 진행)', memo, '앱 기입표')
             + win('다 된 모습 2 — 선생님께 보낸 확인 메시지 (예)', msg, '캔버스')
-            + caption('테스트는 내가 만든 와이어 A · B 프로토타입으로 한다. 반 이름 · 문장은 예시다'))
+            + caption('테스트는 내가 만든 와이어 A · B 화면을 그대로 옮긴 폰 링크로 한다. 반 이름 · 문장은 예시다'))
+
+
+# ═════════════ 12/17 01:10 — 테스트는 와이어를 옮긴 폰 링크로 ═════════════
+@mini('phone_link_a_done')
+def phone_link_a_done():
+    caps = (f'<div style="display:flex;gap:5px;padding:6px;overflow-x:auto">'
+            + _wf('A-시험 목록', _wire_list(), 86) + _wf('A-올리기', _wire_preview(), 86) + _wf('A-올리기-완료', _wire_done(), 80) + '</div>')
+    phone = (f'<div style="display:flex;gap:10px;align-items:flex-start;padding:6px">'
+             f'<div style="width:118px;border:2px solid #111;border-radius:14px;padding:5px;background:#fff">'
+             f'<div style="font-size:8px;color:{SUB};background:{GRAY};border-radius:6px;padding:2px 4px;margin-bottom:4px;white-space:nowrap;overflow:hidden">🔒 …/test/a.html</div>'
+             f'<div style="display:flex;flex-direction:column;gap:3px;font-size:8.5px">{_wire_list()}</div></div>'
+             + _grid(['확인', '결과'], [['와이어와 같은 화면 · 문구', '✓'], ['과업 1 끝까지 눌림', '✓'], ['로그인 없이 열림', '✓']], '1fr 34px', 9.5) + '</div>')
+    return (win('1 — Figma 와이어 Frame을 캡처해 AI 채팅에 붙인다', caps, '캔버스')
+            + win('2 — 폰에서 링크를 열면 와이어와 같은 화면이 눌러진다', phone, '휴대폰')
+            + caption('디자인은 Figma 와이어가 기준이다. 링크는 그 화면을 그대로 옮긴 테스트용이라 화면 · 문구를 새로 바꾸지 않는다. 주소는 예시다'))
+
+@mini('test_ready_link_done')
+def test_ready_link_done():
+    ok = 'color:#15803D;font-weight:700'
+    chk = _grid(['점검', '결과'],
+                [['A 링크 과업 1 · 2', ('끝까지 눌림 ✓', ok)],
+                 ['B 링크 과업 1 · 2', ('끝까지 눌림 ✓', ok)],
+                 ['A · B 같은 문구', ('‘답지 사진’ · ‘올리기’로 통일 ✓', ok)],
+                 ['내 폰 · 다른 폰에서 열기', ('로그인 없이 열림 ✓', ok)]], '1.3fr 1fr', 9.5)
+    card = _grid(['', '테스트 때 들고 갈 메모'],
+                 [['과업 1', '“오늘 TPG 단어 시험 답지를 올려 주세요.”'],
+                  ['과업 2', '“TPC 반 답지도 올렸는지 확인하고, 안 올렸으면 올려 주세요.”'],
+                  ['링크', 'A …/test/a.html · B …/test/b.html'],
+                  ['순서', 'T1 A → B · T2 B → A · T3 A → B']], '52px 1fr', 9.5)
+    return (win('다 된 모습 1 — 오전 점검 결과', chk, '캔버스')
+            + win('다 된 모습 2 — 휴대폰 메모 한 장', card, '앱 기입표')
+            + caption('파일럿에서 고친 과업 문장을 그대로 옮긴다. 반 이름 · 주소는 예시다'))
+
+@mini('b_three_png_done')
+def b_three_png_done():
+    first = _g('시험 목록', True) + _g('TPH 16:50 · 올림 ✓') + _g('', h=34) + f'<div style="text-align:right"><span style="background:#6B7280;color:#fff;border-radius:10px;padding:1px 6px">＋ 만들기</span></div>'
+    pick = _g('사진 고르기', True) + _g('📷 찍기') + _g('최근 사진', h=40, center=True) + _g('다음', center=True, dark=True)
+    conf = _g('확인', True) + _g('반 ▾ TPG') + _g('날짜 ▾ 오늘') + _g('사진 1장', h=18, center=True) + _g('올리기', center=True, dark=True)
+    secB = (f'<div style="border:1.5px dashed #9CA3AF;border-radius:6px;padding:4px;background:#FAFAFA">'
+            f'<div style="font-size:9px;font-weight:700">와이어 B</div>'
+            f'<div style="display:flex;gap:3px;align-items:flex-start">' + _wf('B-첫 화면', first, 72, hl=True, tag_='A 복제')
+            + _wf('B-사진 고르기', pick, 72, hl=True, tag_='새') + _wf('B-확인', conf, 72, hl=True, tag_='새') + '</div></div>')
+    files = _grid(['내려받기 폴더', ''], [['B-첫 화면.png', '✓'], ['B-사진 고르기.png', '✓'], ['B-확인.png', '✓']], '1fr 30px', 9.5)
+    return (win('다 된 모습 1 — 와이어 B 3장 (Figma에서는 그리기만)', secB, '캔버스')
+            + win('다 된 모습 2 — 내일 아침 b.html 만들 PNG 3장', files, '내려받기 폴더')
+            + caption('상자 · 버튼은 A 컴포넌트를 Assets에서 끌어 쓴다. 반 설정 · 재시험 창은 A 것을 같이 쓰니 다시 그리지 않는다. 문구는 예시다'))
