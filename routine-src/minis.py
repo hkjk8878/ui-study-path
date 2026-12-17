@@ -1493,3 +1493,16 @@ def b_three_png_done():
     return (win('다 된 모습 1 — 와이어 B 3장 (Figma에서는 그리기만)', secB, '캔버스')
             + win('다 된 모습 2 — 내일 아침 b.html 만들 PNG 3장', files, '내려받기 폴더')
             + caption('상자 · 버튼은 A 컴포넌트를 Assets에서 끌어 쓴다. 반 설정 · 재시험 창은 A 것을 같이 쓰니 다시 그리지 않는다. 문구는 예시다'))
+
+@mini('b_two_png_done')
+def b_two_png_done():
+    first = _g('시험 목록', True) + _g('TPH 16:50 · 올림 ✓') + _g('', h=34) + f'<div style="text-align:right"><span style="background:#6B7280;color:#fff;border-radius:10px;padding:1px 6px">＋ 만들기</span></div>'
+    add = _g('시험 추가', True) + _g('반 고르기 ▾') + _lab('날짜') + _g('오늘') + _lab('답지 사진') + _g('＋ 사진 (사진첩)', h=22, center=True) + _g('올리기', center=True, dark=True)
+    secB = (f'<div style="border:1.5px dashed #9CA3AF;border-radius:6px;padding:4px;background:#FAFAFA">'
+            f'<div style="font-size:9px;font-weight:700">와이어 B</div>'
+            f'<div style="display:flex;gap:5px;align-items:flex-start">' + _wf('B-첫 화면', first, 86, hl=True, tag_='A 복제')
+            + _wf('B-시험 추가', add, 86, hl=True, tag_='A 복제') + '</div></div>')
+    files = _grid(['내려받기 폴더', ''], [['B-첫 화면.png', '✓'], ['B-시험 추가.png', '✓']], '1fr 30px', 9.5)
+    return (win('다 된 모습 1 — 와이어 B 2장 (둘 다 A 화면 복제해서 고침)', secB, '캔버스')
+            + win('다 된 모습 2 — 내일 아침 b.html 만들 PNG 2장', files, '내려받기 폴더')
+            + caption('사진은 A처럼 휴대폰 사진첩에서 고른다. 완료 · 반 설정 · 재시험 창 등 나머지는 A 화면을 그대로 쓴다. 문구는 예시다'))
