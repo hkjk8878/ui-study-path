@@ -429,6 +429,7 @@ def apply(weeks):
     week7k(weeks)   # 12/17 19:55 사용자: 12/18 테스트는 E · A 선생님 두 분(T1~T3 아님)
     week7l(weeks)   # 12/17 19:57 사용자: 12/18 과업은 하나(“테스트로 TPG 반 답지 한번 올려 주세요”)
     week7m(weeks)   # 12/17 밤 점검: 12/18 하루 제목, 12/19 낮 블록 전부 새 형식(E · A 선생님 두 분 · 과업 2개 기준)
+    week7n(weeks)   # 12/17 22:45 사용자: 링크 반 이름 ABC · BCD · CDE, 멈춘 곳 → 실수 · 헷갈린 점, 시간 · 화면 수는 링크 기록
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -4370,3 +4371,37 @@ def week7m(weeks):
         '다 된 모습\n그림:take_home_done',
         task,
     )
+
+
+def week7n(weeks):
+    # 12/17 22:45 형진 님 승인: 링크 반 이름(ABC · BCD · CDE)과 실수 중심 기록으로 12/18 블록 맞춤
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    def rep(b, pairs):
+        def f(x):
+            if not isinstance(x, str): return x
+            for a_, c_ in pairs: x = x.replace(a_, c_)
+            return x
+        b.steps = tuple(f(x) for x in b.steps); b.title = f(b.title); b.out = f(b.out); b.chk = f(b.chk)
+        if getattr(b, 'note', ''): b.note = f(b.note)
+        if getattr(b, 'why', ''): b.why = f(b.why)
+
+    # 12/17 22:45 형진 님: 실제 링크(hkjk8878.github.io/teuim/test/a.html · b.html)의 반 이름 ABC · BCD(안 올림) · CDE(올림)에 맞춤.
+    # 보고 바로 하는 과업이라 ‘멈춘 곳’ 대신 실수 · 헷갈린 점, 시간 · 화면 수는 링크 기록(오른쪽 위 구석 3번)으로.
+    for dt_ in ['2026-12-18', '2026-12-19', '2026-12-20']:
+        for b in _day(weeks, dt_).blocks:
+            rep(b, [('QRS', 'ABC'), ('XYZ', 'BCD'), ('MNO', 'CDE')])
+    LINK2 = '테스트 화면: https://hkjk8878.github.io/teuim/test/a.html (A안) · https://hkjk8878.github.io/teuim/test/b.html (B안). 선생님 폰에서 로그인 없이 열리는지 꼭 확인한다.'
+    for t_ in ['08:00', '13:30']:
+        b = find('2026-12-18', t_)
+        b.steps = tuple(LINK2 if (isinstance(x, str) and x.startswith('테스트 화면: 폰 테스트 링크')) else x for x in b.steps)
+    t = find('2026-12-18', '13:30')
+    rep(t, [('묻지 않고 지켜보면서 시작 · 끝 시각, 멈춘 곳은 [멈춤], 한 말은 “따옴표”로 적는다(한 분 10분).',
+             '묻지 않고 지켜보면서 실수(다른 반 누름 · 이미 올린 반을 또 올림 등)와 헷갈려한 곳, 한 말은 “따옴표”로 적는다. 과업이 끝날 때마다 링크 오른쪽 위 구석을 빠르게 3번 눌러 뜨는 기록(화면 수 · 초)을 옮긴다(한 분 10분).'),
+            ('끝나고 10분 안에 시트 인터뷰 기록 탭 28~39행(선생님 × 안 × 과업 8줄 + 마무리 질문 2줄)에 옮긴다',
+             '끝나고 10분 안에 시트 인터뷰 기록 탭 28~39행에 옮긴다. 과업 2 줄에는 BCD가 안 올라간 걸 맞게 알아챘는지(예 · 아니오)도 적는다'),
+            ('테스트 화면의 반 이름은 지어낸 이름이다: ABC · BCD는 아직 안 올린 반, CDE는 이미 올린 반.', '테스트 링크의 반: ABC · BCD는 아직 안 올린 반, CDE는 이미 올린 반(B안 첫 화면에는 CDE만 보인다).')])
+    t.steps = tuple(x.replace('용어: 멈춘 곳은 5초 넘게 손이 멈추거나, 앞 화면으로 되돌아가거나, “이거 어디 눌러요?”처럼 물은 곳이다.', '용어: 실수는 다른 반을 누르거나, 앞 화면으로 되돌아가거나, “이거 어디 눌러요?”처럼 물은 것이다.') if isinstance(x, str) else x for x in t.steps)
+    t.why = 'A안과 B안 중 어느 쪽이 선생님에게 더 빠르고 실수가 적은지, 안 올린 반을 바로 알아채는지 확인한다. 12/19에 한 안을 고를 근거가 된다.'
