@@ -427,6 +427,7 @@ def apply(weeks):
     week7i(weeks)   # 12/17 13:28 사용자 지적: 12/17 13:30 E · A 빠른 확인이 12/18 아침 파일럿과 겹침 → 뺌
     week7j(weeks)   # 12/17 13:38 사용자: B는 A와 다른 화면 2장만(B-첫 화면 · B-시험 추가), 사진은 A처럼 사진첩
     week7k(weeks)   # 12/17 19:55 사용자: 12/18 테스트는 E · A 선생님 두 분(T1~T3 아님)
+    week7l(weeks)   # 12/17 19:57 사용자: 12/18 과업은 하나(“테스트로 TPG 반 답지 한번 올려 주세요”)
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -4269,3 +4270,24 @@ def week7k(weeks):
             ('세 사람 숫자가', '두 분 숫자가')])
     rep(find('2026-12-19', '13:00'), [('— T1 · T3 멈춤', '— E · A 선생님 둘 다 멈춤'), ('두 사람 이상 멈춘 곳 → 한 사람', '두 분 다 멈춘 곳 → 한 분')])
     rep(find('2026-12-19', '14:10'), [('(선생님 3명, 과업 2개, A · B 순서 바꿔서)', '(선생님 2명, 과업 2개, A안 · B안 순서 바꿔서)')])
+
+
+def week7l(weeks):
+    # 12/17 19:57 형진 님: 12/18 테스트 과업은 하나 — “테스트로 TPG 반 답지 한번 올려 주세요”. 기록 표(인터뷰 기록 탭 28~35행)도 과업 하나.
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    def rep(b, pairs):
+        def f(x):
+            if not isinstance(x, str): return x
+            for a_, c_ in pairs: x = x.replace(a_, c_)
+            return x
+        b.steps = tuple(f(x) for x in b.steps); b.title = f(b.title); b.out = f(b.out); b.chk = f(b.chk)
+    rep(find('2026-12-18', '08:00'), [('과업 1 · 2로 끝까지', '과업(“테스트로 TPG 반 답지 한번 올려 주세요”)으로 끝까지'),
+            ('과업 1을 시켜 본다', '같은 과업을 시켜 본다'), ('과업 1 · 2가 마지막 화면까지', '과업이 마지막 화면까지')])
+    t = find('2026-12-18', '13:30')
+    rep(t, [('② 과업 문장을 읽어 드리고,', '② 과업 문장 “테스트로 TPG 반 답지 한번 올려 주세요”를 읽어 드리고,')])
+    t.form_fix = dict(getattr(t, 'form_fix', {}) or {})
+    rep(find('2026-12-19', '14:10'), [('(선생님 2명, 과업 2개, A안 · B안 순서 바꿔서)', '(선생님 2명, 과업 1개, A안 · B안 순서 바꿔서)')])
+    rep(find('2026-12-20', '09:00'), [('과업 1 · 2를 처음부터 끝까지 눌러 본다', '12/18 테스트 과업(TPG 답지 올리기)을 처음부터 끝까지 눌러 본다')])
