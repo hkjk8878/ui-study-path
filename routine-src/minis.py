@@ -1623,3 +1623,43 @@ def tear_baemin_example():
     return (win('다 된 모습 1 — 화면이 바뀔 때마다 캡처하고 번호 붙이기', f'<div style="display:flex;gap:4px;padding:6px;overflow:hidden">{shots}</div>', '휴대폰')
             + win('다 된 모습 2 — 앱 기입표 「뜯어보기」', g, '앱 기입표')
             + caption('주문하기는 누르지 않는다. 답 끝에 근거 캡처 번호, 화면에서 못 본 것은 앞에 ‘추측:’. 화면 이름과 답은 지어낸 예시다'))
+
+
+# ═════════════ 12/19 저녁 형진 님 지적 — 12/19 22:00 · 12/20 블록을 실제 자료(teuim · 고칠 것 그림) 기준으로 ═════════════
+@mini('edge_case_1219')
+def edge_case_1219():
+    g = _grid(['AI가 낸 예외 (그림에 화면 없음)', '형진 님 판단'],
+              [['사진 올리는 중 인터넷이 끊김', ('일어남', 'color:#15803D;font-weight:700')],
+               ['같은 반 · 같은 날에 시험을 두 번 올림', ('일어남', 'color:#15803D;font-weight:700')],
+               ['다른 반에 잘못 올림', ('드묾', 'color:#B45309;font-weight:700')],
+               ['학부모 결제 실패', ('근거 없음', 'color:#DC2626')]], '1.6fr 80px', 9.5)
+    return (win('다 된 모습 — 채팅에서 AI 표에 판단만 단 모습', g, '채팅')
+            + caption('판단은 학원에서 실제로 겪어 봤는지로 고른다. ‘일어남’만 남은 화면 목록에 들어간다. 줄 내용은 예시다'))
+
+@mini('fix_wire_1220')
+def fix_wire_1220():
+    red = 'border-left:3px solid #E0483D;padding:2px 4px;margin:2px 0;background:#fff'
+    grn = 'border-left:3px solid #2E9E55;padding:2px 4px;margin:2px 0;background:#fff'
+    before = _g('오늘 반 목록', True) + _g('ABC          ＋') + _g('BCD          ＋') + _g('CDE          ＋')
+    after = (_g('오늘 반 목록', True)
+             + f'<div style="{red}">ABC  ⚙<br>[＋ 시험 추가] [시험 없음]</div>'
+             + f'<div style="{red}">BCD  ⚙<br>[＋ 시험 추가] [시험 없음]</div>'
+             + f'<div style="{grn}">CDE  ⚙ · 올림</div>')
+    sec = (f'<div style="display:flex;gap:8px;align-items:flex-start;padding:6px">'
+           + _wf('A-첫 화면-테스트 전', before, 104) + _wf('A-첫 화면', after, 120, hl=True, tag_='고침')
+           + '<div style="font-size:9px;align-self:center;color:#374151;line-height:1.5">고칠 것 그림<br>① 반 카드 ✓<br>③ 시험 추가<br>④ 시험 수정<br>⑥ 사진 크게 보기</div></div>')
+    return (win('다 된 모습 — Figma A 섹션 (테스트 전 복사본은 왼쪽)', sec, '캔버스')
+            + caption('고친 화면이 teuim 실제 앱과 같으면 된다. 오른쪽 목록은 Figma용_실제앱_추가수정_1219.png의 ‘고칠 것’ 네 묶음'))
+
+@mini('remain_list_1220')
+def remain_list_1220():
+    g = _grid(['남은 화면', '어디서 나왔나', '만들 날짜'],
+              [['반 설정', '고칠 것 그림 ⑤ 새로 그리기', '12/21'],
+               ['고정 시험 만들기 · 수정', '고칠 것 그림 ⑤', '12/21'],
+               ['학생 창 (반 이동 · 퇴원)', '고칠 것 그림 ⑤', '12/22'],
+               ['날짜 달력 창', '고칠 것 그림 ②', '12/22'],
+               ['수업 없는 날 · 찾는 반 없음 · 공휴일', '고칠 것 그림 ② 상태', '12/23'],
+               ['사진 올리기 실패', '12/19 밤 예외 ‘일어남’', '12/23']],
+              '1.4fr 1.3fr 64px', 9)
+    return (win('다 된 모습 — AI가 묶은 남은 화면 목록 (날짜만 정함)', g, '채팅')
+            + caption('핵심 화면을 먼저, 상태 화면은 뒤. 날짜는 예시라 실제로 정한다'))
