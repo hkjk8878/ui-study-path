@@ -1649,17 +1649,75 @@ def fix_wire_1220():
            + _wf('A-첫 화면-테스트 전', before, 104) + _wf('A-첫 화면', after, 120, hl=True, tag_='고침')
            + '<div style="font-size:9px;align-self:center;color:#374151;line-height:1.5">고칠 것 그림<br>① 반 카드 ✓<br>③ 시험 추가<br>④ 시험 수정<br>⑥ 사진 크게 보기</div></div>')
     return (win('다 된 모습 — Figma A 섹션 (테스트 전 복사본은 왼쪽)', sec, '캔버스')
-            + caption('고친 화면이 teuim 실제 앱과 같으면 된다. 오른쪽 목록은 Figma용_실제앱_추가수정_1219.png의 ‘고칠 것’ 네 묶음'))
+            + caption('고친 화면이 teuim 실제 앱과 같으면 된다. 오른쪽 목록은 Figma용_실제앱_추가수정_1219_예외추가.png의 ‘고칠 것’ 네 묶음'))
 
 @mini('remain_list_1220')
 def remain_list_1220():
-    g = _grid(['남은 화면', '어디서 나왔나', '만들 날짜'],
-              [['반 설정', '고칠 것 그림 ⑤ 새로 그리기', '12/21'],
-               ['고정 시험 만들기 · 수정', '고칠 것 그림 ⑤', '12/21'],
-               ['학생 창 (반 이동 · 퇴원)', '고칠 것 그림 ⑤', '12/22'],
-               ['날짜 달력 창', '고칠 것 그림 ②', '12/22'],
-               ['수업 없는 날 · 찾는 반 없음 · 공휴일', '고칠 것 그림 ② 상태', '12/23'],
-               ['사진 올리기 실패', '12/19 밤 예외 ‘일어남’', '12/23']],
-              '1.4fr 1.3fr 64px', 9)
-    return (win('다 된 모습 — AI가 묶은 남은 화면 목록 (날짜만 정함)', g, '채팅')
-            + caption('핵심 화면을 먼저, 상태 화면은 뒤. 날짜는 예시라 실제로 정한다'))
+    g = _grid(['남은 화면', '그림 번호', '그릴 블록 (초안)'],
+              [['반 설정 · 고정 시험 카드 · 고정 시험 만들기', '⑤', '12/22 08:00'],
+               ['학생 창 (반 이동 · 퇴원) · 재시험 추가 창', '⑤', '12/22 08:00'],
+               ['수업 없는 날 · 찾는 반 없음 · 공휴일', '②', '12/23 08:00'],
+               ['오른쪽 위 메뉴 · 날짜 달력 창', '②', '12/23 08:00'],
+               ['같은 시험 또 추가 · 반/날짜 안 고름 · 미루기 같은 날', '⑦ 예외', '12/23 08:00'],
+               ['사진 실패 · 저장 안 됨 띠 · 연결 실패', '⑦ 예외', '12/23 08:00']],
+              '1.7fr 52px 74px', 9)
+    return (win('다 된 모습 — AI가 묶은 남은 화면 목록 (형진 님은 날짜만 고침)', g, '채팅')
+            + caption('그림 번호는 Figma용_실제앱_추가수정_1219_예외추가.png의 섹션 번호. 날짜는 AI 초안이라 형진 님이 바꿀 곳만 말한다'))
+
+
+# ═════════════ 12/19 밤 점검 — 12/21 A안 디자인 시작 (시각 방향 · UI 키트 · 첫 화면) ═════════════
+@mini('visual_dir_1221')
+def visual_dir_1221():
+    kw = _grid(['키워드', '뜻 (화면에서 어떻게)', '가져올 레퍼런스'],
+               [['한눈에 보임', '반 카드 색 띠와 반 이름이 먼저 보인다', '토스 홈 카드 굵은 제목'],
+                ['차분함', '바탕은 흰색 · 회색, 색은 상태에만 쓴다', '당근 목록 화면 여백'],
+                ['빨리 누름', '버튼 높이 48, 누르는 곳은 카드 아래 한 줄', '배민 장바구니 담기 버튼']],
+               '70px 1.4fr 1fr', 9)
+    st = ('<div style="display:flex;gap:6px;padding:4px 8px 8px;font-size:9px">'
+          + ''.join(f'<span style="display:flex;align-items:center;gap:3px"><span style="width:12px;height:12px;border-radius:3px;background:{c}"></span>{E(t)}</span>'
+                    for c, t in [('#2E9E55', '올림'), ('#E0483D', '안 올림'), ('#F08C2E', '재시험'), ('#9CA3AF', '시험 없음')])
+          + '</div>')
+    return (win('다 된 모습 — Figma ‘시각 방향’ Frame 한 장', kw + st, '캔버스')
+            + caption('상태 색(초록 · 빨강 · 주황)은 테스트에서 확인한 것이라 그대로 두고, 나머지(바탕 · 글자 · 모서리)를 키워드로 정한다. 레퍼런스는 예시다'))
+
+@mini('kit_1221')
+def kit_1221():
+    v = _grid(['변수 (Semantic)', '가리키는 값', '쓰는 곳'],
+              [['background/success/default', 'green/500', '올린 반 띠'],
+               ['background/danger/default', 'red/500', '안 올린 반 띠'],
+               ['background/warning/default', 'orange/500', '재시험 띠'],
+               ['background/surface/default', 'white', '카드 바탕'],
+               ['text/default/default', 'gray/900', '반 이름'],
+               ['space/400 · radius/200', '16 · 8', '카드 안 여백 · 모서리']],
+              '1.6fr 70px 1fr', 8.5)
+    c = ('<div style="display:flex;gap:6px;padding:6px 8px;font-size:9px;flex-wrap:wrap">'
+         + ''.join(f'<span style="border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED">◆ {E(n)}</span>'
+                   for n in ['button (variant=primary · secondary)', 'chip (날짜)', 'text-field (반 검색)'])
+         + '</div>')
+    t = _grid(['텍스트 스타일', '크기/줄 간격'],
+              [['heading/large', '24/32 Bold'], ['heading/medium', '20/28 Bold'], ['body/medium', '16/24 Regular'], ['body/small', '14/20 Regular'], ['label/medium', '16/16 Bold']],
+              '1fr 1fr', 8.5)
+    return (win('다 된 모습 1 — 변수 창 Semantic 컬렉션', v, '변수 창')
+            + win('다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 3개', t + c, '캔버스')
+            + caption('색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 아침에 정한 시각 방향대로 넣는다'))
+
+@mini('first_screen_1221')
+def first_screen_1221():
+    def card(name, col, body, dim=False):
+        bg = '#F3F4F6' if dim else '#fff'
+        bl = f'border-left:4px solid {col};' if col else ''
+        return (f'<div style="{bl}background:{bg};border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);'
+                f'{"color:#9CA3AF;" if dim else ""}"><b>{E(name)}</b> <span style="float:right">⚙</span><br>{body}</div>')
+    btn = '<span style="border:1px solid #D1D5DB;border-radius:4px;padding:0 4px">＋ 시험 추가</span> <span style="border:1px solid #111;border-radius:4px;padding:0 4px">시험 없음</span>'
+    hi = ('<div style="font-weight:700">2026년 12월 ▾ <span style="background:#111;color:#fff;border-radius:8px;padding:0 4px">오늘</span></div>'
+          '<div style="background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280">반 검색 (예: TPG, 티피지)</div>'
+          + card('TWC · 5명', '#2E9E55', '시험 1개 올림')
+          + card('TPA · 5명', '#E0483D', btn)
+          + card('TPH 재시험', '#F08C2E', '김하나 · 박세나')
+          + card('TPG · 5명', '', '✓ 오늘 시험 없음', dim=True))
+    lo = _g('반 검색') + _g('TWC   ＋') + _g('TPA   ＋') + _g('TPH   ＋')
+    sec = (f'<div style="display:flex;gap:8px;align-items:flex-start;padding:6px">'
+           + _wf('A-첫 화면 (wireframe)', lo, 96) + '<div style="align-self:center;font-size:14px">→</div>'
+           + _wf('첫 화면-기본 (디자인)', hi, 170, hl=True, tag_='새로'))
+    return (win('다 된 모습 — 디자인 페이지의 첫 화면-기본', sec, '캔버스')
+            + caption('반 카드는 card 부품 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))

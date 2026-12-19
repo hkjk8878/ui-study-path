@@ -432,6 +432,7 @@ def apply(weeks):
     week7n(weeks)   # 12/17 22:45 사용자: 링크 반 이름 ABC · BCD · CDE, 멈춘 곳 → 실수 · 헷갈린 점, 시간 · 화면 수는 링크 기록
     week7o(weeks)   # 12/18 밤 점검: 12/19 ‘멈춘 곳’ → 실수 · 헷갈린 점 · BCD 알아챘나, 12/20 낮 블록 전부 새 형식
     week7p(weeks)   # 12/19 19:28 형진 님: 22:00 · 12/20 블록을 실제 자료(teuim · 고칠 것 그림) 기준, 할 일 · AI 요청 · 얻는 것만
+    week7q(weeks)   # 12/19 밤 점검: 12/20 최신 예외추가 그림 · 남은 화면 요청문, 12/21 하루 전부 새 형식(시각 방향 · 키트 처음 만들기 · 첫 화면 · 토스 tab-group)
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -4564,3 +4565,133 @@ def week7p(weeks):
     wk.steps = tuple(
         x.replace('A · B 결정, 고칠 목록, 고친 와이어다', 'A · B 결정, 고칠 것 그림, 고친 와이어, 남은 화면 목록이다')
         if isinstance(x, str) else x for x in wk.steps)
+
+
+def week7q(weeks):
+    # 12/19 밤 점검: 예외 찾기는 12/19 저녁 CASE01 스레드에서 이미 끝났다(CASE01/예외목록_1219.md,
+    # Figma용_실제앱_추가수정_1219_예외추가.png ⑦ 섹션에 그릴 예외 6개). 12/20 09:00 · 13:00이 이 최신 그림을 가리키게 하고,
+    # 12/21은 하루 전부 새 형식으로: 12/21 키트 v0는 week6e에서 지워져 ‘v1 = v0 고치기’가 성립하지 않으므로 키트를 처음 만드는 블록으로.
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    OLD = '‘Figma용_실제앱_추가수정_1219.png’(UI 루틴 스레드에서 만든 실제 앱 기준 고칠 것 그림)'
+    NEW = '‘Figma용_실제앱_추가수정_1219_예외추가.png’(실제 앱 기준 고칠 것 그림, 12/19 밤 최신판)'
+
+    fw = find('2026-12-20', '09:00')
+    fw.steps = tuple(x.replace(OLD, NEW).replace('‘새로 그리기’ 표시가 붙은 ② · ⑤는', '‘새로 그리기’ 표시가 붙은 ② · ⑤ · ⑦은')
+                     if isinstance(x, str) else x for x in fw.steps)
+    assert NEW in fw.steps[0] and '⑦은' in fw.steps[0]
+
+    rl = find('2026-12-20', '13:00')
+    rl.purpose_label = '목적'
+    rl.place = '포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (화면 목록)'
+    rl.why = '내일부터 A안 디자인(색 · 글자 · 부품)에 들어간다. 아직 Figma에 없는 화면을 어느 블록에서 그릴지 정해 두면, 디자인 중에 와이어로 돌아가지 않는다.'
+    rl.steps = (
+        '① 채팅에 아래 요청문을 그대로 보낸다. AI가 고칠 것 그림의 ‘새로 그리기’ 섹션 ② · ⑤ · ⑦을 화면 하나에 한 줄로 묶고, 다음 주 어느 블록에서 그릴지 초안을 붙인다(10분).\n'
+        '② Figma wireframe 페이지에 이미 있는 화면이 표에 있으면 빼 달라고 하고, 날짜는 바꿀 곳만 말한다. 같은 블록에 너무 몰리면 말한다(20분).\n'
+        '③ 확정된 표를 AI가 /mnt/project-files/CASE01/남은화면_1220.md로 저장한다. 형진 님은 저장됐는지만 본다(5분).',
+        '그대로 붙여 넣을 요청문\n“Figma용_실제앱_추가수정_1219_예외추가.png에서 ‘새로 그리기’ 표시가 붙은 ② 첫 화면 상태 · 위쪽, ⑤ 반 설정 · 고정 시험, ⑦ 예외 상황 화면을 화면 하나에 한 줄로 표로 정리해 줘. 칸은 화면 이름, 그림 번호, 그릴 블록. 그릴 블록은 루틴 12/22 08:00 핵심 화면 2~3과 12/23 08:00 예외 상태 중에서 초안을 잡아 줘. 예외는 CASE01/예외목록_1219.md에서 Figma ‘그림’인 6개만.”',
+        '다 된 모습\n그림:remain_list_1220',
+    )
+    rl.chk = '남은 화면마다 그릴 블록이 정해졌고 남은화면_1220.md가 있는가.'
+
+    # ── 12/21 (월) A안 디자인 시작 ──
+    _day(weeks, '2026-12-21').title = 'A안 디자인 시작 (시각 방향 · UI 키트 · 첫 화면)'
+    try:
+        _day(weeks, '2026-12-22').title = 'A안 핵심 화면 디자인'
+    except Exception:
+        pass
+    PL = '포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달'
+
+    vd = find('2026-12-21', '08:00')
+    vd.purpose_label = '목적'
+    vd.place = PL + ' (시각 방향 한 장)'
+    vd.why = '색과 글자를 기분대로 고르지 않고, 학원 선생님이 수업 사이에 폰으로 잠깐 본다는 사용 상황에서 기준을 세운다. 면접에서 “왜 이 색 · 이 크기냐”는 질문에 이 한 장으로 답한다.'
+    vd.steps = (
+        '① 채팅에 아래 요청문을 그대로 보낸다. AI가 키워드 세 개짜리 방향 후보 3세트와 세트마다 바탕색 · 글자 크기 · 모서리 값 초안을 준다(10분).\n'
+        '② 형진 님이 한 세트를 고르고(바꿀 키워드는 바꾼다), 키워드마다 가져올 실제 앱 화면을 하나씩 직접 찾아 캡처한다. 레퍼런스 고르기는 디자이너 판단이라 직접 한다(30분).\n'
+        '③ Figma에 ‘시각 방향’ Frame을 만들어 키워드 세 개, 캡처 세 장, 가져올 점 한 줄씩을 놓고, 아래 기입표에도 같은 세 줄을 적는다(20분).',
+        '그대로 붙여 넣을 요청문\n“학원 선생님이 수업 사이 쉬는 시간에 폰으로 반별 시험 답지를 올리는 앱이야(hkjk8878.github.io/teuim). 반 카드 상태 색은 올림 초록, 안 올림 빨강, 재시험 주황으로 테스트에서 확인했으니 바꾸지 마. 이 앱의 시각 방향 후보를 키워드 3개짜리 세트로 3개 주고, 세트마다 바탕색, 본문 글자 크기, 카드 모서리 값을 초안으로 붙여 줘. 신입 디자이너 포트폴리오에서 근거로 설명하기 좋은 순서로.”',
+        '다 된 모습\n그림:visual_dir_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '‘시각 방향’ Frame (5분)', '어디: Figma › Case01_시험앱 › 레이어 패널 맨 위 Pages 옆 + → 페이지 이름 디자인 → Enter ¶ F → 빈 곳을 끌어 Frame → 오른쪽 W 칸 800 · H 칸 600 ¶ 레이어 패널 Frame 이름 더블클릭 → 시각 방향 → Enter ¶ 캡처 세 장을 Frame 안으로 끌어 놓고, T로 키워드와 가져올 점을 캡처 아래에 쓴다 ¶ 키워드 세 개와 캡처 세 장이 한 Frame에 보이면 성공']),
+    )
+    vd.chk = '키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.'
+
+    kt = find('2026-12-21', '09:00')
+    kt.title = 'UI 키트 v1 만들기 (변수 · 글자 · 부품 3개)'
+    kt.purpose_label = '목적'
+    kt.place = PL + ' (UI 키트 페이지)'
+    kt.why = '화면마다 색과 크기를 손으로 넣으면 고칠 때 다 다시 해야 한다. 변수와 텍스트 스타일, 자주 쓰는 부품을 먼저 만들어 두면 이후 모든 화면이 같은 값을 쓴다. 신입 포트폴리오에서 “디자인 시스템을 이해한다”를 보여 주는 결과물이라 직접 만든다.'
+    kt.steps = (
+        '① 변수 창에 Primitives · Semantic · Size 컬렉션을 만들고, 상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 아침에 고른 시각 방향대로(25분).\n'
+        '② 텍스트 스타일 5개를 아래 표 이름과 크기로 만든다(10분).\n'
+        '③ ‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를 변수와 스타일로만 만든다. 반 카드(card)는 10:10에 첫 화면을 만들며 만든다(25분).',
+        '다 된 모습\n그림:kit_1221',
+        '이름 짓기 (확정판, naming_guide.md)\n' + T(['종류', '입력할 이름'],
+            ['Primitives', 'green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white'],
+            ['Semantic', 'background/success/default · background/danger/default · background/warning/default · background/surface/default · text/default/default · text/default/subtle'],
+            ['Size', 'space/200(8) · space/400(16) · space/600(24) · radius/200(8)'],
+            ['텍스트 스타일', 'heading/large 24/32 Bold · heading/medium 20/28 Bold · body/medium 16/24 Regular · body/small 14/20 Regular · label/medium 16/16 Bold'],
+            ['그림자 (Effect style)', 'shadow/100(카드)']),
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '컬렉션 · 변수 (25분)', '어디: 변수 창 › 캔버스 빈 곳 클릭(아무것도 선택 안 함) → 오른쪽 패널 Local variables 옆 아이콘(Open variables) ¶ 창 왼쪽 위 컬렉션 이름 → Create collection → Primitives ¶ + Create variable → Color → 이름 green/500 → 값 칸에 색 입력, 표의 나머지 색도 같은 방법 ¶ Create collection → Semantic → + Create variable → Color → 이름 background/success/default → 값 칸 클릭 → 색 대신 Primitives 목록에서 green/500 ¶ 나머지 Semantic도 같은 방법으로 Primitives를 고른다 ¶ Create collection → Size → + Create variable → Number → space/400 · 값 16 ¶ Semantic 값 칸마다 Primitives 이름 상자가 보이면 성공'],
+            ['②', '텍스트 스타일 (10분)', '어디: 캔버스 › 키트 페이지 ¶ T → 빈 곳 클릭 → 제목 입력 → Esc ¶ 오른쪽 Typography 칸 크기 24 · Line height 32 · 굵기 Bold ¶ Typography 제목 오른쪽 점 4개 아이콘(Style) → + → 이름 heading/large → Create style ¶ 나머지 4개도 같은 방법 ¶ 캔버스 빈 곳 클릭 → 오른쪽 Text styles에 5개가 보이면 성공'],
+            ['③', '부품 3개 (25분)', '어디: 캔버스 › 키트 페이지 ¶ button: T → 시험 추가 → Esc → Shift+A → Padding 칸 space/400 → Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 추가 → Corner radius 칸 점 4개 아이콘 → radius/200 → 레이어 이름 button → Ctrl+Alt+K ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 variant, 값 secondary · 두 번째 variant 값 primary(검정 바탕) ¶ chip(날짜 한 칸) · text-field(반 검색)도 글자 → Shift+A → 변수 연결 → 이름 → Ctrl+Alt+K ¶ 레이어 패널에 ◆ button · ◆ chip · ◆ text-field가 보이면 성공']),
+    )
+    kt.chk = '부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).'
+    kt.out = 'UI 키트 v1 (변수 · 텍스트 스타일 · 부품 3개)'
+    kt.form_fix = dict(getattr(kt, 'form_fix', {}) or {}, **{'UI 키트 v1 변경': {
+        'label': 'UI 키트 v1', 'columns': ['만든 것', '이름', '값', '이유(시각 방향 키워드)'],
+        'example': ['변수', 'background/surface/default', 'white', '차분함 — 색은 상태에만']}})
+
+    fs = find('2026-12-21', '10:10')
+    fs.title = '첫 화면 디자인 (A안 고해상도 1장)'
+    fs.purpose_label = '목적'
+    fs.place = PL + ' (와이어 → 디자인 나란히)'
+    fs.why = '선생님이 가장 자주 보는 첫 화면부터 디자인해서 키트가 실제 화면에서 맞는지 확인한다. 와이어와 디자인을 나란히 두면 사례 페이지에 “어떻게 다듬었나”가 바로 나온다.'
+    fs.steps = (
+        '① wireframe 페이지의 A-첫 화면(어제 실제 앱에 맞춰 고친 것)을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).\n'
+        '② 반 카드를 card 부품으로 만들고 status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)를 넣는다. 카드 모양은 고칠 것 그림 ① ‘카드 4가지 상태’ 그대로(25분).\n'
+        '③ 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).',
+        '다 된 모습\n그림:first_screen_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제해 옮기기 (5분)', '어디: Figma › Case01_시험앱 › wireframe 페이지 ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+C ¶ 왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V ¶ 레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter ¶ 디자인 페이지에 첫 화면-기본이 보이면 성공'],
+            ['②', 'card 부품 · status 4가지 (25분)', '어디: 캔버스 › 키트 페이지 ¶ 반 카드 하나를 첫 화면-기본에서 복사해 키트 페이지에 붙여 넣기 → 레이어 이름 card → Ctrl+Alt+K ¶ 카드 왼쪽 띠 사각형 Fill 칸 점 4개 아이콘 → background/danger/default ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 status, 값 danger ¶ 오른쪽 + (Add variant) 세 번 → 값을 success · warning · neutral로 바꾸고 띠 색을 각각 background/success/default · background/warning/default · 띠 없음(바탕 gray/100)으로 ¶ 첫 화면-기본의 카드 자리에 Assets 탭(Alt+2) ◆ card를 끌어 넣고 오른쪽 status 값을 반마다 고른다 ¶ 레이어 패널에 ❖ card 세트 아래 4줄이면 성공']),
+        '확인 (고해상도 화면 확인 기입표)\n' + T(['확인할 것', '통과 기준'],
+            ['색', '카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것)'],
+            ['간격', 'Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다'],
+            ['긴 데이터', '반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다']),
+    )
+    fs.chk = '첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.'
+    fs.out = '첫 화면-기본 (card 부품 status 4가지)'
+    for b_ in (vd, kt, fs): b_.guide = ''  # ‘예시 그림 없음(일부러)’ · ‘12/21 UI 키트 그림과 같고’ 옛 안내 — 다 된 모습 그림이 있으니 뺀다
+    fs.form_fix = dict(getattr(fs, 'form_fix', {}) or {}, **{'고해상도 화면 확인': {'example': ['첫 화면-기본', '없음', '○', '○', '']}})
+
+    cp = find('2026-12-21', '22:00')
+    cp.purpose_label = '목적'
+    cp.place = '연습용 (포트폴리오에는 넣지 않음)'
+    cp.why = '숫자가 큰 화면을 같은 값으로 다시 만들면, 큰 숫자와 작은 보조 글자의 위계, 기간 탭처럼 가로로 늘어놓는 부품을 손으로 익힌다.'
+    rest = [x for x in cp.steps if isinstance(x, str) and (x.startswith('순서표') or x.startswith('막히면'))]
+    assert len(rest) == 2, rest
+    ls = rest[0].split('\n')
+    i4 = next(k for k, l in enumerate(ls) if l.startswith('| ④ |'))
+    ls.insert(i4 + 1, '| ④-2 | 기간 탭 한 줄 tab-group | 어디: 캔버스 · 왼쪽 Assets 탭(Alt+2) ¶ 왜: 세로 Auto layout에 tab을 바로 넣으면 한 줄에 하나씩 세로로 쌓인다 '
+              '¶ Assets에서 ◆ tab을 캡처의 기간 수만큼(예: 1일 · 1주 · 1달 · 1년) 캔버스 빈 곳에 끌어 놓기 → 모두 Shift+클릭 → Shift+A → Auto layout 칸 방향 →(Horizontal) · Gap 칸 → 잰 간격 '
+              '¶ 감싼 Frame 이름 더블클릭 → tab-group ¶ tab마다 W 칸 ▾ → Fill container(폭을 똑같이 나눠 가짐) · 글자를 더블클릭해 기간으로 바꾸기 '
+              '¶ tab-group 선택 → W 칸 ▾ → Fill container → 화면 Frame 안 차트 자리(R로 그린 사각형, 레이어 이름 chart) 아래 파란 가로선에서 놓기 '
+              '¶ 차트 아래에 기간 탭이 가로 한 줄로 보이면 성공 (④ 시간 안에서) |')
+    rest[0] = '\n'.join(ls).replace('순서표', 'Figma 조작 (따라 하기)', 1)
+    cp.steps = (
+        '① 토스 ‘주식 종목 화면’을 캡처해 Figma에 놓고, 여백과 간격, 글자 크기를 잰다. 내 보유 금액이 보이면 다른 숫자로 바꿔 쓴다.\n'
+        '② 기간 탭을 부품으로 만들어 가로 한 줄로 놓고, 종목 이름 · 큰 현재가 · 등락률 아래에 차트 자리와 기간 탭을 쌓아 화면을 똑같이 만든다.\n'
+        '③ 내 화면을 캡처 위에 50%로 겹쳐 보고, 다른 곳을 고친 뒤 기입표에 원본과 내 값을 적는다.',
+        '다 된 모습\n그림:copy_canvas',
+        '만들 구조\n' + T(['Frame', 'Auto layout 방향', 'W', 'H', '안에 들어가는 것'],
+            ['주식 종목 화면-기본', 'Vertical ↓', '390', '844', 'price-info · chart · tab-group'],
+            ['price-info', 'Vertical ↓', 'Fill', 'Hug', '종목 이름 · 현재가(큰 글자) · 등락률'],
+            ['chart (사각형)', '–', 'Fill', '잰 차트 높이', '차트 자리'],
+            ['tab-group', 'Horizontal →', 'Fill', 'Hug', 'tab 여러 개(각각 W Fill)']),
+        *rest,
+    )

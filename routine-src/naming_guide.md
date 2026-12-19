@@ -173,6 +173,7 @@
 | `checked` | Variant | `true` · `false` | HTML · Primer · Polaris · Atlassian(isChecked) | – |
 | `shape` | Variant | 파일에 있는 값 그대로 소문자 | 파일에만 있는 속성 | Shape |
 | `variant` (annotation) | Variant | `action` · `condition` · `error` · `accessibility` | 같은 부품 종류를 variant 값으로 나누는 방식(위 variant 줄과 같음). 값은 주석 내용 종류: 동작 · 조건 · 오류 · 접근성 (11/25 추가) | – |
+| `status` (card) | Variant | `success` · `danger` · `warning` · `neutral` | 누를 때 모양(state)이 아니라 데이터 상태(답지 올림 여부)라 state와 나눈다. 값은 Semantic 색 역할 이름과 같게 써서 띠 색 변수와 바로 짝이 맞는다. CASE01 반 카드: success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음 (12/19 추가) | – |
 | `number` · `description` (annotation) | Text | 주석 번호 · 설명 문장 | 7장 label처럼 속성 이름 = 안쪽 글자 레이어 이름 (11/25 추가) | – |
 | `show description` (annotation) | Boolean | true · false (false면 번호 동그라미만 → 화면 위 표시) | show icon과 같은 ‘show ○○’ 방식 (11/25 추가) | – |
 
