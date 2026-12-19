@@ -1653,16 +1653,16 @@ def fix_wire_1220():
 
 @mini('remain_list_1220')
 def remain_list_1220():
-    g = _grid(['남은 화면', '그림 번호', '그릴 블록 (초안)'],
-              [['반 설정 · 고정 시험 카드 · 고정 시험 만들기', '⑤', '12/22 08:00'],
-               ['학생 창 (반 이동 · 퇴원) · 재시험 추가 창', '⑤', '12/22 08:00'],
-               ['수업 없는 날 · 찾는 반 없음 · 공휴일', '②', '12/23 08:00'],
-               ['오른쪽 위 메뉴 · 날짜 달력 창', '②', '12/23 08:00'],
-               ['같은 시험 또 추가 · 반/날짜 안 고름 · 미루기 같은 날', '⑦ 예외', '12/23 08:00'],
-               ['사진 실패 · 저장 안 됨 띠 · 연결 실패', '⑦ 예외', '12/23 08:00']],
-              '1.7fr 52px 74px', 9)
-    return (win('다 된 모습 — AI가 묶은 남은 화면 목록 (형진 님은 날짜만 고침)', g, '채팅')
-            + caption('그림 번호는 Figma용_실제앱_추가수정_1219_예외추가.png의 섹션 번호. 날짜는 AI 초안이라 형진 님이 바꿀 곳만 말한다'))
+    g = _grid(['Frame 이름', '그림', '그릴 블록'],
+              [['A-첫 화면-수업 없음 · 찾는 반 없음 · 공휴일', '②', '12/21 08:00'],
+               ['A-첫 화면-메뉴 · 달력 창', '②', '12/21 08:00'],
+               ['A-반 설정 (고치기) · A-고정 시험 만들기', '⑤', '12/21 09:00'],
+               ['A-학생 창 · A-재시험 추가 창', '⑤', '12/21 09:00'],
+               ['A-시험 추가-이미 있음 · 반 안 고름 · A-미루기-같은 날', '⑦', '12/21 10:10'],
+               ['A-올리기-사진 실패 · A-첫 화면-저장 안 됨 · 연결 실패', '⑦', '12/21 10:10']],
+              '1.8fr 30px 70px', 8.5)
+    return (win('다 된 모습 — AI가 묶은 남은 와이어 목록', g, '채팅')
+            + caption('그림 번호는 Figma용_실제앱_추가수정_1219_예외추가.png의 섹션 번호. 와이어를 다 그린 다음 12/22부터 디자인'))
 
 
 # ═════════════ 12/19 밤 점검 — 12/21 A안 디자인 시작 (시각 방향 · UI 키트 · 첫 화면) ═════════════
@@ -1721,3 +1721,72 @@ def first_screen_1221():
            + _wf('첫 화면-기본 (디자인)', hi, 170, hl=True, tag_='새로'))
     return (win('다 된 모습 — 디자인 페이지의 첫 화면-기본', sec, '캔버스')
             + caption('반 카드는 card 부품 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
+
+
+# ═════════════ 12/19 20시 형진 님 — 와이어 다 그리고 디자인 (12/21 남은 와이어 · 상태 화면 디자인) ═════════════
+def _wrow(names, w=78):
+    return ('<div style="display:flex;gap:6px;align-items:flex-start;padding:6px;flex-wrap:wrap">'
+            + ''.join(_wf(n, b, w) for n, b in names) + '</div>')
+
+@mini('wire_state_1221')
+def wire_state_1221():
+    top = _g('12월 ▾        ●', True)
+    red = 'background:#FEE2E2;border-radius:3px;padding:2px 4px'
+    names = [('A-첫 화면-수업 없음', top + _g('반 검색') + _g('이 날은 수업이 없어요', h=60, center=True)),
+             ('A-첫 화면-찾는 반 없음', top + _g('XYZ') + _g('찾는 반이 없어요', h=60, center=True)),
+             ('A-첫 화면-공휴일', top + f'<div style="{red}">공휴일 · 수업 확인</div>' + _g('TPA  ＋') + _g('TPG  ＋')),
+             ('A-첫 화면-메뉴', top + '<div style="margin-left:auto;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px;background:#fff">메뉴<br>반 추가<br>설정</div>' + _g('TPA  ＋')),
+             ('A-첫 화면-달력 창', top + '<div style="border:1px solid #9CA3AF;border-radius:3px;padding:2px;background:#fff;text-align:center">‹ 2026년 12월 ›<br>1 2 3 4 5 6 7<br>…</div>')]
+    return (win('다 된 모습 — wireframe 페이지 A 섹션 ② 다섯 장', _wrow(names, 62), '캔버스')
+            + caption('회색 상자와 실제 문구만. 메뉴와 달력 창은 A-첫 화면에서 눌러 열리게 Open overlay로 잇는다'))
+
+@mini('wire_class_1221')
+def wire_class_1221():
+    names = [('A-반 설정', _g('TPA 반 설정', True) + _g('고정 시험: 뜯중 1200 매주') + _g('학생 5명') + _g('＋ 고정 시험')),
+             ('A-고정 시험 만들기', _g('고정 시험', True) + _g('교재') + _g('요일 월 수 금') + _g('범위') + _g('취소 | 저장', dark=True)),
+             ('A-학생 창', _g('김하나', True) + _g('반 옮기기') + _g('퇴원', center=True)),
+             ('A-재시험 추가 창', _g('TPA 재시험', True) + _g('날짜') + _g('김하나 · 박세나') + _g('추가', dark=True))]
+    return (win('다 된 모습 — wireframe 페이지 A 섹션 ⑤', _wrow(names, 76), '캔버스')
+            + caption('A-반 설정 · A-재시험 창이 이미 있으면 그림 ⑤대로 고치고, 없는 화면만 새로 그린다. 반 · 학생 이름은 예시'))
+
+@mini('wire_edge_1221')
+def wire_edge_1221():
+    red = 'border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px'
+    dark = 'background:#374151;color:#fff;border-radius:3px;padding:2px 4px'
+    names = [('A-시험 추가-이미 있음', _g('시험 추가', True) + f'<div style="{red}">이미 있는 시험이에요</div>'),
+             ('A-시험 추가-반 안 고름', _g('시험 추가', True) + f'<div style="{red}">반을 골라 주세요</div>'),
+             ('A-미루기-같은 날', _g('미루기', True) + f'<div style="{dark}">같은 날이에요</div>'),
+             ('A-올리기-사진 실패', _g('올리기', True) + f'<div style="{red}">사진을 못 올렸어요 · 다시</div>'),
+             ('A-첫 화면-저장 안 됨', _g('TPA  ＋') + f'<div style="{dark}">저장 안 됨 · 다시 시도</div>'),
+             ('A-첫 화면-연결 실패', f'<div style="{dark}">연결 실패 · 새로고침</div>' + _g('TPA  ＋'))]
+    return (win('다 된 모습 — wireframe 페이지 A 섹션 ⑦ 예외 여섯 장', _wrow(names, 76), '캔버스')
+            + caption('장마다 바뀌는 것은 상자 · 띠 · 토스트 하나뿐. 문구는 예외목록_1219.md · 그림 ⑦ 기준 예시'))
+
+@mini('state_design_1222')
+def state_design_1222():
+    sec = ('<div style="display:flex;gap:8px;align-items:flex-start;padding:6px">'
+           + _wf('A-첫 화면-수업 없음', _g('12월 ▾', True) + _g('이 날은 수업이 없어요', h=60, center=True), 96)
+           + '<div style="align-self:center">→</div>'
+           + _wf('첫 화면-수업 없음', '<b>2026년 12월 ▾</b><div style="background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280">반 검색</div>'
+                 '<div style="text-align:center;color:#6B7280;padding:24px 0">이 날은 수업이 없어요</div>', 120, hl=True, tag_='디자인'))
+    return win('다 된 모습 — 와이어 → 디자인 (② 다섯 장 모두 같은 방식)', sec, '캔버스') + caption('디자인 페이지 화면 이름은 A- 없이. 색 · 글자는 키트 변수와 스타일만')
+
+@mini('state_design_1229')
+def state_design_1229():
+    t = ('<div style="display:flex;gap:6px;padding:6px;flex-wrap:wrap;font-size:9px">'
+         '<span style="background:#111827;color:#fff;border-radius:6px;padding:4px 8px">같은 날이에요 · variant=primary</span>'
+         '<span style="background:#E0483D;color:#fff;border-radius:6px;padding:4px 8px">저장 안 됨 · 다시 시도 · variant=danger</span></div>')
+    return win('다 된 모습 — ◆ toast 부품 두 가지로 예외 여섯 장을 디자인', t, '캔버스') + caption('띠와 토스트를 부품 하나로 만들면 문구만 바꿔 끼운다. 문구는 예시')
+
+
+@mini('compare_1222')
+def compare_1222():
+    g = _grid(['서비스', '올릴 곳 찾기', '올렸는지 보이나', '안 하면 알림'],
+              [['클래스팅', '3번 (캡처 2)', '추측: 안 보임', '없음'],
+               ['하이클래스', '2번 (캡처 5)', '읽음 수만', '추측: 없음'],
+               ['구글 클래스룸', '4번 (캡처 8)', '과제만 표시', '마감 알림'],
+               [('트임 A안', 'font-weight:700'), '1번 (반 카드 ＋)', '초록 · 빨강 띠', '아직 없음']],
+              '64px 1fr 1fr 70px', 8.5)
+    c = ('<div style="padding:4px 8px 8px;font-size:9px;border-left:3px solid #7C3AED;margin:0 8px 8px">한 줄 결론: 다른 앱은 올리는 곳이 메뉴 안쪽에 있어 몇 번 더 눌러야 했다. 그래서 A안은 그날 반 목록에서 바로 올리게 했다.</div>')
+    return (win('다 된 모습 — 비교표와 한 줄 결론 (사진 올리기 단계 칸은 생략해 보임)', g + c, '채팅')
+            + caption('칸 내용은 예시다. 직접 써 본 캡처 번호, 못 본 건 ‘추측:’. 형식은 CASE01/비슷한서비스_비교_방법_예시.png'))

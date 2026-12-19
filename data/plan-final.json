@@ -11064,25 +11064,25 @@
     },
     {
      "id": "w07d6b1",
-     "label": "남은 화면 날짜 정하기 (디자인 전 마지막 점검)",
+     "label": "남은 와이어 화면 목록 확인 (내일 그릴 것)",
      "time": "13:00–14:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① 채팅에 아래 요청문을 그대로 보낸다. AI가 고칠 것 그림의 ‘새로 그리기’ 섹션 ② · ⑤ · ⑦을 화면 하나에 한 줄로 묶고, 다음 주 어느 블록에서 그릴지 초안을 붙인다(10분).\n② Figma wireframe 페이지에 이미 있는 화면이 표에 있으면 빼 달라고 하고, 날짜는 바꿀 곳만 말한다. 같은 블록에 너무 몰리면 말한다(20분).\n③ 확정된 표를 AI가 /mnt/project-files/CASE01/남은화면_1220.md로 저장한다. 형진 님은 저장됐는지만 본다(5분).",
-      "그대로 붙여 넣을 요청문\n“Figma용_실제앱_추가수정_1219_예외추가.png에서 ‘새로 그리기’ 표시가 붙은 ② 첫 화면 상태 · 위쪽, ⑤ 반 설정 · 고정 시험, ⑦ 예외 상황 화면을 화면 하나에 한 줄로 표로 정리해 줘. 칸은 화면 이름, 그림 번호, 그릴 블록. 그릴 블록은 루틴 12/22 08:00 핵심 화면 2~3과 12/23 08:00 예외 상태 중에서 초안을 잡아 줘. 예외는 CASE01/예외목록_1219.md에서 Figma ‘그림’인 6개만.”",
+      "① 채팅에 아래 요청문을 그대로 보낸다. AI가 고칠 것 그림의 ‘새로 그리기’ ② · ⑤ · ⑦을 화면 하나에 한 줄로 묶고, Frame 이름과 그릴 블록(12/21 08:00 · 09:00 · 10:10)을 붙인다(10분).\n② wireframe 페이지에 이미 있는 화면(A-반 설정 · A-재시험 창 등)이 표에 있으면 ‘고치기’로 바꿔 달라고 하고, 나머지는 확인만 한다(15분).\n③ 확정된 표를 AI가 /mnt/project-files/CASE01/남은와이어_1220.md로 저장한다(5분).",
+      "그대로 붙여 넣을 요청문\n“Figma용_실제앱_추가수정_1219_예외추가.png에서 ‘새로 그리기’ 표시가 붙은 ② 첫 화면 상태 · 위쪽, ⑤ 반 설정 · 고정 시험, ⑦ 예외 상황 화면을 와이어 화면 하나에 한 줄로 표로 정리해 줘. 칸은 Frame 이름(A-화면-상태), 그림 번호, 바탕으로 복제할 화면, 그릴 블록. 그릴 블록은 ②는 12/21 08:00, ⑤는 09:00, ⑦은 10:10. 예외는 CASE01/예외목록_1219.md에서 Figma ‘그림’인 6개만.”",
       "다 된 모습\n그림:remain_list_1220"
      ],
      "output": "남은 화면 · 상태 목록",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">내일부터 A안 디자인(색 · 글자 · 부품)에 들어간다. 아직 Figma에 없는 화면을 어느 블록에서 그릴지 정해 두면, 디자인 중에 와이어로 돌아가지 않는다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (화면 목록)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보낸다. AI가 고칠 것 그림의 ‘새로 그리기’ 섹션 ② · ⑤ · ⑦을 화면 하나에 한 줄로 묶고, 다음 주 어느 블록에서 그릴지 초안을 붙인다(10분).<br>② Figma wireframe 페이지에 이미 있는 화면이 표에 있으면 빼 달라고 하고, 날짜는 바꿀 곳만 말한다. 같은 블록에 너무 몰리면 말한다(20분).<br>③ 확정된 표를 AI가 /mnt/project-files/CASE01/남은화면_1220.md로 저장한다. 형진 님은 저장됐는지만 본다(5분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“Figma용_실제앱_추가수정_1219_예외추가.png에서 ‘새로 그리기’ 표시가 붙은 ② 첫 화면 상태 · 위쪽, ⑤ 반 설정 · 고정 시험, ⑦ 예외 상황 화면을 화면 하나에 한 줄로 표로 정리해 줘. 칸은 화면 이름, 그림 번호, 그릴 블록. 그릴 블록은 루틴 12/22 08:00 핵심 화면 2~3과 12/23 08:00 예외 상태 중에서 초안을 잡아 줘. 예외는 CASE01/예외목록_1219.md에서 Figma ‘그림’인 6개만.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — AI가 묶은 남은 화면 목록 (형진 님은 날짜만 고침)</div><div style=\"display:grid;grid-template-columns:1.7fr 52px 74px;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">남은 화면</span><span style=\"font-weight:700;color:#6B7280\">그림 번호</span><span style=\"font-weight:700;color:#6B7280\">그릴 블록 (초안)</span><span style=\"\">반 설정 · 고정 시험 카드 · 고정 시험 만들기</span><span style=\"\">⑤</span><span style=\"\">12/22 08:00</span><span style=\"\">학생 창 (반 이동 · 퇴원) · 재시험 추가 창</span><span style=\"\">⑤</span><span style=\"\">12/22 08:00</span><span style=\"\">수업 없는 날 · 찾는 반 없음 · 공휴일</span><span style=\"\">②</span><span style=\"\">12/23 08:00</span><span style=\"\">오른쪽 위 메뉴 · 날짜 달력 창</span><span style=\"\">②</span><span style=\"\">12/23 08:00</span><span style=\"\">같은 시험 또 추가 · 반/날짜 안 고름 · 미루기 같은 날</span><span style=\"\">⑦ 예외</span><span style=\"\">12/23 08:00</span><span style=\"\">사진 실패 · 저장 안 됨 띠 · 연결 실패</span><span style=\"\">⑦ 예외</span><span style=\"\">12/23 08:00</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">그림 번호는 Figma용_실제앱_추가수정_1219_예외추가.png의 섹션 번호. 날짜는 AI 초안이라 형진 님이 바꿀 곳만 말한다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 화면 · 상태 목록</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>남은 화면마다 그릴 블록이 정해졌고 남은화면_1220.md가 있는가.</p></section>",
-     "acceptance": "남은 화면마다 그릴 블록이 정해졌고 남은화면_1220.md가 있는가.",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">디자인은 와이어를 다 그린 다음에 한다. 내일 아침 그릴 화면을 이름까지 정해 두면 바로 Figma를 열고 그릴 수 있다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 9 해결안 (와이어 전체 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보낸다. AI가 고칠 것 그림의 ‘새로 그리기’ ② · ⑤ · ⑦을 화면 하나에 한 줄로 묶고, Frame 이름과 그릴 블록(12/21 08:00 · 09:00 · 10:10)을 붙인다(10분).<br>② wireframe 페이지에 이미 있는 화면(A-반 설정 · A-재시험 창 등)이 표에 있으면 ‘고치기’로 바꿔 달라고 하고, 나머지는 확인만 한다(15분).<br>③ 확정된 표를 AI가 /mnt/project-files/CASE01/남은와이어_1220.md로 저장한다(5분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“Figma용_실제앱_추가수정_1219_예외추가.png에서 ‘새로 그리기’ 표시가 붙은 ② 첫 화면 상태 · 위쪽, ⑤ 반 설정 · 고정 시험, ⑦ 예외 상황 화면을 와이어 화면 하나에 한 줄로 표로 정리해 줘. 칸은 Frame 이름(A-화면-상태), 그림 번호, 바탕으로 복제할 화면, 그릴 블록. 그릴 블록은 ②는 12/21 08:00, ⑤는 09:00, ⑦은 10:10. 예외는 CASE01/예외목록_1219.md에서 Figma ‘그림’인 6개만.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — AI가 묶은 남은 와이어 목록</div><div style=\"display:grid;grid-template-columns:1.8fr 30px 70px;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">Frame 이름</span><span style=\"font-weight:700;color:#6B7280\">그림</span><span style=\"font-weight:700;color:#6B7280\">그릴 블록</span><span style=\"\">A-첫 화면-수업 없음 · 찾는 반 없음 · 공휴일</span><span style=\"\">②</span><span style=\"\">12/21 08:00</span><span style=\"\">A-첫 화면-메뉴 · 달력 창</span><span style=\"\">②</span><span style=\"\">12/21 08:00</span><span style=\"\">A-반 설정 (고치기) · A-고정 시험 만들기</span><span style=\"\">⑤</span><span style=\"\">12/21 09:00</span><span style=\"\">A-학생 창 · A-재시험 추가 창</span><span style=\"\">⑤</span><span style=\"\">12/21 09:00</span><span style=\"\">A-시험 추가-이미 있음 · 반 안 고름 · A-미루기-같은 날</span><span style=\"\">⑦</span><span style=\"\">12/21 10:10</span><span style=\"\">A-올리기-사진 실패 · A-첫 화면-저장 안 됨 · 연결 실패</span><span style=\"\">⑦</span><span style=\"\">12/21 10:10</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">그림 번호는 Figma용_실제앱_추가수정_1219_예외추가.png의 섹션 번호. 와이어를 다 그린 다음 12/22부터 디자인</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 화면 · 상태 목록</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>② · ⑤ · ⑦ 화면마다 Frame 이름과 그릴 블록이 있고 남은와이어_1220.md가 있는가.</p></section>",
+     "acceptance": "② · ⑤ · ⑦ 화면마다 Frame 이름과 그릴 블록이 있고 남은와이어_1220.md가 있는가.",
      "recordSections": {
       "general": [
        {
         "key": "status",
-        "label": "확인: 남은 화면마다 그릴 블록이 정해졌고 남은화면_1220.md가 있는가.",
+        "label": "확인: ② · ⑤ · ⑦ 화면마다 Frame 이름과 그릴 블록이 있고 남은와이어_1220.md가 있는가.",
         "kind": "status"
        },
        {
@@ -11377,30 +11377,29 @@
    "weekday": "월",
    "week": 8,
    "phase": "case01",
-   "title": "A안 디자인 시작 (시각 방향 · UI 키트 · 첫 화면)",
+   "title": "A안 남은 와이어 그리기 (② · ⑤ · ⑦)",
    "blocks": [
     {
      "id": "w08d0b0",
-     "label": "시각 방향",
+     "label": "남은 와이어 ② 첫 화면 상태 · 위쪽 (5장)",
      "time": "08:00–09:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① 채팅에 아래 요청문을 그대로 보낸다. AI가 키워드 세 개짜리 방향 후보 3세트와 세트마다 바탕색 · 글자 크기 · 모서리 값 초안을 준다(10분).\n② 형진 님이 한 세트를 고르고(바꿀 키워드는 바꾼다), 키워드마다 가져올 실제 앱 화면을 하나씩 직접 찾아 캡처한다. 레퍼런스 고르기는 디자이너 판단이라 직접 한다(30분).\n③ Figma에 ‘시각 방향’ Frame을 만들어 키워드 세 개, 캡처 세 장, 가져올 점 한 줄씩을 놓고, 아래 기입표에도 같은 세 줄을 적는다(20분).",
-      "그대로 붙여 넣을 요청문\n“학원 선생님이 수업 사이 쉬는 시간에 폰으로 반별 시험 답지를 올리는 앱이야(hkjk8878.github.io/teuim). 반 카드 상태 색은 올림 초록, 안 올림 빨강, 재시험 주황으로 테스트에서 확인했으니 바꾸지 마. 이 앱의 시각 방향 후보를 키워드 3개짜리 세트로 3개 주고, 세트마다 바탕색, 본문 글자 크기, 카드 모서리 값을 초안으로 붙여 줘. 신입 디자이너 포트폴리오에서 근거로 설명하기 좋은 순서로.”",
-      "다 된 모습\n그림:visual_dir_1221",
-      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | ‘시각 방향’ Frame (5분) | 어디: Figma › Case01_시험앱 › 레이어 패널 맨 위 Pages 옆 + → 페이지 이름 디자인 → Enter ¶ F → 빈 곳을 끌어 Frame → 오른쪽 W 칸 800 · H 칸 600 ¶ 레이어 패널 Frame 이름 더블클릭 → 시각 방향 → Enter ¶ 캡처 세 장을 Frame 안으로 끌어 놓고, T로 키워드와 가져올 점을 캡처 아래에 쓴다 ¶ 키워드 세 개와 캡처 세 장이 한 Frame에 보이면 성공 |"
+      "① Figma용_실제앱_추가수정_1219_예외추가.png의 ② 섹션을 보며 A-첫 화면을 5장 복제해 이름을 붙인다(5분).\n② 장마다 그림과 다른 곳만 고친다. 수업 없는 날과 찾는 반 없음은 목록 대신 가운데 안내 문구, 공휴일은 날짜 빨간색과 위쪽 안내 띠, 메뉴는 오른쪽 위 동그라미 아래 뜨는 목록, 달력 창은 ‘2026년 12월 ▾’ 아래 뜨는 달(40분).\n③ 동그라미 → 메뉴, ‘2026년 12월 ▾’ → 달력 창을 Open overlay로 잇는다(15분).",
+      "다 된 모습\n그림:wire_state_1221",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 복제 · 이름 (5분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 › A 섹션 ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+D를 5번 → 복제본을 오른쪽으로 한 줄로 끌어 놓기 ¶ 레이어 패널에서 복제본 이름을 하나씩 더블클릭 → A-첫 화면-수업 없음 · A-첫 화면-찾는 반 없음 · A-첫 화면-공휴일 · A-첫 화면-메뉴 · A-첫 화면-달력 창 ¶ 5장이 이름대로 보이면 성공 |\n| ③ | 위에 띄우기 연결 (15분) | 어디: 오른쪽 패널 Prototype 탭 ¶ A-첫 화면의 오른쪽 위 동그라미 선택 → 가장자리 + 를 A-첫 화면-메뉴로 끌기 → 뜨는 창 Navigate to 칸 ▾ → Open overlay → Close when clicking outside 체크 ¶ ‘2026년 12월 ▾’ 글자도 같은 방법으로 A-첫 화면-달력 창 ¶ Present(▷)에서 두 곳을 눌러 열리고, 바깥을 누르면 닫히면 성공 |"
      ],
-     "output": "방향 1장",
+     "output": "남은 와이어 ② 첫 화면 상태 · 위쪽 (5장) 와이어",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">색과 글자를 기분대로 고르지 않고, 학원 선생님이 수업 사이에 폰으로 잠깐 본다는 사용 상황에서 기준을 세운다. 면접에서 “왜 이 색 · 이 크기냐”는 질문에 이 한 장으로 답한다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (시각 방향 한 장)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보낸다. AI가 키워드 세 개짜리 방향 후보 3세트와 세트마다 바탕색 · 글자 크기 · 모서리 값 초안을 준다(10분).<br>② 형진 님이 한 세트를 고르고(바꿀 키워드는 바꾼다), 키워드마다 가져올 실제 앱 화면을 하나씩 직접 찾아 캡처한다. 레퍼런스 고르기는 디자이너 판단이라 직접 한다(30분).<br>③ Figma에 ‘시각 방향’ Frame을 만들어 키워드 세 개, 캡처 세 장, 가져올 점 한 줄씩을 놓고, 아래 기입표에도 같은 세 줄을 적는다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“학원 선생님이 수업 사이 쉬는 시간에 폰으로 반별 시험 답지를 올리는 앱이야(hkjk8878.github.io/teuim). 반 카드 상태 색은 올림 초록, 안 올림 빨강, 재시험 주황으로 테스트에서 확인했으니 바꾸지 마. 이 앱의 시각 방향 후보를 키워드 3개짜리 세트로 3개 주고, 세트마다 바탕색, 본문 글자 크기, 카드 모서리 값을 초안으로 붙여 줘. 신입 디자이너 포트폴리오에서 근거로 설명하기 좋은 순서로.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — Figma ‘시각 방향’ Frame 한 장</div><div style=\"display:grid;grid-template-columns:70px 1.4fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">키워드</span><span style=\"font-weight:700;color:#6B7280\">뜻 (화면에서 어떻게)</span><span style=\"font-weight:700;color:#6B7280\">가져올 레퍼런스</span><span style=\"\">한눈에 보임</span><span style=\"\">반 카드 색 띠와 반 이름이 먼저 보인다</span><span style=\"\">토스 홈 카드 굵은 제목</span><span style=\"\">차분함</span><span style=\"\">바탕은 흰색 · 회색, 색은 상태에만 쓴다</span><span style=\"\">당근 목록 화면 여백</span><span style=\"\">빨리 누름</span><span style=\"\">버튼 높이 48, 누르는 곳은 카드 아래 한 줄</span><span style=\"\">배민 장바구니 담기 버튼</span></div><div style=\"display:flex;gap:6px;padding:4px 8px 8px;font-size:9px\"><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#2E9E55\"></span>올림</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#E0483D\"></span>안 올림</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#F08C2E\"></span>재시험</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#9CA3AF\"></span>시험 없음</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">상태 색(초록 · 빨강 · 주황)은 테스트에서 확인한 것이라 그대로 두고, 나머지(바탕 · 글자 · 모서리)를 키워드로 정한다. 레퍼런스는 예시다</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">‘시각 방향’ Frame (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › 레이어 패널 맨 위 Pages 옆 + → 페이지 이름 디자인 → Enter</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">F → 빈 곳을 끌어 Frame → 오른쪽 W 칸 800 · H 칸 600</li><li style=\"margin:3px 0;\">레이어 패널 Frame 이름 더블클릭 → 시각 방향 → Enter</li><li style=\"margin:3px 0;\">캡처 세 장을 Frame 안으로 끌어 놓고, T로 키워드와 가져올 점을 캡처 아래에 쓴다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 키워드 세 개와 캡처 세 장이 한 Frame에 보이면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>방향 1장</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.</p></section>",
-     "acceptance": "키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">디자인에 들어가기 전에 첫 화면이 비거나 바뀌는 경우를 와이어로 다 그려 둔다. 디자인 중에 와이어로 돌아가지 않게 하고, 사례 페이지에는 “상태까지 설계했다”는 근거가 된다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 9 해결안 (와이어 전체 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① Figma용_실제앱_추가수정_1219_예외추가.png의 ② 섹션을 보며 A-첫 화면을 5장 복제해 이름을 붙인다(5분).<br>② 장마다 그림과 다른 곳만 고친다. 수업 없는 날과 찾는 반 없음은 목록 대신 가운데 안내 문구, 공휴일은 날짜 빨간색과 위쪽 안내 띠, 메뉴는 오른쪽 위 동그라미 아래 뜨는 목록, 달력 창은 ‘2026년 12월 ▾’ 아래 뜨는 달(40분).<br>③ 동그라미 → 메뉴, ‘2026년 12월 ▾’ → 달력 창을 Open overlay로 잇는다(15분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — wireframe 페이지 A 섹션 ② 다섯 장</div><div style=\"display:flex;gap:6px;align-items:flex-start;padding:6px;flex-wrap:wrap\"><div style=\"width:62px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-수업 없음</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾        ●</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">반 검색</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;min-height:60px;text-align:center;\">이 날은 수업이 없어요</div></div></div><div style=\"width:62px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-찾는 반 없음</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾        ●</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">XYZ</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;min-height:60px;text-align:center;\">찾는 반이 없어요</div></div></div><div style=\"width:62px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-공휴일</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾        ●</div><div style=\"background:#FEE2E2;border-radius:3px;padding:2px 4px\">공휴일 · 수업 확인</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA  ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPG  ＋</div></div></div><div style=\"width:62px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-메뉴</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾        ●</div><div style=\"margin-left:auto;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px;background:#fff\">메뉴<br>반 추가<br>설정</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA  ＋</div></div></div><div style=\"width:62px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-달력 창</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾        ●</div><div style=\"border:1px solid #9CA3AF;border-radius:3px;padding:2px;background:#fff;text-align:center\">‹ 2026년 12월 ›<br>1 2 3 4 5 6 7<br>…</div></div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">회색 상자와 실제 문구만. 메뉴와 달력 창은 A-첫 화면에서 눌러 열리게 Open overlay로 잇는다</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">복제 · 이름 (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지 › A 섹션</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-첫 화면 Frame 이름 클릭 → Ctrl+D를 5번 → 복제본을 오른쪽으로 한 줄로 끌어 놓기</li><li style=\"margin:3px 0;\">레이어 패널에서 복제본 이름을 하나씩 더블클릭 → A-첫 화면-수업 없음 · A-첫 화면-찾는 반 없음 · A-첫 화면-공휴일 · A-첫 화면-메뉴 · A-첫 화면-달력 창</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 5장이 이름대로 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">위에 띄우기 연결 (15분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#FCE7F3;color:#BE185D;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 오른쪽 패널 Prototype 탭</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-첫 화면의 오른쪽 위 동그라미 선택 → 가장자리 + 를 A-첫 화면-메뉴로 끌기 → 뜨는 창 Navigate to 칸 ▾ → Open overlay → Close when clicking outside 체크</li><li style=\"margin:3px 0;\">‘2026년 12월 ▾’ 글자도 같은 방법으로 A-첫 화면-달력 창</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ Present(▷)에서 두 곳을 눌러 열리고, 바깥을 누르면 닫히면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 와이어 ② 첫 화면 상태 · 위쪽 (5장) 와이어</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>② 섹션 다섯 장이 다 있고, 메뉴와 달력 창이 눌러서 열리는가.</p></section>",
+     "acceptance": "② 섹션 다섯 장이 다 있고, 메뉴와 달력 창이 눌러서 열리는가.",
      "recordSections": {
       "general": [
        {
         "key": "status",
-        "label": "확인: 키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.",
+        "label": "확인: ② 섹션 다섯 장이 다 있고, 메뉴와 달력 창이 눌러서 열리는가.",
         "kind": "status"
        },
        {
@@ -11409,27 +11408,7 @@
         "kind": "text"
        }
       ],
-      "output": [
-       {
-        "key": "out",
-        "label": "제작 기록",
-        "kind": "table",
-        "columns": [
-         "만든 것",
-         "Figma 페이지·프레임(또는 파일)",
-         "확인 결과",
-         "남은 문제"
-        ],
-        "example": [
-         "할 일 추가 화면",
-         "CASE01 / Add",
-         "세 너비에서 깨짐 없음",
-         "키보드 올라온 상태 없음"
-        ],
-        "rows": 5,
-        "tip": ""
-       }
-      ]
+      "output": []
      },
      "attachments": {
       "html": false,
@@ -11438,26 +11417,25 @@
     },
     {
      "id": "w08d0b1",
-     "label": "UI 키트 v1 만들기 (변수 · 글자 · 부품 3개)",
+     "label": "남은 와이어 ⑤ 반 설정 · 고정 시험 · 학생 창",
      "time": "09:00–10:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① 변수 창에 Primitives · Semantic · Size 컬렉션을 만들고, 상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 아침에 고른 시각 방향대로(25분).\n② 텍스트 스타일 5개를 아래 표 이름과 크기로 만든다(10분).\n③ ‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를 변수와 스타일로만 만든다. 반 카드(card)는 10:10에 첫 화면을 만들며 만든다(25분).",
-      "다 된 모습\n그림:kit_1221",
-      "이름 짓기 (확정판, naming_guide.md)\n| 종류 | 입력할 이름 |\n| Primitives | green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white |\n| Semantic | background/success/default · background/danger/default · background/warning/default · background/surface/default · text/default/default · text/default/subtle |\n| Size | space/200(8) · space/400(16) · space/600(24) · radius/200(8) |\n| 텍스트 스타일 | heading/large 24/32 Bold · heading/medium 20/28 Bold · body/medium 16/24 Regular · body/small 14/20 Regular · label/medium 16/16 Bold |\n| 그림자 (Effect style) | shadow/100(카드) |",
-      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 컬렉션 · 변수 (25분) | 어디: 변수 창 › 캔버스 빈 곳 클릭(아무것도 선택 안 함) → 오른쪽 패널 Local variables 옆 아이콘(Open variables) ¶ 창 왼쪽 위 컬렉션 이름 → Create collection → Primitives ¶ + Create variable → Color → 이름 green/500 → 값 칸에 색 입력, 표의 나머지 색도 같은 방법 ¶ Create collection → Semantic → + Create variable → Color → 이름 background/success/default → 값 칸 클릭 → 색 대신 Primitives 목록에서 green/500 ¶ 나머지 Semantic도 같은 방법으로 Primitives를 고른다 ¶ Create collection → Size → + Create variable → Number → space/400 · 값 16 ¶ Semantic 값 칸마다 Primitives 이름 상자가 보이면 성공 |\n| ② | 텍스트 스타일 (10분) | 어디: 캔버스 › 키트 페이지 ¶ T → 빈 곳 클릭 → 제목 입력 → Esc ¶ 오른쪽 Typography 칸 크기 24 · Line height 32 · 굵기 Bold ¶ Typography 제목 오른쪽 점 4개 아이콘(Style) → + → 이름 heading/large → Create style ¶ 나머지 4개도 같은 방법 ¶ 캔버스 빈 곳 클릭 → 오른쪽 Text styles에 5개가 보이면 성공 |\n| ③ | 부품 3개 (25분) | 어디: 캔버스 › 키트 페이지 ¶ button: T → 시험 추가 → Esc → Shift+A → Padding 칸 space/400 → Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 추가 → Corner radius 칸 점 4개 아이콘 → radius/200 → 레이어 이름 button → Ctrl+Alt+K ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 variant, 값 secondary · 두 번째 variant 값 primary(검정 바탕) ¶ chip(날짜 한 칸) · text-field(반 검색)도 글자 → Shift+A → 변수 연결 → 이름 → Ctrl+Alt+K ¶ 레이어 패널에 ◆ button · ◆ chip · ◆ text-field가 보이면 성공 |"
+      "① Figma용_실제앱_추가수정_1219_예외추가.png의 ⑤ 섹션(반 설정, 고정 시험 카드, 고정 시험 만들기 · 수정, 학생 창, 재시험 추가 창)을 본다. wireframe 페이지에 A-반 설정 · A-재시험 창이 이미 있으면 그림대로 고치고, 없는 화면만 새로 그린다(5분).\n② 반 설정 안에 고정 시험 카드를 넣고, A-고정 시험 만들기 · A-학생 창 · A-재시험 추가 창을 그린다. 학생 창은 이름 · 반 옮기기 · 퇴원, 재시험 추가 창은 날짜 칸과 학생 이름 칩이 보이면 된다(45분).\n③ 반 카드 ⚙ → A-반 설정, 고정 시험 카드 → A-고정 시험 만들기, 학생 이름 → A-학생 창(Open overlay)을 잇는다(10분).",
+      "다 된 모습\n그림:wire_class_1221",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ② | 없는 화면 새로 (45분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 › A 섹션 ¶ A-반 설정 Frame 클릭 → Ctrl+D → 이름 A-고정 시험 만들기 → 안의 내용을 지우고 그림대로 칸(교재 · 요일 · 범위)과 [취소 · 저장]을 회색 상자로 ¶ 학생 창 · 재시험 추가 창은 F로 W 320 · H Hug 상자를 만들고 이름 A-학생 창 · A-재시험 추가 창 ¶ 새 화면 이름이 레이어 패널에 보이면 성공 |\n| ③ | 연결 (10분) | 어디: 오른쪽 패널 Prototype 탭 ¶ A-첫 화면 반 카드의 ⚙ 선택 → + 를 A-반 설정으로 끌기 → Navigate to ¶ 고정 시험 카드 → A-고정 시험 만들기 ¶ 학생 이름 → A-학생 창, Navigate to 칸 ▾ → Open overlay ¶ Present에서 ⚙ → 고정 시험 만들기까지 가면 성공 |"
      ],
-     "output": "UI 키트 v1 (변수 · 텍스트 스타일 · 부품 3개)",
+     "output": "남은 와이어 ⑤ 반 설정 · 고정 시험 · 학생 창 와이어",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">화면마다 색과 크기를 손으로 넣으면 고칠 때 다 다시 해야 한다. 변수와 텍스트 스타일, 자주 쓰는 부품을 먼저 만들어 두면 이후 모든 화면이 같은 값을 쓴다. 신입 포트폴리오에서 “디자인 시스템을 이해한다”를 보여 주는 결과물이라 직접 만든다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (UI 키트 페이지)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 변수 창에 Primitives · Semantic · Size 컬렉션을 만들고, 상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 아침에 고른 시각 방향대로(25분).<br>② 텍스트 스타일 5개를 아래 표 이름과 크기로 만든다(10분).<br>③ ‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를 변수와 스타일로만 만든다. 반 카드(card)는 10:10에 첫 화면을 만들며 만든다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3E8FF;border-bottom:1px solid #E6E6E6;color:#7C3AED;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#7C3AED\"></span>다 된 모습 1 — 변수 창 Semantic 컬렉션</div><div style=\"display:grid;grid-template-columns:1.6fr 70px 1fr;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">변수 (Semantic)</span><span style=\"font-weight:700;color:#6B7280\">가리키는 값</span><span style=\"font-weight:700;color:#6B7280\">쓰는 곳</span><span style=\"\">background/success/default</span><span style=\"\">green/500</span><span style=\"\">올린 반 띠</span><span style=\"\">background/danger/default</span><span style=\"\">red/500</span><span style=\"\">안 올린 반 띠</span><span style=\"\">background/warning/default</span><span style=\"\">orange/500</span><span style=\"\">재시험 띠</span><span style=\"\">background/surface/default</span><span style=\"\">white</span><span style=\"\">카드 바탕</span><span style=\"\">text/default/default</span><span style=\"\">gray/900</span><span style=\"\">반 이름</span><span style=\"\">space/400 · radius/200</span><span style=\"\">16 · 8</span><span style=\"\">카드 안 여백 · 모서리</span></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 3개</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">텍스트 스타일</span><span style=\"font-weight:700;color:#6B7280\">크기/줄 간격</span><span style=\"\">heading/large</span><span style=\"\">24/32 Bold</span><span style=\"\">heading/medium</span><span style=\"\">20/28 Bold</span><span style=\"\">body/medium</span><span style=\"\">16/24 Regular</span><span style=\"\">body/small</span><span style=\"\">14/20 Regular</span><span style=\"\">label/medium</span><span style=\"\">16/16 Bold</span></div><div style=\"display:flex;gap:6px;padding:6px 8px;font-size:9px;flex-wrap:wrap\"><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ button (variant=primary · secondary)</span><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ chip (날짜)</span><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ text-field (반 검색)</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 아침에 정한 시각 방향대로 넣는다</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">이름 짓기 (확정판, naming_guide.md)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">종류</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">입력할 이름</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Primitives</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Semantic</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">background/success/default · background/danger/default · background/warning/default · background/surface/default · text/default/default · text/default/subtle</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Size</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">space/200(8) · space/400(16) · space/600(24) · radius/200(8)</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">텍스트 스타일</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">heading/large 24/32 Bold · heading/medium 20/28 Bold · body/medium 16/24 Regular · body/small 14/20 Regular · label/medium 16/16 Bold</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">그림자 (Effect style)</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">shadow/100(카드)</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">컬렉션 · 변수 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3E8FF;color:#7C3AED;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 변수 창 › 캔버스 빈 곳 클릭(아무것도 선택 안 함) → 오른쪽 패널 Local variables 옆 아이콘(Open variables)</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">창 왼쪽 위 컬렉션 이름 → Create collection → Primitives</li><li style=\"margin:3px 0;\">+ Create variable → Color → 이름 green/500 → 값 칸에 색 입력, 표의 나머지 색도 같은 방법</li><li style=\"margin:3px 0;\">Create collection → Semantic → + Create variable → Color → 이름 background/success/default → 값 칸 클릭 → 색 대신 Primitives 목록에서 green/500</li><li style=\"margin:3px 0;\">나머지 Semantic도 같은 방법으로 Primitives를 고른다</li><li style=\"margin:3px 0;\">Create collection → Size → + Create variable → Number → space/400 · 값 16</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ Semantic 값 칸마다 Primitives 이름 상자가 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">텍스트 스타일 (10분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">T → 빈 곳 클릭 → 제목 입력 → Esc</li><li style=\"margin:3px 0;\">오른쪽 Typography 칸 크기 24 · Line height 32 · 굵기 Bold</li><li style=\"margin:3px 0;\">Typography 제목 오른쪽 점 4개 아이콘(Style) → + → 이름 heading/large → Create style</li><li style=\"margin:3px 0;\">나머지 4개도 같은 방법</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 캔버스 빈 곳 클릭 → 오른쪽 Text styles에 5개가 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">부품 3개 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">button: T → 시험 추가 → Esc → Shift+A → Padding 칸 space/400 → Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 추가 → Corner radius 칸 점 4개 아이콘 → radius/200 → 레이어 이름 button → Ctrl+Alt+K</li><li style=\"margin:3px 0;\">오른쪽 Properties 옆 + → Variant → 속성 이름 variant, 값 secondary · 두 번째 variant 값 primary(검정 바탕)</li><li style=\"margin:3px 0;\">chip(날짜 한 칸) · text-field(반 검색)도 글자 → Shift+A → 변수 연결 → 이름 → Ctrl+Alt+K</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 레이어 패널에 ◆ button · ◆ chip · ◆ text-field가 보이면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>UI 키트 v1 (변수 · 텍스트 스타일 · 부품 3개)</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).</p></section>",
-     "acceptance": "부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">반 설정과 고정 시험은 선생님이 자주 쓰진 않지만, 없으면 앱이 완성되지 않는다. 실제 앱(teuim)에 있는 화면을 와이어로 맞춰 두면 디자인과 명세에서 빠지지 않는다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 9 해결안 (와이어 전체 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① Figma용_실제앱_추가수정_1219_예외추가.png의 ⑤ 섹션(반 설정, 고정 시험 카드, 고정 시험 만들기 · 수정, 학생 창, 재시험 추가 창)을 본다. wireframe 페이지에 A-반 설정 · A-재시험 창이 이미 있으면 그림대로 고치고, 없는 화면만 새로 그린다(5분).<br>② 반 설정 안에 고정 시험 카드를 넣고, A-고정 시험 만들기 · A-학생 창 · A-재시험 추가 창을 그린다. 학생 창은 이름 · 반 옮기기 · 퇴원, 재시험 추가 창은 날짜 칸과 학생 이름 칩이 보이면 된다(45분).<br>③ 반 카드 ⚙ → A-반 설정, 고정 시험 카드 → A-고정 시험 만들기, 학생 이름 → A-학생 창(Open overlay)을 잇는다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — wireframe 페이지 A 섹션 ⑤</div><div style=\"display:flex;gap:6px;align-items:flex-start;padding:6px;flex-wrap:wrap\"><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-반 설정</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">TPA 반 설정</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">고정 시험: 뜯중 1200 매주</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">학생 5명</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">＋ 고정 시험</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-고정 시험 만들기</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">고정 시험</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">교재</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">요일 월 수 금</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">범위</div><div style=\"background:#6B7280;color:#fff;border-radius:3px;padding:2px 4px;\">취소 | 저장</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-학생 창</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">김하나</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">반 옮기기</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;text-align:center;\">퇴원</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-재시험 추가 창</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">TPA 재시험</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">날짜</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">김하나 · 박세나</div><div style=\"background:#6B7280;color:#fff;border-radius:3px;padding:2px 4px;\">추가</div></div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">A-반 설정 · A-재시험 창이 이미 있으면 그림 ⑤대로 고치고, 없는 화면만 새로 그린다. 반 · 학생 이름은 예시</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">없는 화면 새로 (45분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지 › A 섹션</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-반 설정 Frame 클릭 → Ctrl+D → 이름 A-고정 시험 만들기 → 안의 내용을 지우고 그림대로 칸(교재 · 요일 · 범위)과 [취소 · 저장]을 회색 상자로</li><li style=\"margin:3px 0;\">학생 창 · 재시험 추가 창은 F로 W 320 · H Hug 상자를 만들고 이름 A-학생 창 · A-재시험 추가 창</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 새 화면 이름이 레이어 패널에 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">연결 (10분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#FCE7F3;color:#BE185D;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 오른쪽 패널 Prototype 탭</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-첫 화면 반 카드의 ⚙ 선택 → + 를 A-반 설정으로 끌기 → Navigate to</li><li style=\"margin:3px 0;\">고정 시험 카드 → A-고정 시험 만들기</li><li style=\"margin:3px 0;\">학생 이름 → A-학생 창, Navigate to 칸 ▾ → Open overlay</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ Present에서 ⚙ → 고정 시험 만들기까지 가면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 와이어 ⑤ 반 설정 · 고정 시험 · 학생 창 와이어</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>⑤ 섹션 화면이 모두 있고, ⚙부터 고정 시험 만들기까지 눌러서 가는가.</p></section>",
+     "acceptance": "⑤ 섹션 화면이 모두 있고, ⚙부터 고정 시험 만들기까지 눌러서 가는가.",
      "recordSections": {
       "general": [
        {
         "key": "status",
-        "label": "확인: 부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).",
+        "label": "확인: ⑤ 섹션 화면이 모두 있고, ⚙부터 고정 시험 만들기까지 눌러서 가는가.",
         "kind": "status"
        },
        {
@@ -11466,27 +11444,7 @@
         "kind": "text"
        }
       ],
-      "output": [
-       {
-        "key": "fx1",
-        "label": "UI 키트 v1",
-        "kind": "table",
-        "columns": [
-         "만든 것",
-         "이름",
-         "값",
-         "이유(시각 방향 키워드)"
-        ],
-        "example": [
-         "변수",
-         "background/surface/default",
-         "white",
-         "차분함 — 색은 상태에만"
-        ],
-        "rows": 8,
-        "tip": ""
-       }
-      ]
+      "output": []
      },
      "attachments": {
       "html": false,
@@ -11495,26 +11453,25 @@
     },
     {
      "id": "w08d0b2",
-     "label": "첫 화면 디자인 (A안 고해상도 1장)",
+     "label": "남은 와이어 ⑦ 예외 화면 6장",
      "time": "10:10–11:00",
      "minutes": 50,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① wireframe 페이지의 A-첫 화면(어제 실제 앱에 맞춰 고친 것)을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).\n② 반 카드를 card 부품으로 만들고 status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)를 넣는다. 카드 모양은 고칠 것 그림 ① ‘카드 4가지 상태’ 그대로(25분).\n③ 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).",
-      "다 된 모습\n그림:first_screen_1221",
-      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 복제해 옮기기 (5분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+C ¶ 왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V ¶ 레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter ¶ 디자인 페이지에 첫 화면-기본이 보이면 성공 |\n| ② | card 부품 · status 4가지 (25분) | 어디: 캔버스 › 키트 페이지 ¶ 반 카드 하나를 첫 화면-기본에서 복사해 키트 페이지에 붙여 넣기 → 레이어 이름 card → Ctrl+Alt+K ¶ 카드 왼쪽 띠 사각형 Fill 칸 점 4개 아이콘 → background/danger/default ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 status, 값 danger ¶ 오른쪽 + (Add variant) 세 번 → 값을 success · warning · neutral로 바꾸고 띠 색을 각각 background/success/default · background/warning/default · 띠 없음(바탕 gray/100)으로 ¶ 첫 화면-기본의 카드 자리에 Assets 탭(Alt+2) ◆ card를 끌어 넣고 오른쪽 status 값을 반마다 고른다 ¶ 레이어 패널에 ❖ card 세트 아래 4줄이면 성공 |",
-      "확인 (고해상도 화면 확인 기입표)\n| 확인할 것 | 통과 기준 |\n| 색 | 카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것) |\n| 간격 | Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다 |\n| 긴 데이터 | 반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다 |"
+      "① Figma용_실제앱_추가수정_1219_예외추가.png의 ⑦ 섹션과 CASE01/예외목록_1219.md의 ‘그림’ 6개를 보고, 바탕 화면을 복제해 이름을 붙인다(5분).\n② 장마다 바뀌는 것 하나만 그린다. 이미 있는 시험 상자, 반이나 날짜 칸 빨간 테두리와 안내 한 줄, 같은 날 토스트, 사진 실패 안내, 아래 ‘저장 안 됨’ 띠, 위쪽 연결 실패 띠(40분).\n③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반 확인하고 올리기)를 한 번 더 끝까지 눌러 보고, 오늘 그린 화면 때문에 끊긴 연결이 없는지 본다(5분).",
+      "다 된 모습\n그림:wire_edge_1221",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 복제 · 이름 (5분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 › A 섹션 ¶ 바탕 화면을 Ctrl+D로 복제하고 이름을 붙인다: A-시험 추가 → A-시험 추가-이미 있음 · A-시험 추가-반 안 고름 ¶ A-미루기 창(없으면 A-시험 수정) → A-미루기-같은 날 ¶ A-올리기 → A-올리기-사진 실패 ¶ A-첫 화면 → A-첫 화면-저장 안 됨 · A-첫 화면-연결 실패 ¶ 여섯 장이 이름대로 보이면 성공 |\n| ② | 띠 · 토스트 놓기 (40분 중) | 어디: 캔버스 ¶ 띠: R → 화면 폭으로 끌기 → H 40 → T로 안내 한 줄 → 둘 Shift+A → 화면 맨 아래(또는 위)로 끌어 넣고 오른쪽 Position 칸 Absolute position 아이콘 켜기 ¶ 토스트도 같은 방법으로 화면 아래쪽에 ¶ 화면 위에 띠가 떠 있고 목록은 그대로면 성공 |"
      ],
-     "output": "첫 화면-기본 (card 부품 status 4가지)",
+     "output": "남은 와이어 ⑦ 예외 화면 6장 와이어",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">선생님이 가장 자주 보는 첫 화면부터 디자인해서 키트가 실제 화면에서 맞는지 확인한다. 와이어와 디자인을 나란히 두면 사례 페이지에 “어떻게 다듬었나”가 바로 나온다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (와이어 → 디자인 나란히)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① wireframe 페이지의 A-첫 화면(어제 실제 앱에 맞춰 고친 것)을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).<br>② 반 카드를 card 부품으로 만들고 status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)를 넣는다. 카드 모양은 고칠 것 그림 ① ‘카드 4가지 상태’ 그대로(25분).<br>③ 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 디자인 페이지의 첫 화면-기본</div><div style=\"display:flex;gap:8px;align-items:flex-start;padding:6px\"><div style=\"width:96px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면 (wireframe)</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">반 검색</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TWC   ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA   ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPH   ＋</div></div></div><div style=\"align-self:center;font-size:14px\">→</div><div style=\"width:170px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">첫 화면-기본 (디자인) <span style=\"color:#fff;background:#0D99FF;border-radius:3px;padding:0 3px\">새로</span></div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"font-weight:700\">2026년 12월 ▾ <span style=\"background:#111;color:#fff;border-radius:8px;padding:0 4px\">오늘</span></div><div style=\"background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280\">반 검색 (예: TPG, 티피지)</div><div style=\"border-left:4px solid #2E9E55;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TWC · 5명</b> <span style=\"float:right\">⚙</span><br>시험 1개 올림</div><div style=\"border-left:4px solid #E0483D;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TPA · 5명</b> <span style=\"float:right\">⚙</span><br><span style=\"border:1px solid #D1D5DB;border-radius:4px;padding:0 4px\">＋ 시험 추가</span> <span style=\"border:1px solid #111;border-radius:4px;padding:0 4px\">시험 없음</span></div><div style=\"border-left:4px solid #F08C2E;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TPH 재시험</b> <span style=\"float:right\">⚙</span><br>김하나 · 박세나</div><div style=\"background:#F3F4F6;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);color:#9CA3AF;\"><b>TPG · 5명</b> <span style=\"float:right\">⚙</span><br>✓ 오늘 시험 없음</div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">반 카드는 card 부품 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">복제해 옮기기 (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-첫 화면 Frame 이름 클릭 → Ctrl+C</li><li style=\"margin:3px 0;\">왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V</li><li style=\"margin:3px 0;\">레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 디자인 페이지에 첫 화면-기본이 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">card 부품 · status 4가지 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">반 카드 하나를 첫 화면-기본에서 복사해 키트 페이지에 붙여 넣기 → 레이어 이름 card → Ctrl+Alt+K</li><li style=\"margin:3px 0;\">카드 왼쪽 띠 사각형 Fill 칸 점 4개 아이콘 → background/danger/default</li><li style=\"margin:3px 0;\">오른쪽 Properties 옆 + → Variant → 속성 이름 status, 값 danger</li><li style=\"margin:3px 0;\">오른쪽 + (Add variant) 세 번 → 값을 success · warning · neutral로 바꾸고 띠 색을 각각 background/success/default · background/warning/default · 띠 없음(바탕 gray/100)으로</li><li style=\"margin:3px 0;\">첫 화면-기본의 카드 자리에 Assets 탭(Alt+2) ◆ card를 끌어 넣고 오른쪽 status 값을 반마다 고른다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 레이어 패널에 ❖ card 세트 아래 4줄이면 성공</li></ol></div></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">확인 (고해상도 화면 확인 기입표)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">확인할 것</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">통과 기준</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">색</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것)</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">간격</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">긴 데이터</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다</td></tr></table></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>첫 화면-기본 (card 부품 status 4가지)</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.</p></section>",
-     "acceptance": "첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">12/19 밤에 그리기로 정한 예외 6개를 와이어에 넣는다. 오류 화면은 신입 포트폴리오에서 자주 빠지는 부분이라, 있으면 실무 전달 품질을 보여 준다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 9 해결안 (와이어 전체 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① Figma용_실제앱_추가수정_1219_예외추가.png의 ⑦ 섹션과 CASE01/예외목록_1219.md의 ‘그림’ 6개를 보고, 바탕 화면을 복제해 이름을 붙인다(5분).<br>② 장마다 바뀌는 것 하나만 그린다. 이미 있는 시험 상자, 반이나 날짜 칸 빨간 테두리와 안내 한 줄, 같은 날 토스트, 사진 실패 안내, 아래 ‘저장 안 됨’ 띠, 위쪽 연결 실패 띠(40분).<br>③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반 확인하고 올리기)를 한 번 더 끝까지 눌러 보고, 오늘 그린 화면 때문에 끊긴 연결이 없는지 본다(5분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — wireframe 페이지 A 섹션 ⑦ 예외 여섯 장</div><div style=\"display:flex;gap:6px;align-items:flex-start;padding:6px;flex-wrap:wrap\"><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-시험 추가-이미 있음</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">시험 추가</div><div style=\"border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px\">이미 있는 시험이에요</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-시험 추가-반 안 고름</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">시험 추가</div><div style=\"border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px\">반을 골라 주세요</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-미루기-같은 날</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">미루기</div><div style=\"background:#374151;color:#fff;border-radius:3px;padding:2px 4px\">같은 날이에요</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-올리기-사진 실패</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">올리기</div><div style=\"border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px\">사진을 못 올렸어요 · 다시</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-저장 안 됨</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA  ＋</div><div style=\"background:#374151;color:#fff;border-radius:3px;padding:2px 4px\">저장 안 됨 · 다시 시도</div></div></div><div style=\"width:76px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-연결 실패</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#374151;color:#fff;border-radius:3px;padding:2px 4px\">연결 실패 · 새로고침</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA  ＋</div></div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">장마다 바뀌는 것은 상자 · 띠 · 토스트 하나뿐. 문구는 예외목록_1219.md · 그림 ⑦ 기준 예시</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">복제 · 이름 (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지 › A 섹션</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">바탕 화면을 Ctrl+D로 복제하고 이름을 붙인다: A-시험 추가 → A-시험 추가-이미 있음 · A-시험 추가-반 안 고름</li><li style=\"margin:3px 0;\">A-미루기 창(없으면 A-시험 수정) → A-미루기-같은 날</li><li style=\"margin:3px 0;\">A-올리기 → A-올리기-사진 실패</li><li style=\"margin:3px 0;\">A-첫 화면 → A-첫 화면-저장 안 됨 · A-첫 화면-연결 실패</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 여섯 장이 이름대로 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">띠 · 토스트 놓기 (40분 중)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">띠: R → 화면 폭으로 끌기 → H 40 → T로 안내 한 줄 → 둘 Shift+A → 화면 맨 아래(또는 위)로 끌어 넣고 오른쪽 Position 칸 Absolute position 아이콘 켜기</li><li style=\"margin:3px 0;\">토스트도 같은 방법으로 화면 아래쪽에</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 화면 위에 띠가 떠 있고 목록은 그대로면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 와이어 ⑦ 예외 화면 6장 와이어</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>예외 여섯 장이 다 있고, 과업 두 개가 끝까지 눌리는가.</p></section>",
+     "acceptance": "예외 여섯 장이 다 있고, 과업 두 개가 끝까지 눌리는가.",
      "recordSections": {
       "general": [
        {
         "key": "status",
-        "label": "확인: 첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.",
+        "label": "확인: 예외 여섯 장이 다 있고, 과업 두 개가 끝까지 눌리는가.",
         "kind": "status"
        },
        {
@@ -11523,29 +11480,7 @@
         "kind": "text"
        }
       ],
-      "output": [
-       {
-        "key": "fx1",
-        "label": "고해상도 화면 확인",
-        "kind": "table",
-        "columns": [
-         "화면 Frame 이름",
-         "Selection colors에 hex 남음",
-         "간격이 8의 배수",
-         "긴 데이터로 확인",
-         "남은 문제"
-        ],
-        "example": [
-         "첫 화면-기본",
-         "없음",
-         "○",
-         "○",
-         ""
-        ],
-        "rows": 4,
-        "tip": ""
-       }
-      ]
+      "output": []
      },
      "attachments": {
       "html": false,
@@ -11619,10 +11554,228 @@
    "weekday": "화",
    "week": 8,
    "phase": "case01",
-   "title": "A안 핵심 화면 디자인",
+   "title": "A안 디자인 시작 (시각 방향 · UI 키트 · 첫 화면)",
    "blocks": [
     {
      "id": "w08d1b0",
+     "label": "시각 방향",
+     "time": "08:00–09:00",
+     "minutes": 60,
+     "category": "build",
+     "categoryLabel": "제작",
+     "instructions": [
+      "① 채팅에 아래 요청문을 그대로 보낸다. AI가 키워드 세 개짜리 방향 후보 3세트와 세트마다 바탕색 · 글자 크기 · 모서리 값 초안을 준다(10분).\n② 형진 님이 한 세트를 고르고(바꿀 키워드는 바꾼다), 키워드마다 가져올 실제 앱 화면을 하나씩 직접 찾아 캡처한다. 레퍼런스 고르기는 디자이너 판단이라 직접 한다(30분).\n③ Figma에 ‘시각 방향’ Frame을 만들어 키워드 세 개, 캡처 세 장, 가져올 점 한 줄씩을 놓고, 아래 기입표에도 같은 세 줄을 적는다(20분).",
+      "그대로 붙여 넣을 요청문\n“학원 선생님이 수업 사이 쉬는 시간에 폰으로 반별 시험 답지를 올리는 앱이야(hkjk8878.github.io/teuim). 반 카드 상태 색은 올림 초록, 안 올림 빨강, 재시험 주황으로 테스트에서 확인했으니 바꾸지 마. 이 앱의 시각 방향 후보를 키워드 3개짜리 세트로 3개 주고, 세트마다 바탕색, 본문 글자 크기, 카드 모서리 값을 초안으로 붙여 줘. 신입 디자이너 포트폴리오에서 근거로 설명하기 좋은 순서로.”",
+      "다 된 모습\n그림:visual_dir_1221",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | ‘시각 방향’ Frame (5분) | 어디: Figma › Case01_시험앱 › 레이어 패널 맨 위 Pages 옆 + → 페이지 이름 디자인 → Enter ¶ F → 빈 곳을 끌어 Frame → 오른쪽 W 칸 800 · H 칸 600 ¶ 레이어 패널 Frame 이름 더블클릭 → 시각 방향 → Enter ¶ 캡처 세 장을 Frame 안으로 끌어 놓고, T로 키워드와 가져올 점을 캡처 아래에 쓴다 ¶ 키워드 세 개와 캡처 세 장이 한 Frame에 보이면 성공 |"
+     ],
+     "output": "방향 1장",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">색과 글자를 기분대로 고르지 않고, 학원 선생님이 수업 사이에 폰으로 잠깐 본다는 사용 상황에서 기준을 세운다. 면접에서 “왜 이 색 · 이 크기냐”는 질문에 이 한 장으로 답한다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (시각 방향 한 장)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보낸다. AI가 키워드 세 개짜리 방향 후보 3세트와 세트마다 바탕색 · 글자 크기 · 모서리 값 초안을 준다(10분).<br>② 형진 님이 한 세트를 고르고(바꿀 키워드는 바꾼다), 키워드마다 가져올 실제 앱 화면을 하나씩 직접 찾아 캡처한다. 레퍼런스 고르기는 디자이너 판단이라 직접 한다(30분).<br>③ Figma에 ‘시각 방향’ Frame을 만들어 키워드 세 개, 캡처 세 장, 가져올 점 한 줄씩을 놓고, 아래 기입표에도 같은 세 줄을 적는다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“학원 선생님이 수업 사이 쉬는 시간에 폰으로 반별 시험 답지를 올리는 앱이야(hkjk8878.github.io/teuim). 반 카드 상태 색은 올림 초록, 안 올림 빨강, 재시험 주황으로 테스트에서 확인했으니 바꾸지 마. 이 앱의 시각 방향 후보를 키워드 3개짜리 세트로 3개 주고, 세트마다 바탕색, 본문 글자 크기, 카드 모서리 값을 초안으로 붙여 줘. 신입 디자이너 포트폴리오에서 근거로 설명하기 좋은 순서로.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — Figma ‘시각 방향’ Frame 한 장</div><div style=\"display:grid;grid-template-columns:70px 1.4fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">키워드</span><span style=\"font-weight:700;color:#6B7280\">뜻 (화면에서 어떻게)</span><span style=\"font-weight:700;color:#6B7280\">가져올 레퍼런스</span><span style=\"\">한눈에 보임</span><span style=\"\">반 카드 색 띠와 반 이름이 먼저 보인다</span><span style=\"\">토스 홈 카드 굵은 제목</span><span style=\"\">차분함</span><span style=\"\">바탕은 흰색 · 회색, 색은 상태에만 쓴다</span><span style=\"\">당근 목록 화면 여백</span><span style=\"\">빨리 누름</span><span style=\"\">버튼 높이 48, 누르는 곳은 카드 아래 한 줄</span><span style=\"\">배민 장바구니 담기 버튼</span></div><div style=\"display:flex;gap:6px;padding:4px 8px 8px;font-size:9px\"><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#2E9E55\"></span>올림</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#E0483D\"></span>안 올림</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#F08C2E\"></span>재시험</span><span style=\"display:flex;align-items:center;gap:3px\"><span style=\"width:12px;height:12px;border-radius:3px;background:#9CA3AF\"></span>시험 없음</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">상태 색(초록 · 빨강 · 주황)은 테스트에서 확인한 것이라 그대로 두고, 나머지(바탕 · 글자 · 모서리)를 키워드로 정한다. 레퍼런스는 예시다</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">‘시각 방향’ Frame (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › 레이어 패널 맨 위 Pages 옆 + → 페이지 이름 디자인 → Enter</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">F → 빈 곳을 끌어 Frame → 오른쪽 W 칸 800 · H 칸 600</li><li style=\"margin:3px 0;\">레이어 패널 Frame 이름 더블클릭 → 시각 방향 → Enter</li><li style=\"margin:3px 0;\">캡처 세 장을 Frame 안으로 끌어 놓고, T로 키워드와 가져올 점을 캡처 아래에 쓴다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 키워드 세 개와 캡처 세 장이 한 Frame에 보이면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>방향 1장</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.</p></section>",
+     "acceptance": "키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.",
+     "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 키워드 세 개마다 레퍼런스 캡처와 가져올 점이 한 줄씩 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
+      "output": [
+       {
+        "key": "out",
+        "label": "제작 기록",
+        "kind": "table",
+        "columns": [
+         "만든 것",
+         "Figma 페이지·프레임(또는 파일)",
+         "확인 결과",
+         "남은 문제"
+        ],
+        "example": [
+         "할 일 추가 화면",
+         "CASE01 / Add",
+         "세 너비에서 깨짐 없음",
+         "키보드 올라온 상태 없음"
+        ],
+        "rows": 5,
+        "tip": ""
+       }
+      ]
+     },
+     "attachments": {
+      "html": false,
+      "images": true
+     }
+    },
+    {
+     "id": "w08d1b1",
+     "label": "UI 키트 v1 만들기 (변수 · 글자 · 부품 3개)",
+     "time": "09:00–10:00",
+     "minutes": 60,
+     "category": "build",
+     "categoryLabel": "제작",
+     "instructions": [
+      "① 변수 창에 Primitives · Semantic · Size 컬렉션을 만들고, 상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 아침에 고른 시각 방향대로(25분).\n② 텍스트 스타일 5개를 아래 표 이름과 크기로 만든다(10분).\n③ ‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를 변수와 스타일로만 만든다. 반 카드(card)는 10:10에 첫 화면을 만들며 만든다(25분).",
+      "다 된 모습\n그림:kit_1221",
+      "이름 짓기 (확정판, naming_guide.md)\n| 종류 | 입력할 이름 |\n| Primitives | green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white |\n| Semantic | background/success/default · background/danger/default · background/warning/default · background/surface/default · text/default/default · text/default/subtle |\n| Size | space/200(8) · space/400(16) · space/600(24) · radius/200(8) |\n| 텍스트 스타일 | heading/large 24/32 Bold · heading/medium 20/28 Bold · body/medium 16/24 Regular · body/small 14/20 Regular · label/medium 16/16 Bold |\n| 그림자 (Effect style) | shadow/100(카드) |",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 컬렉션 · 변수 (25분) | 어디: 변수 창 › 캔버스 빈 곳 클릭(아무것도 선택 안 함) → 오른쪽 패널 Local variables 옆 아이콘(Open variables) ¶ 창 왼쪽 위 컬렉션 이름 → Create collection → Primitives ¶ + Create variable → Color → 이름 green/500 → 값 칸에 색 입력, 표의 나머지 색도 같은 방법 ¶ Create collection → Semantic → + Create variable → Color → 이름 background/success/default → 값 칸 클릭 → 색 대신 Primitives 목록에서 green/500 ¶ 나머지 Semantic도 같은 방법으로 Primitives를 고른다 ¶ Create collection → Size → + Create variable → Number → space/400 · 값 16 ¶ Semantic 값 칸마다 Primitives 이름 상자가 보이면 성공 |\n| ② | 텍스트 스타일 (10분) | 어디: 캔버스 › 키트 페이지 ¶ T → 빈 곳 클릭 → 제목 입력 → Esc ¶ 오른쪽 Typography 칸 크기 24 · Line height 32 · 굵기 Bold ¶ Typography 제목 오른쪽 점 4개 아이콘(Style) → + → 이름 heading/large → Create style ¶ 나머지 4개도 같은 방법 ¶ 캔버스 빈 곳 클릭 → 오른쪽 Text styles에 5개가 보이면 성공 |\n| ③ | 부품 3개 (25분) | 어디: 캔버스 › 키트 페이지 ¶ button: T → 시험 추가 → Esc → Shift+A → Padding 칸 space/400 → Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 추가 → Corner radius 칸 점 4개 아이콘 → radius/200 → 레이어 이름 button → Ctrl+Alt+K ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 variant, 값 secondary · 두 번째 variant 값 primary(검정 바탕) ¶ chip(날짜 한 칸) · text-field(반 검색)도 글자 → Shift+A → 변수 연결 → 이름 → Ctrl+Alt+K ¶ 레이어 패널에 ◆ button · ◆ chip · ◆ text-field가 보이면 성공 |"
+     ],
+     "output": "UI 키트 v1 (변수 · 텍스트 스타일 · 부품 3개)",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">화면마다 색과 크기를 손으로 넣으면 고칠 때 다 다시 해야 한다. 변수와 텍스트 스타일, 자주 쓰는 부품을 먼저 만들어 두면 이후 모든 화면이 같은 값을 쓴다. 신입 포트폴리오에서 “디자인 시스템을 이해한다”를 보여 주는 결과물이라 직접 만든다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (UI 키트 페이지)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 변수 창에 Primitives · Semantic · Size 컬렉션을 만들고, 상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 아침에 고른 시각 방향대로(25분).<br>② 텍스트 스타일 5개를 아래 표 이름과 크기로 만든다(10분).<br>③ ‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를 변수와 스타일로만 만든다. 반 카드(card)는 10:10에 첫 화면을 만들며 만든다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3E8FF;border-bottom:1px solid #E6E6E6;color:#7C3AED;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#7C3AED\"></span>다 된 모습 1 — 변수 창 Semantic 컬렉션</div><div style=\"display:grid;grid-template-columns:1.6fr 70px 1fr;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">변수 (Semantic)</span><span style=\"font-weight:700;color:#6B7280\">가리키는 값</span><span style=\"font-weight:700;color:#6B7280\">쓰는 곳</span><span style=\"\">background/success/default</span><span style=\"\">green/500</span><span style=\"\">올린 반 띠</span><span style=\"\">background/danger/default</span><span style=\"\">red/500</span><span style=\"\">안 올린 반 띠</span><span style=\"\">background/warning/default</span><span style=\"\">orange/500</span><span style=\"\">재시험 띠</span><span style=\"\">background/surface/default</span><span style=\"\">white</span><span style=\"\">카드 바탕</span><span style=\"\">text/default/default</span><span style=\"\">gray/900</span><span style=\"\">반 이름</span><span style=\"\">space/400 · radius/200</span><span style=\"\">16 · 8</span><span style=\"\">카드 안 여백 · 모서리</span></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 3개</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">텍스트 스타일</span><span style=\"font-weight:700;color:#6B7280\">크기/줄 간격</span><span style=\"\">heading/large</span><span style=\"\">24/32 Bold</span><span style=\"\">heading/medium</span><span style=\"\">20/28 Bold</span><span style=\"\">body/medium</span><span style=\"\">16/24 Regular</span><span style=\"\">body/small</span><span style=\"\">14/20 Regular</span><span style=\"\">label/medium</span><span style=\"\">16/16 Bold</span></div><div style=\"display:flex;gap:6px;padding:6px 8px;font-size:9px;flex-wrap:wrap\"><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ button (variant=primary · secondary)</span><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ chip (날짜)</span><span style=\"border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED\">◆ text-field (반 검색)</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 아침에 정한 시각 방향대로 넣는다</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">이름 짓기 (확정판, naming_guide.md)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">종류</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">입력할 이름</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Primitives</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Semantic</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">background/success/default · background/danger/default · background/warning/default · background/surface/default · text/default/default · text/default/subtle</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Size</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">space/200(8) · space/400(16) · space/600(24) · radius/200(8)</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">텍스트 스타일</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">heading/large 24/32 Bold · heading/medium 20/28 Bold · body/medium 16/24 Regular · body/small 14/20 Regular · label/medium 16/16 Bold</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">그림자 (Effect style)</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">shadow/100(카드)</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">컬렉션 · 변수 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3E8FF;color:#7C3AED;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 변수 창 › 캔버스 빈 곳 클릭(아무것도 선택 안 함) → 오른쪽 패널 Local variables 옆 아이콘(Open variables)</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">창 왼쪽 위 컬렉션 이름 → Create collection → Primitives</li><li style=\"margin:3px 0;\">+ Create variable → Color → 이름 green/500 → 값 칸에 색 입력, 표의 나머지 색도 같은 방법</li><li style=\"margin:3px 0;\">Create collection → Semantic → + Create variable → Color → 이름 background/success/default → 값 칸 클릭 → 색 대신 Primitives 목록에서 green/500</li><li style=\"margin:3px 0;\">나머지 Semantic도 같은 방법으로 Primitives를 고른다</li><li style=\"margin:3px 0;\">Create collection → Size → + Create variable → Number → space/400 · 값 16</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ Semantic 값 칸마다 Primitives 이름 상자가 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">텍스트 스타일 (10분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">T → 빈 곳 클릭 → 제목 입력 → Esc</li><li style=\"margin:3px 0;\">오른쪽 Typography 칸 크기 24 · Line height 32 · 굵기 Bold</li><li style=\"margin:3px 0;\">Typography 제목 오른쪽 점 4개 아이콘(Style) → + → 이름 heading/large → Create style</li><li style=\"margin:3px 0;\">나머지 4개도 같은 방법</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 캔버스 빈 곳 클릭 → 오른쪽 Text styles에 5개가 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">부품 3개 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">button: T → 시험 추가 → Esc → Shift+A → Padding 칸 space/400 → Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 추가 → Corner radius 칸 점 4개 아이콘 → radius/200 → 레이어 이름 button → Ctrl+Alt+K</li><li style=\"margin:3px 0;\">오른쪽 Properties 옆 + → Variant → 속성 이름 variant, 값 secondary · 두 번째 variant 값 primary(검정 바탕)</li><li style=\"margin:3px 0;\">chip(날짜 한 칸) · text-field(반 검색)도 글자 → Shift+A → 변수 연결 → 이름 → Ctrl+Alt+K</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 레이어 패널에 ◆ button · ◆ chip · ◆ text-field가 보이면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>UI 키트 v1 (변수 · 텍스트 스타일 · 부품 3개)</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).</p></section>",
+     "acceptance": "부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).",
+     "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 부품 세 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
+      "output": [
+       {
+        "key": "fx1",
+        "label": "UI 키트 v1",
+        "kind": "table",
+        "columns": [
+         "만든 것",
+         "이름",
+         "값",
+         "이유(시각 방향 키워드)"
+        ],
+        "example": [
+         "변수",
+         "background/surface/default",
+         "white",
+         "차분함 — 색은 상태에만"
+        ],
+        "rows": 8,
+        "tip": ""
+       }
+      ]
+     },
+     "attachments": {
+      "html": false,
+      "images": true
+     }
+    },
+    {
+     "id": "w08d1b2",
+     "label": "첫 화면 디자인 (A안 고해상도 1장)",
+     "time": "10:10–11:00",
+     "minutes": 50,
+     "category": "build",
+     "categoryLabel": "제작",
+     "instructions": [
+      "① wireframe 페이지의 A-첫 화면(12/20에 실제 앱에 맞춰 고친 것)을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).\n② 반 카드를 card 부품으로 만들고 status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)를 넣는다. 카드 모양은 고칠 것 그림 ① ‘카드 4가지 상태’ 그대로(25분).\n③ 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).",
+      "다 된 모습\n그림:first_screen_1221",
+      "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 복제해 옮기기 (5분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+C ¶ 왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V ¶ 레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter ¶ 디자인 페이지에 첫 화면-기본이 보이면 성공 |\n| ② | card 부품 · status 4가지 (25분) | 어디: 캔버스 › 키트 페이지 ¶ 반 카드 하나를 첫 화면-기본에서 복사해 키트 페이지에 붙여 넣기 → 레이어 이름 card → Ctrl+Alt+K ¶ 카드 왼쪽 띠 사각형 Fill 칸 점 4개 아이콘 → background/danger/default ¶ 오른쪽 Properties 옆 + → Variant → 속성 이름 status, 값 danger ¶ 오른쪽 + (Add variant) 세 번 → 값을 success · warning · neutral로 바꾸고 띠 색을 각각 background/success/default · background/warning/default · 띠 없음(바탕 gray/100)으로 ¶ 첫 화면-기본의 카드 자리에 Assets 탭(Alt+2) ◆ card를 끌어 넣고 오른쪽 status 값을 반마다 고른다 ¶ 레이어 패널에 ❖ card 세트 아래 4줄이면 성공 |",
+      "확인 (고해상도 화면 확인 기입표)\n| 확인할 것 | 통과 기준 |\n| 색 | 카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것) |\n| 간격 | Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다 |\n| 긴 데이터 | 반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다 |"
+     ],
+     "output": "첫 화면-기본 (card 부품 status 4가지)",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">선생님이 가장 자주 보는 첫 화면부터 디자인해서 키트가 실제 화면에서 맞는지 확인한다. 와이어와 디자인을 나란히 두면 사례 페이지에 “어떻게 다듬었나”가 바로 나온다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (와이어 → 디자인 나란히)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① wireframe 페이지의 A-첫 화면(12/20에 실제 앱에 맞춰 고친 것)을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).<br>② 반 카드를 card 부품으로 만들고 status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)를 넣는다. 카드 모양은 고칠 것 그림 ① ‘카드 4가지 상태’ 그대로(25분).<br>③ 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 디자인 페이지의 첫 화면-기본</div><div style=\"display:flex;gap:8px;align-items:flex-start;padding:6px\"><div style=\"width:96px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면 (wireframe)</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">반 검색</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TWC   ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPA   ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">TPH   ＋</div></div></div><div style=\"align-self:center;font-size:14px\">→</div><div style=\"width:170px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">첫 화면-기본 (디자인) <span style=\"color:#fff;background:#0D99FF;border-radius:3px;padding:0 3px\">새로</span></div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"font-weight:700\">2026년 12월 ▾ <span style=\"background:#111;color:#fff;border-radius:8px;padding:0 4px\">오늘</span></div><div style=\"background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280\">반 검색 (예: TPG, 티피지)</div><div style=\"border-left:4px solid #2E9E55;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TWC · 5명</b> <span style=\"float:right\">⚙</span><br>시험 1개 올림</div><div style=\"border-left:4px solid #E0483D;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TPA · 5명</b> <span style=\"float:right\">⚙</span><br><span style=\"border:1px solid #D1D5DB;border-radius:4px;padding:0 4px\">＋ 시험 추가</span> <span style=\"border:1px solid #111;border-radius:4px;padding:0 4px\">시험 없음</span></div><div style=\"border-left:4px solid #F08C2E;background:#fff;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);\"><b>TPH 재시험</b> <span style=\"float:right\">⚙</span><br>김하나 · 박세나</div><div style=\"background:#F3F4F6;border-radius:6px;padding:3px 5px;box-shadow:0 1px 2px rgba(0,0,0,.08);color:#9CA3AF;\"><b>TPG · 5명</b> <span style=\"float:right\">⚙</span><br>✓ 오늘 시험 없음</div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">반 카드는 card 부품 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">복제해 옮기기 (5분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">A-첫 화면 Frame 이름 클릭 → Ctrl+C</li><li style=\"margin:3px 0;\">왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V</li><li style=\"margin:3px 0;\">레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 디자인 페이지에 첫 화면-기본이 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">card 부품 · status 4가지 (25분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 캔버스 › 키트 페이지</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">반 카드 하나를 첫 화면-기본에서 복사해 키트 페이지에 붙여 넣기 → 레이어 이름 card → Ctrl+Alt+K</li><li style=\"margin:3px 0;\">카드 왼쪽 띠 사각형 Fill 칸 점 4개 아이콘 → background/danger/default</li><li style=\"margin:3px 0;\">오른쪽 Properties 옆 + → Variant → 속성 이름 status, 값 danger</li><li style=\"margin:3px 0;\">오른쪽 + (Add variant) 세 번 → 값을 success · warning · neutral로 바꾸고 띠 색을 각각 background/success/default · background/warning/default · 띠 없음(바탕 gray/100)으로</li><li style=\"margin:3px 0;\">첫 화면-기본의 카드 자리에 Assets 탭(Alt+2) ◆ card를 끌어 넣고 오른쪽 status 값을 반마다 고른다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 레이어 패널에 ❖ card 세트 아래 4줄이면 성공</li></ol></div></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">확인 (고해상도 화면 확인 기입표)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">확인할 것</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">통과 기준</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">색</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것)</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">간격</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">긴 데이터</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다</td></tr></table></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>첫 화면-기본 (card 부품 status 4가지)</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.</p></section>",
+     "acceptance": "첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.",
+     "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 첫 화면-기본이 키트 변수와 스타일만 쓰고, card 네 가지 상태가 다 보이는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
+      "output": [
+       {
+        "key": "fx1",
+        "label": "고해상도 화면 확인",
+        "kind": "table",
+        "columns": [
+         "화면 Frame 이름",
+         "Selection colors에 hex 남음",
+         "간격이 8의 배수",
+         "긴 데이터로 확인",
+         "남은 문제"
+        ],
+        "example": [
+         "첫 화면-기본",
+         "없음",
+         "○",
+         "○",
+         ""
+        ],
+        "rows": 4,
+        "tip": ""
+       }
+      ]
+     },
+     "attachments": {
+      "html": false,
+      "images": true
+     }
+    },
+    {
+     "id": "w08d1b3",
+     "label": "비슷한 서비스 비교 (클래스팅 · 하이클래스 · 구글 클래스룸)",
+     "time": "22:00–23:00",
+     "minutes": 60,
+     "category": "prep",
+     "categoryLabel": "조사",
+     "instructions": [
+      "① 클래스팅, 하이클래스, 구글 클래스룸에서 선생님으로 ‘사진(자료) 하나를 반에 올리기’를 끝까지 해 보고, 화면이 바뀔 때마다 캡처한다. 가입이 막히면 그 앱은 스토어 화면 사진으로 대신한다(30분).\n② 캡처를 채팅에 붙이고 아래 요청문을 보낸다. AI가 기준 4개로 표 초안을 만들면, 형진 님은 써 본 것과 다른 칸만 고친다. 화면에서 못 본 것은 ‘추측:’으로 둔다(20분).\n③ 가져올 점과 버릴 점, 사례 페이지에 넣을 한 줄 결론을 채팅으로 정한다. AI가 결과 그림을 만들어 시트 사례 요약 ‘해결안 후보’ 칸 끝에 링크만 붙인다(10분).",
+      "그대로 붙여 넣을 요청문\n“붙인 캡처는 클래스팅, 하이클래스, 구글 클래스룸에서 사진 하나를 반에 올린 과정이야. CASE01/비슷한서비스_비교_방법_예시.png 표 형식대로 기준 4개(올릴 곳 찾기 몇 번 눌러야 · 올렸는지 한눈에 보이나 · 사진 올리기 단계 · 안 했을 때 알려 주나)로 채우고, 맨 아래 줄은 트임 A안으로 채워 줘. 캡처에서 안 보이는 건 ‘추측:’을 붙여.”",
+      "다 된 모습\n그림:compare_1222"
+     ],
+     "output": "비슷한 서비스 비교표 · 한 줄 결론",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">“다른 앱은 같은 일을 어떻게 하나”를 직접 써 보고, A안에서 무엇을 가져오고 무엇을 버렸는지 근거를 만든다. 면접에서 “비슷한 서비스는 봤나요?”에 바로 답할 수 있다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 9 해결안 앞 (비슷한 서비스 비교)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 클래스팅, 하이클래스, 구글 클래스룸에서 선생님으로 ‘사진(자료) 하나를 반에 올리기’를 끝까지 해 보고, 화면이 바뀔 때마다 캡처한다. 가입이 막히면 그 앱은 스토어 화면 사진으로 대신한다(30분).<br>② 캡처를 채팅에 붙이고 아래 요청문을 보낸다. AI가 기준 4개로 표 초안을 만들면, 형진 님은 써 본 것과 다른 칸만 고친다. 화면에서 못 본 것은 ‘추측:’으로 둔다(20분).<br>③ 가져올 점과 버릴 점, 사례 페이지에 넣을 한 줄 결론을 채팅으로 정한다. AI가 결과 그림을 만들어 시트 사례 요약 ‘해결안 후보’ 칸 끝에 링크만 붙인다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“붙인 캡처는 클래스팅, 하이클래스, 구글 클래스룸에서 사진 하나를 반에 올린 과정이야. CASE01/비슷한서비스_비교_방법_예시.png 표 형식대로 기준 4개(올릴 곳 찾기 몇 번 눌러야 · 올렸는지 한눈에 보이나 · 사진 올리기 단계 · 안 했을 때 알려 주나)로 채우고, 맨 아래 줄은 트임 A안으로 채워 줘. 캡처에서 안 보이는 건 ‘추측:’을 붙여.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 비교표와 한 줄 결론 (사진 올리기 단계 칸은 생략해 보임)</div><div style=\"display:grid;grid-template-columns:64px 1fr 1fr 70px;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">서비스</span><span style=\"font-weight:700;color:#6B7280\">올릴 곳 찾기</span><span style=\"font-weight:700;color:#6B7280\">올렸는지 보이나</span><span style=\"font-weight:700;color:#6B7280\">안 하면 알림</span><span style=\"\">클래스팅</span><span style=\"\">3번 (캡처 2)</span><span style=\"\">추측: 안 보임</span><span style=\"\">없음</span><span style=\"\">하이클래스</span><span style=\"\">2번 (캡처 5)</span><span style=\"\">읽음 수만</span><span style=\"\">추측: 없음</span><span style=\"\">구글 클래스룸</span><span style=\"\">4번 (캡처 8)</span><span style=\"\">과제만 표시</span><span style=\"\">마감 알림</span><span style=\"font-weight:700\">트임 A안</span><span style=\"\">1번 (반 카드 ＋)</span><span style=\"\">초록 · 빨강 띠</span><span style=\"\">아직 없음</span></div><div style=\"padding:4px 8px 8px;font-size:9px;border-left:3px solid #7C3AED;margin:0 8px 8px\">한 줄 결론: 다른 앱은 올리는 곳이 메뉴 안쪽에 있어 몇 번 더 눌러야 했다. 그래서 A안은 그날 반 목록에서 바로 올리게 했다.</div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">칸 내용은 예시다. 직접 써 본 캡처 번호, 못 본 건 ‘추측:’. 형식은 CASE01/비슷한서비스_비교_방법_예시.png</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>비슷한 서비스 비교표 · 한 줄 결론</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>세 앱 모두 기준 4칸이 캡처 번호나 ‘추측:’과 함께 채워졌고, 한 줄 결론이 있는가.</p></section>",
+     "acceptance": "세 앱 모두 기준 4칸이 캡처 번호나 ‘추측:’과 함께 채워졌고, 한 줄 결론이 있는가.",
+     "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 세 앱 모두 기준 4칸이 캡처 번호나 ‘추측:’과 함께 채워졌고, 한 줄 결론이 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
+      "output": []
+     },
+     "attachments": {
+      "html": false,
+      "images": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "수",
+   "week": 8,
+   "phase": "case01",
+   "title": "A안 핵심 화면 디자인 · 중간 점검",
+   "blocks": [
+    {
+     "id": "w08d2b0",
      "label": "핵심 화면 2~3",
      "time": "08:00–10:00",
      "minutes": 120,
@@ -11667,7 +11820,7 @@
      }
     },
     {
-     "id": "w08d1b1",
+     "id": "w08d2b1",
      "label": "중간 자체 점검",
      "time": "10:10–11:00",
      "minutes": 50,
@@ -11705,209 +11858,6 @@
          "상태 가시성",
          "오류 방지",
          "일관성"
-        ]
-       }
-      ]
-     },
-     "attachments": {
-      "html": false,
-      "images": true
-     }
-    },
-    {
-     "id": "w08d1b2",
-     "label": "고른 안을 실제 동작으로",
-     "time": "22:00–23:00",
-     "minutes": 60,
-     "category": "ai",
-     "categoryLabel": "AI 실습",
-     "instructions": [
-      "오늘 하는 것: 12/19에 고른 안의 핵심 화면을 AI로 HTML로 만들고, 실제 길이의 연습 데이터를 넣어 넘치거나 잘리는 곳을 찾는다.\n채용 연결: 코드 프로토타입과 실제 데이터 검증. Figma에서는 상자를 손으로 늘려 줘서 안 보이던 문제가 브라우저에서는 드러난다. 디자이너의 개발 참여가 41%로 두 배가 된 2026년 흐름과 맞닿는 연습이다.",
-      "1단계 연습 데이터 만들기 (10분 · 메모장)\n| 항목 | 짧은 예 | 긴 예 |\n| 반 이름 | 중2A | 중등 심화 수학 주말 특별반(오후) |\n| 시험 내용 | 범위 | 능률 VOCA Day 12~14 · 예문 빈칸 20문항 · 오답 3개 이상 재시험 |\n· 실제 사용자 정보가 아닌 연습용 문장으로 만든다",
-      "2단계 HTML 만들기 (15분 · AI 채팅창)\n① Figma에서 고른 안의 핵심 화면 Frame [틀]을 캡처해 붙여 넣는다\n그대로 붙여 넣을 요청문:\n12/18 테스트 링크 파일(a.html 또는 b.html)도 같이 첨부한다.\n“첨부한 화면을 HTML 파일로 만들어 줘(1222_고른안.html). 색·간격은 :root의 CSS 변수로 쓰고, 화면 맨 위에 ‘짧은 데이터 / 긴 데이터’ 전환 버튼을 넣어 아래 데이터를 쓰게 해 줘. 화면 폭은 390px.”\n· 받은 코드: 메모장에 붙여 넣기 → 파일 이름 끝을 .html로 저장 → 더블클릭하면 크롬으로 열린다",
-      "3단계 깨진 곳 찾기 (20분 · 크롬 · F12 → Ctrl+Shift+M(폭 바꾸기))\n→ 아래 ‘결과물 기입표’의 「긴 데이터로 바꾸고 화면을 끝까지 내려 본다」에 적는다 (예시 한 줄 있음)",
-      "4단계 Figma에 반영 (5분 · Figma)\n정한 규칙을 컴포넌트에 넣는다 → 글자 레이어 선택 → 오른쪽 Typography [글자 설정] 칸의 Type [종류] settings(⋯ 아이콘) → Truncate text(말줄임) 켜기 → Max lines(최대 줄 수)에 숫자 입력. Max lines 칸은 글자 상자가 Auto height일 때만 나온다",
-      "기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)\n→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다\n· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다"
-     ],
-     "output": "HTML 확인 결과, 반영 목록",
-     "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">Figma에서는 긴 글자가 넘쳐도 잘 안 보인다. 실제로 동작하는 HTML에 실제 길이의 데이터를 넣어 보면 넘침·잘림을 미리 찾을 수 있다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">오늘 하는 것: 12/19에 고른 안의 핵심 화면을 AI로 HTML로 만들고, 실제 길이의 연습 데이터를 넣어 넘치거나 잘리는 곳을 찾는다.<br>채용 연결: 코드 프로토타입과 실제 데이터 검증. Figma에서는 상자를 손으로 늘려 줘서 안 보이던 문제가 브라우저에서는 드러난다. 디자이너의 개발 참여가 41%로 두 배가 된 2026년 흐름과 맞닿는 연습이다.</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">1단계 <span style=\"font-weight:600\">연습 데이터 만들기 (10분 · 메모장)</span></div><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">항목</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">짧은 예</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">긴 예</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">반 이름</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">중2A</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">중등 심화 수학 주말 특별반(오후)</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">시험 내용</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">범위</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">능률 VOCA Day 12~14 · 예문 빈칸 20문항 · 오답 3개 이상 재시험</td></tr></table></div>· 실제 사용자 정보가 아닌 연습용 문장으로 만든다</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">2단계 <span style=\"font-weight:600\">HTML 만들기 (15분 · AI 채팅창)</span></div>① Figma에서 고른 안의 핵심 화면 Frame [틀]을 캡처해 붙여 넣는다<br>그대로 붙여 넣을 요청문:<br>12/18 테스트 링크 파일(a.html 또는 b.html)도 같이 첨부한다.<br>“첨부한 화면을 HTML 파일로 만들어 줘(1222_고른안.html). 색·간격은 :root의 CSS 변수로 쓰고, 화면 맨 위에 ‘짧은 데이터 / 긴 데이터’ 전환 버튼을 넣어 아래 데이터를 쓰게 해 줘. 화면 폭은 390px.”<br>· 받은 코드: 메모장에 붙여 넣기 → 파일 이름 끝을 .html로 저장 → 더블클릭하면 크롬으로 열린다</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">3단계 <span style=\"font-weight:600\">깨진 곳 찾기 (20분 · 크롬 · F12 → Ctrl+Shift+M(폭 바꾸기))</span></div>→ 아래 ‘결과물 기입표’의 「긴 데이터로 바꾸고 화면을 끝까지 내려 본다」에 적는다 (예시 한 줄 있음)</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">4단계 <span style=\"font-weight:600\">Figma에 반영 (5분 · Figma)</span></div>정한 규칙을 컴포넌트에 넣는다 → 글자 레이어 선택 → 오른쪽 Typography [글자 설정] 칸의 Type [종류] settings(⋯ 아이콘) → Truncate text(말줄임) 켜기 → Max lines(최대 줄 수)에 숫자 입력. Max lines 칸은 글자 상자가 Auto height일 때만 나온다</div><div class=\"step-block\" style=\"margin:0 0 10px\">기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)<br>→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다<br>· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>HTML 확인 결과, 반영 목록</p></section>",
-     "acceptance": "",
-     "recordSections": {
-      "general": [
-       {
-        "key": "prompt",
-        "label": "AI에 보낸 요청문(처음 보낸 글을 그대로 붙여 넣기, 다시 요청한 글은 아래에 이어서)",
-        "kind": "text"
-       },
-       {
-        "key": "status",
-        "label": "실행해서 기대 결과와 비교한 결과",
-        "kind": "status"
-       },
-       {
-        "key": "requests",
-        "label": "전체 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "fixes",
-        "label": "수정 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "minutesSpent",
-        "label": "걸린 시간(분)",
-        "kind": "number"
-       },
-       {
-        "key": "judgement",
-        "label": "직접 판단한 것과 확인하지 못한 것",
-        "kind": "text"
-       }
-      ],
-      "output": [
-       {
-        "key": "st1",
-        "label": "긴 데이터로 바꾸고 화면을 끝까지 내려 본다",
-        "kind": "table",
-        "columns": [
-         "화면",
-         "깨진 곳",
-         "종류",
-         "Figma에서 정할 규칙"
-        ],
-        "example": [
-         "B 목록",
-         "반 이름이 두 줄로 밀림",
-         "줄바꿈",
-         "1줄 + 말줄임(…)"
-        ],
-        "rows": 5,
-        "tip": ""
-       },
-       {
-        "key": "airec",
-        "label": "AI 활용 기록",
-        "kind": "table",
-        "columns": [
-         "적을 것",
-         "내용"
-        ],
-        "example": [
-         "",
-         ""
-        ],
-        "rows": 3,
-        "tip": "AI에 맡긴 일: A·B HTML 만들기 · AI가 틀리거나 지나친 것: Figma와 다른 간격(8 → 10)을 씀 · 내가 내린 판단 · 근거: CSS 변수 이름을 지정해 다시 요청",
-        "fixed": [
-         "AI에 맡긴 일",
-         "AI가 틀리거나 지나친 것",
-         "내가 내린 판단 · 근거"
-        ]
-       }
-      ]
-     },
-     "attachments": {
-      "html": true,
-      "images": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "수",
-   "week": 8,
-   "phase": "case01",
-   "title": "테스트 계획",
-   "blocks": [
-    {
-     "id": "w08d2b0",
-     "label": "예외 상태",
-     "time": "08:00–10:00",
-     "minutes": 120,
-     "category": "build",
-     "categoryLabel": "제작",
-     "instructions": [
-      "Figma 기능 (11/22 · 11/24에 배운 것) — 확인창은 Open overlay [위에 띄우기], 오류·완료 토스트는 Absolute position [자유 위치]으로 화면 위에 띄운다",
-      "이름 상식 — 화면 상태 이름\n| 이름 | 뜻 |\n| empty | 빈 상태 |\n| loading | 불러오는 중 |\n| error | 오류 |\n| success | 완료 |\n| no-permission | 권한 없음 |\n· 화면 Frame [틀]은 한국어(시험 목록-빈 상태), 부품 Variant [종류·상태 버전]는 영어(state=empty)",
-      "작업: 빈 상태(오늘 시험 없음), 오류(올리기 실패 · 필수 빠짐), 로딩, 권한 없음, 지운 시험 화면을 만든다. 오류마다 원인과 다음 행동을 쓴다."
-     ],
-     "output": "상태 화면 세트",
-     "resourceKeys": [
-      "w3_notif"
-     ],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">사용자는 정상 화면보다 오류·빈 화면에서 더 헤맨다. 오류마다 원인과 다음 행동을 써야 사용자가 스스로 빠져나올 수 있다.</p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.w3.org/WAI/tutorials/forms/notifications/\">W3C WAI · User Notifications</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 입력창 주변 오류 알림 부분, 코드는 건너뜀</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 기능 (11/22 · 11/24에 배운 것) — 확인창은 Open overlay [위에 띄우기], 오류·완료 토스트는 Absolute position [자유 위치]으로 화면 위에 띄운다</div><div class=\"step-block\" style=\"margin:0 0 10px\">이름 상식 — 화면 상태 이름<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">이름</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">뜻</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">empty</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">빈 상태</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">loading</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">불러오는 중</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">error</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">오류</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">success</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">완료</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">no-permission</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">권한 없음</td></tr></table></div>· 화면 Frame [틀]은 한국어(시험 목록-빈 상태), 부품 Variant [종류·상태 버전]는 영어(state=empty)</div><div class=\"step-block\" style=\"margin:0 0 10px\">작업: 빈 상태(오늘 시험 없음), 오류(올리기 실패 · 필수 빠짐), 로딩, 권한 없음, 지운 시험 화면을 만든다. 오류마다 원인과 다음 행동을 쓴다.</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>상태 화면 세트</p></section><section class=\"sx sx-note\"><h4>예시</h4><p>예시 그림은 일부러 넣지 않았다. 먼저 직접 만들고, 다 만든 뒤 ‘확인’ 항목으로 점검한다.</p></section>",
-     "acceptance": "",
-     "recordSections": {
-      "output": [
-       {
-        "key": "out",
-        "label": "상태 목록",
-        "kind": "table",
-        "columns": [
-         "화면·요소",
-         "상태",
-         "언제 생기나",
-         "보이는 것",
-         "Figma 프레임"
-        ],
-        "example": [
-         "할 일 추가",
-         "오류",
-         "제목 없이 저장",
-         "입력창 빨간 테두리 + 오류 문구",
-         "Add / Error"
-        ],
-        "rows": 8,
-        "tip": "기본·빈 상태·로딩·오류·완료·권한 없음 중 빠진 것이 없는지 확인합니다."
-       }
-      ]
-     },
-     "attachments": {
-      "html": false,
-      "images": true
-     }
-    },
-    {
-     "id": "w08d2b1",
-     "label": "올림 현황",
-     "time": "10:10–11:00",
-     "minutes": 50,
-     "category": "build",
-     "categoryLabel": "제작",
-     "instructions": [
-      "어느 반이 답지를 올렸고 어느 반이 안 올렸는지 보이는 화면과, 안 올린 선생님께 다시 알리는 동작을 만든다.",
-      "어디서: Figma\n| 칸 | 내용 |\n| 요약 | 오늘 시험 12개 반 중 9개 반 답지 올림 |\n| 목록 | 안 올린 반 위로 · 올린 시각 · 담당 선생님 |\n| 동작 | 다시 알리기 → 확인창 → 완료 토스트 |"
-     ],
-     "output": "올림 현황 화면",
-     "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">답지는 올리라고 말하는 것보다 “어느 반이 아직 안 올렸나”가 바로 보여야 한다. 안 올린 반을 보고 그 선생님께만 다시 알릴 수 있어야 단톡방에서 다시 묻는 일이 준다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">어느 반이 답지를 올렸고 어느 반이 안 올렸는지 보이는 화면과, 안 올린 선생님께 다시 알리는 동작을 만든다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">어디서: Figma<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">칸</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">내용</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">요약</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">오늘 시험 12개 반 중 9개 반 답지 올림</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">목록</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">안 올린 반 위로 · 올린 시각 · 담당 선생님</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">동작</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">다시 알리기 → 확인창 → 완료 토스트</td></tr></table></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>올림 현황 화면</p></section><section class=\"sx sx-note\"><h4>예시</h4><p>예시 그림은 일부러 넣지 않았다. 먼저 직접 만들고, 다 만든 뒤 ‘확인’ 항목으로 점검한다.</p></section>",
-     "acceptance": "",
-     "recordSections": {
-      "output": [
-       {
-        "key": "fx1",
-        "label": "올림 현황 화면",
-        "kind": "table",
-        "columns": [
-         "상태",
-         "보이는 것",
-         "다음 행동"
-        ],
-        "example": [
-         "",
-         "",
-         ""
-        ],
-        "rows": 4,
-        "tip": "",
-        "fixed": [
-         "모두 올림",
-         "일부 올림",
-         "아무도 안 올림",
-         "다시 알리기 후"
         ]
        }
       ]
@@ -11990,7 +11940,7 @@
    "weekday": "목",
    "week": 8,
    "phase": "case01",
-   "title": "비교 테스트 1",
+   "title": "PC 화면 · 답지 받는 화면 디자인",
    "blocks": [
     {
      "id": "w08d3b0",
@@ -12168,7 +12118,7 @@
    "weekday": "금",
    "week": 8,
    "phase": "case01",
-   "title": "비교 테스트 2",
+   "title": "접근성 점검 · 크리틱 요청",
    "blocks": [
     {
      "id": "w08d4b0",
@@ -12380,7 +12330,7 @@
    "weekday": "토",
    "week": 8,
    "phase": "case01",
-   "title": "UI 완성도 훈련 7회 + 선택",
+   "title": "화면 다듬기 · 너비 확인",
    "blocks": [
     {
      "id": "w08d5b0",
@@ -12697,7 +12647,7 @@
    "weekday": "일",
    "week": 8,
    "phase": "case01",
-   "title": "선택안 보완과 주간 정리",
+   "title": "전체 프로토타입 · 고해상도 폰 링크",
    "blocks": [
     {
      "id": "w08d6b0",
@@ -12987,7 +12937,7 @@
    "weekday": "월",
    "week": 9,
    "phase": "case01",
-   "title": "시각 방향과 키트 v1",
+   "title": "고해상도 테스트 준비 (파일럿)",
    "blocks": [
     {
      "id": "w09d0b0",
@@ -13184,7 +13134,7 @@
    "weekday": "화",
    "week": 9,
    "phase": "case01",
-   "title": "핵심 화면",
+   "title": "고해상도 테스트 U1 · U2",
    "blocks": [
     {
      "id": "w09d1b0",
@@ -13332,99 +13282,36 @@
     },
     {
      "id": "w09d1b3",
-     "label": "상태 누락 점검",
+     "label": "상태 화면 디자인 1 (② 첫 화면 상태 5장)",
      "time": "22:00–23:00",
      "minutes": 60,
-     "category": "ai",
-     "categoryLabel": "AI 실습",
+     "category": "build",
+     "categoryLabel": "제작",
      "instructions": [
-      "오늘 하는 것: CASE01 화면 목록과 상태표에서 화면마다 빠진 상태를 AI로 찾고, 실제로 필요한 것만 제작 목록에 넣는다.\n채용 연결: 빈 화면·오류·로딩 같은 상태 설계는 신입 포트폴리오에서 가장 자주 빠지는 부분이고, 실무 전달 품질을 가르는 기준이다.",
-      "1단계 빠진 상태 찾기 (10분 · AI 채팅창)\n그대로 붙여 넣을 요청문:\n“아래 화면 목록과 상태표를 보고 화면마다 빠진 상태를 표(화면 | 빠진 상태 | 언제 생기나)로 찾아 줘. 기준: 처음(빈) · 로딩 · 정상 · 많음(긴 목록) · 오류 · 권한 없음 · 오프라인 · 완료.”",
-      "2단계 필요한지 판단 (25분 · 메모장 · 시트 기록)\n→ 아래 ‘결과물 기입표’의 「필요한지 판단」에 적는다 (예시 한 줄 있음)",
-      "3단계 제작 목록에 넣기 (10분 · 앱 · Figma)\n‘만든다’만 다음 날 제작 목록에 넣는다. 화면 Frame [틀] 이름은 ‘화면-상태’ (예: 시험 목록-빈)",
-      "기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)\n→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다\n· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다"
+      "① 12/21에 그린 A-첫 화면-수업 없음 · 찾는 반 없음 · 공휴일 · 메뉴 · 달력 창을 디자인 페이지로 복제하고 이름 앞의 A-를 뺀다(5분).\n② 12/22에 만든 첫 화면-기본의 부품과 텍스트 스타일로 바꾼다. 안내 문구는 body/medium, 공휴일 날짜는 text/danger/default(45분).\n③ 카드를 모두 선택해 Selection colors에 hex가 남았는지 본다(10분).",
+      "다 된 모습\n그림:state_design_1222"
      ],
-     "output": "추가 상태 목록",
+     "output": "상태 화면 디자인 1",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">화면마다 빈 화면·오류·로딩 같은 상태는 빠뜨리기 쉽다. AI로 후보를 넓히되, 실제로 필요한지는 내가 판단한다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">오늘 하는 것: CASE01 화면 목록과 상태표에서 화면마다 빠진 상태를 AI로 찾고, 실제로 필요한 것만 제작 목록에 넣는다.<br>채용 연결: 빈 화면·오류·로딩 같은 상태 설계는 신입 포트폴리오에서 가장 자주 빠지는 부분이고, 실무 전달 품질을 가르는 기준이다.</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">1단계 <span style=\"font-weight:600\">빠진 상태 찾기 (10분 · AI 채팅창)</span></div>그대로 붙여 넣을 요청문:<br>“아래 화면 목록과 상태표를 보고 화면마다 빠진 상태를 표(화면 | 빠진 상태 | 언제 생기나)로 찾아 줘. 기준: 처음(빈) · 로딩 · 정상 · 많음(긴 목록) · 오류 · 권한 없음 · 오프라인 · 완료.”</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">2단계 <span style=\"font-weight:600\">필요한지 판단 (25분 · 메모장 · 시트 기록)</span></div>→ 아래 ‘결과물 기입표’의 「필요한지 판단」에 적는다 (예시 한 줄 있음)</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">3단계 <span style=\"font-weight:600\">제작 목록에 넣기 (10분 · 앱 · Figma)</span></div>‘만든다’만 다음 날 제작 목록에 넣는다. 화면 Frame [틀] 이름은 ‘화면-상태’ (예: 시험 목록-빈)</div><div class=\"step-block\" style=\"margin:0 0 10px\">기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)<br>→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다<br>· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>추가 상태 목록</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">와이어로 그려 둔 상태 · 예외 화면을 키트로 디자인한다. 오류 화면까지 디자인돼 있으면 개발 전달과 사례 페이지 품질이 올라간다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (상태 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 12/21에 그린 A-첫 화면-수업 없음 · 찾는 반 없음 · 공휴일 · 메뉴 · 달력 창을 디자인 페이지로 복제하고 이름 앞의 A-를 뺀다(5분).<br>② 12/22에 만든 첫 화면-기본의 부품과 텍스트 스타일로 바꾼다. 안내 문구는 body/medium, 공휴일 날짜는 text/danger/default(45분).<br>③ 카드를 모두 선택해 Selection colors에 hex가 남았는지 본다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 와이어 → 디자인 (② 다섯 장 모두 같은 방식)</div><div style=\"display:flex;gap:8px;align-items:flex-start;padding:6px\"><div style=\"width:96px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-수업 없음</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">12월 ▾</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;min-height:60px;text-align:center;\">이 날은 수업이 없어요</div></div></div><div style=\"align-self:center\">→</div><div style=\"width:120px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">첫 화면-수업 없음 <span style=\"color:#fff;background:#0D99FF;border-radius:3px;padding:0 3px\">디자인</span></div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><b>2026년 12월 ▾</b><div style=\"background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280\">반 검색</div><div style=\"text-align:center;color:#6B7280;padding:24px 0\">이 날은 수업이 없어요</div></div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">디자인 페이지 화면 이름은 A- 없이. 색 · 글자는 키트 변수와 스타일만</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>상태 화면 디자인 1</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.</p></section>",
+     "acceptance": "그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.",
      "recordSections": {
       "general": [
        {
-        "key": "prompt",
-        "label": "AI에 보낸 요청문(처음 보낸 글을 그대로 붙여 넣기, 다시 요청한 글은 아래에 이어서)",
-        "kind": "text"
-       },
-       {
         "key": "status",
-        "label": "실행해서 기대 결과와 비교한 결과",
+        "label": "확인: 그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.",
         "kind": "status"
        },
        {
-        "key": "requests",
-        "label": "전체 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "fixes",
-        "label": "수정 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "minutesSpent",
-        "label": "걸린 시간(분)",
-        "kind": "number"
-       },
-       {
-        "key": "judgement",
-        "label": "직접 판단한 것과 확인하지 못한 것",
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
         "kind": "text"
        }
       ],
-      "output": [
-       {
-        "key": "st1",
-        "label": "필요한지 판단",
-        "kind": "table",
-        "columns": [
-         "화면",
-         "상태",
-         "실제로 생기나(근거)",
-         "만든다 · 뺀다"
-        ],
-        "example": [
-         "시험 목록",
-         "빈 상태",
-         "수업 없는 날 · 첫 사용자",
-         "만든다"
-        ],
-        "rows": 5,
-        "tip": ""
-       },
-       {
-        "key": "airec",
-        "label": "AI 활용 기록",
-        "kind": "table",
-        "columns": [
-         "적을 것",
-         "내용"
-        ],
-        "example": [
-         "",
-         ""
-        ],
-        "rows": 3,
-        "tip": "AI에 맡긴 일: 빠진 상태 찾기 · AI가 틀리거나 지나친 것: 이 서비스에 없는 ‘권한 없음’까지 넣음 · 내가 내린 판단 · 근거: 로그인 없는 화면이라 기각",
-        "fixed": [
-         "AI에 맡긴 일",
-         "AI가 틀리거나 지나친 것",
-         "내가 내린 판단 · 근거"
-        ]
-       }
-      ]
+      "output": []
      },
      "attachments": {
-      "html": true,
+      "html": false,
       "images": true
      }
     }
@@ -13435,7 +13322,7 @@
    "weekday": "수",
    "week": 9,
    "phase": "case01",
-   "title": "상태 화면",
+   "title": "U1 · U2 정리 · 테스트 U3 · U4",
    "blocks": [
     {
      "id": "w09d2b0",
@@ -13646,7 +13533,7 @@
    "weekday": "목",
    "week": 9,
    "phase": "case01",
-   "title": "너비 대응",
+   "title": "문제 목록 · 테스트 U5",
    "blocks": [
     {
      "id": "w09d3b0",
@@ -13954,7 +13841,7 @@
    "weekday": "금",
    "week": 9,
    "phase": "case01",
-   "title": "접근성 점검과 크리틱 요청",
+   "title": "심각도 높은 문제 수정 · 크리틱 반영",
    "blocks": [
     {
      "id": "w09d4b0",
@@ -14112,7 +13999,7 @@
    "weekday": "토",
    "week": 9,
    "phase": "case01",
-   "title": "UI 완성도 훈련 8회 + 다듬기",
+   "title": "문구 · 심각도 2 수정",
    "blocks": [
     {
      "id": "w09d5b0",
@@ -14256,7 +14143,7 @@
    "weekday": "일",
    "week": 9,
    "phase": "case01",
-   "title": "전체 프로토타입과 주간 정리",
+   "title": "재확인 준비 · 전후 비교표",
    "blocks": [
     {
      "id": "w09d6b0",
@@ -14469,7 +14356,7 @@
    "weekday": "월",
    "week": 10,
    "phase": "case01",
-   "title": "테스트 계획 v2",
+   "title": "명세 · 선생님 재확인",
    "blocks": [
     {
      "id": "w10d0b0",
@@ -14686,7 +14573,7 @@
    "weekday": "화",
    "week": 10,
    "phase": "case01",
-   "title": "테스트 1",
+   "title": "실제 앱 반영 · 검증 1차",
    "blocks": [
     {
      "id": "w10d1b0",
@@ -14881,45 +14768,37 @@
    "weekday": "수",
    "week": 10,
    "phase": "case01",
-   "title": "테스트 2",
+   "title": "예외 화면 디자인 · 검증 2차",
    "blocks": [
     {
      "id": "w10d2b0",
-     "label": "올림 현황 · 알림 반영",
+     "label": "상태 화면 디자인 2 (⑦ 예외 6장)",
      "time": "08:00–10:00",
      "minutes": 120,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "올림 현황과 안 올린 선생님께 다시 알리기를 반영한다.",
-      "반영 순서 (실제 도구 · AI 도움)\n| 순서 | 하는 일 | 어디서 |\n| ① | 반영 전 데이터 내보내기(백업) | 학원 도구 |\n| ② | 명세 주석 번호 1~6을 AI 요청문에 그대로 붙이고 “이 조건대로만 바꿔 줘” | AI 채팅창 |\n| ③ | 복사본에서 먼저 확인 → 문제없으면 실제 도구에 적용 | 학원 도구 복사본 |\n| ④ | 기존 기록 수 · 샘플 5개가 그대로인지 확인 |  |\n· 동작과 조건은 내가 정하고, 코드는 AI가 쓴다 → 사례에 ‘구현은 AI 도움, 조건 결정은 직접’으로 구분해 적는다"
+      "① 12/21에 그린 예외 여섯 장(시험 추가-이미 있음 · 반 안 고름 · 미루기-같은 날 · 올리기-사진 실패 · 첫 화면-저장 안 됨 · 연결 실패)을 디자인 페이지로 복제한다(5분).\n② 띠와 토스트를 toast 부품 하나로 만들고(variant=primary · danger), 화면마다 끼운다(90분).\n③ 문구가 “무엇이 안 됐나 + 어떻게 하면 되나”인지 한 번 읽고, 1/7 실제 앱 반영 때 쓸 문구를 그대로 둔다(25분).",
+      "다 된 모습\n그림:state_design_1229"
      ],
-     "output": "반영 2차",
+     "output": "상태 화면 디자인 2",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">실제 도구에 들어가야 써 본 결과를 잴 수 있다 — 신입 전형이 보는 ‘출시 경험’이다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">올림 현황과 안 올린 선생님께 다시 알리기를 반영한다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">반영 순서 (실제 도구 · AI 도움)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">반영 전 데이터 내보내기(백업)</b></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">학원 도구</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">②</span><b style=\"font-size:1.02em\">명세 주석 번호 1~6을 AI 요청문에 그대로 붙이고 “이 조건대로만 바꿔 줘”</b></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">AI 채팅창</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">복사본에서 먼저 확인 → 문제없으면 실제 도구에 적용</b></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">학원 도구 복사본</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">④</span><b style=\"font-size:1.02em\">기존 기록 수 · 샘플 5개가 그대로인지 확인</b></div></div></div>· 동작과 조건은 내가 정하고, 코드는 AI가 쓴다 → 사례에 ‘구현은 AI 도움, 조건 결정은 직접’으로 구분해 적는다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>반영 2차</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">와이어로 그려 둔 상태 · 예외 화면을 키트로 디자인한다. 오류 화면까지 디자인돼 있으면 개발 전달과 사례 페이지 품질이 올라간다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (상태 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 12/21에 그린 예외 여섯 장(시험 추가-이미 있음 · 반 안 고름 · 미루기-같은 날 · 올리기-사진 실패 · 첫 화면-저장 안 됨 · 연결 실패)을 디자인 페이지로 복제한다(5분).<br>② 띠와 토스트를 toast 부품 하나로 만들고(variant=primary · danger), 화면마다 끼운다(90분).<br>③ 문구가 “무엇이 안 됐나 + 어떻게 하면 되나”인지 한 번 읽고, 1/7 실제 앱 반영 때 쓸 문구를 그대로 둔다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — ◆ toast 부품 두 가지로 예외 여섯 장을 디자인</div><div style=\"display:flex;gap:6px;padding:6px;flex-wrap:wrap;font-size:9px\"><span style=\"background:#111827;color:#fff;border-radius:6px;padding:4px 8px\">같은 날이에요 · variant=primary</span><span style=\"background:#E0483D;color:#fff;border-radius:6px;padding:4px 8px\">저장 안 됨 · 다시 시도 · variant=danger</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">띠와 토스트를 부품 하나로 만들면 문구만 바꿔 끼운다. 문구는 예시</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>상태 화면 디자인 2</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.</p></section>",
+     "acceptance": "그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.",
      "recordSections": {
-      "output": [
+      "general": [
        {
-        "key": "out",
-        "label": "도구 반영 기록",
-        "kind": "table",
-        "columns": [
-         "반영한 화면·기능",
-         "명세와 다른 점",
-         "확인 결과(직접 해 봄)",
-         "기존 데이터 영향"
-        ],
-        "example": [
-         "시험 목록 화면",
-         "정렬이 반 순서 대신 올린 순서",
-         "답지 3건 올리기 → 목록에 표시됨",
-         "없음(백업과 비교)"
-        ],
-        "rows": 5,
-        "tip": ""
+        "key": "status",
+        "label": "확인: 그린 상태 화면마다 키트 변수 · 스타일만 쓰고, 안내 문구가 ‘무엇이 안 됐나 + 어떻게 하나’인가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
        }
-      ]
+      ],
+      "output": []
      },
      "attachments": {
       "html": false,
@@ -15035,7 +14914,7 @@
    "weekday": "목",
    "week": 10,
    "phase": "case01",
-   "title": "테스트 3과 문제 목록",
+   "title": "예외 상태 반영 · 검증 최종",
    "blocks": [
     {
      "id": "w10d3b0",
@@ -15210,7 +15089,7 @@
    "weekday": "금",
    "week": 10,
    "phase": "case01",
-   "title": "수정 1",
+   "title": "출시와 측정 시작",
    "blocks": [
     {
      "id": "w10d4b0",
@@ -15462,7 +15341,7 @@
    "weekday": "토",
    "week": 10,
    "phase": "case01",
-   "title": "UI 완성도 훈련 9회 + 수정 2",
+   "title": "Figma를 실제 앱에 맞춤",
    "blocks": [
     {
      "id": "w10d5b0",
@@ -15600,7 +15479,7 @@
    "weekday": "일",
    "week": 10,
    "phase": "case01",
-   "title": "재확인과 주간 정리",
+   "title": "CASE01 사례 쓰기 시작",
    "blocks": [
     {
      "id": "w10d6b0",
