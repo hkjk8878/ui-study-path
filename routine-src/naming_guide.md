@@ -206,6 +206,7 @@
 | 칩 한 줄 · 가게 카드 (12/7 추가) | 칩 부품 `chip`을 가로로 늘어놓은 줄 `chip-group` · 가게 카드 `card` 안 사진 사각형 `store-image` · 글자 묶음 `content`(`title` · `description`) — UI 따라 만들기 배민 가게 목록 | chip · card: Material 3 컴포넌트 이름 · chip-group: 위 `button-group`과 같은 ‘부품-group’ 형식 · store-image: 위 `product-image`와 같은 ‘그 밖’ 규칙 |
 | 2열 상품 목록 (12/12 추가) | 상품 카드 `card` 두 장을 가로로 묶은 줄 `product-row`(card는 각각 W Fill) — UI 따라 만들기 29CM 상품 목록(2열) | 위 `message-row`와 같은 ‘무엇-row’ 형식 |
 | 메뉴 옵션 (12/10 추가) | 옵션 한 줄 부품 `list-item` 안 `radio-button`(필수 · 동그라미) 또는 `checkbox`(선택 · 네모) · `label`(옵션 이름, W Fill) · `price` / 제목과 줄을 묶은 `option-group` · 맨 아래 `bottom-bar` 안 `button` — UI 따라 만들기 배민 메뉴 옵션 선택 | radio-button: Material 3 · Carbon · Primer 컴포넌트 이름(6장 규칙) · label: 8장 버튼 안 이름과 같게 · option-group: 위 ‘그 밖’ 규칙 |
+| CASE01 시험 앱 와이어 (12/20 Figma 스터디에서 정함) | 반 카드 `card-class`(status Variant + 특이사항 · 재시험 줄 Boolean) · 고정 시험 카드 `card-fixed-exam` · 반 검색칸 `search-field` · 빈 목록 글자 `empty-text` · 위쪽 안내 띠 `banner`(status=warning) · 아래 저장 안내 띠 `save-bar` · 사진 한 칸 `photo-item`(state=error) · 위에 띄우는 `menu` · `date-picker` · `dialog`(Frame 없이 Open overlay). 상태 Frame은 짧게 `A-화면-상태`(예: A-첫 화면-검색 없음 · A-시험 추가-빠짐 · A-첫 화면-저장 실패). 기준 그림 CASE01/Figma용_실제앱_추가수정_1220_이름표.png | 형진 님 파일에 이미 있는 이름(card-class 등)은 그대로 쓴다 · 나머지는 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) · status는 7장 status 줄과 같은 값 |
 
 ---
 

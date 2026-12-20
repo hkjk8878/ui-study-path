@@ -434,6 +434,7 @@ def apply(weeks):
     week7p(weeks)   # 12/19 19:28 형진 님: 22:00 · 12/20 블록을 실제 자료(teuim · 고칠 것 그림) 기준, 할 일 · AI 요청 · 얻는 것만
     week7q(weeks)   # 12/19 밤 점검: 12/20 최신 예외추가 그림 · 남은 화면 요청문, 12/21 하루 전부 새 형식(시각 방향 · 키트 처음 만들기 · 첫 화면 · 토스 tab-group)
     week7r(weeks)   # 12/19 20시 형진 님: 와이어 다 그리고 디자인 → 12/21 남은 와이어 ② · ⑤ · ⑦, 디자인 하루씩 뒤로, 겹치는 블록 자리 사용, 하루 제목
+    week7s(weeks)   # 12/20 밤 점검: 12/21 · 12/22 블록을 12/20 Figma 이름표(1220_이름표.png) 실제 이름에, 키트 페이지 · search-field · card-class 복제
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -4828,3 +4829,92 @@ def week7r(weeks):
         '다 된 모습\n그림:remain_list_1220',
     )
     rl.chk = '② · ⑤ · ⑦ 화면마다 Frame 이름과 그릴 블록이 있고 남은와이어_1220.md가 있는가.'
+
+
+def week7s(weeks):
+    # 12/20 밤 점검: 12/20 Figma 스터디에서 정한 실제 이름(CASE01/Figma용_실제앱_추가수정_1220_이름표.png)에 12/21 · 12/22 블록을 맞춘다.
+    # ② 상태 Frame 3장(수업 없음 · 검색 없음 · 공휴일) + menu · date-picker는 overlay 부품(Frame 없음),
+    # ⑤ A-반 설정 · card-fixed-exam 부품 · A-고정 시험 만들기 / -수정 · 학생 이름 · 재시험 추가는 기존 dialog(Frame 없음),
+    # ⑦ -같은 시험 · -빠짐 · -같은 날 · -실패 · -저장 실패 · -연결 실패(짧은 상태 이름). 와이어는 오늘 나눈 ‘피드백 후’ 섹션에 그린다.
+    # 12/22: 키트 페이지 만들기 줄이 없었음, 검색칸은 search-field, 반 카드는 이미 있는 card-class(12/20 status Variant)를 복제해 쓴다.
+    def day(d): return _day(weeks, d)
+    def find(date, t):
+        for b in day(date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    PIC = 'Figma용_실제앱_추가수정_1220_이름표.png'
+    WP = 'Figma › Case01_시험앱 › wireframe 페이지 › 피드백 후 섹션'
+    CP = 'Figma › Case01_시험앱 › component 페이지'
+
+    w1 = find('2026-12-21', '08:00')
+    w1.title = '남은 와이어 ② 첫 화면 상태 3장 · 메뉴 · 달력 창'
+    w1.steps = (
+        f'① {PIC}의 ② 줄을 보며 피드백 후 섹션의 A-첫 화면을 3장 복제해 A-첫 화면-수업 없음 · A-첫 화면-검색 없음 · A-첫 화면-공휴일로 이름을 붙인다(5분).\n'
+        '② 장마다 그림과 다른 곳만 고친다. 수업 없음은 목록 대신 가운데 empty-text, 검색 없음은 반 검색칸(search-field)에 글자와 × 버튼을 넣고 empty-text, 공휴일은 위쪽 banner와 빨간 날짜(30분).\n'
+        '③ 메뉴(menu)와 달력 창(date-picker)은 Frame이 아니라 component 페이지에 부품으로 만들고, dialog를 띄웠던 것과 같은 방법으로 Open overlay로 잇는다(25분).',
+        '다 된 모습\n그림:wire_state_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제 · 이름 (5분)', f'어디: {WP} ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+D를 3번 → 복제본을 오른쪽으로 한 줄로 끌어 놓기 ¶ 레이어 패널에서 복제본 이름을 하나씩 더블클릭 → A-첫 화면-수업 없음 · A-첫 화면-검색 없음 · A-첫 화면-공휴일 ¶ 3장이 이름대로 보이면 성공'],
+            ['③-1', 'menu · date-picker 부품 (15분)', f'어디: {CP} ¶ 메뉴: F로 상자 → Shift+A → Vertical ↓ → 안에 T로 줄 3개(그림 ② 메뉴 글자 그대로) → 레이어 이름 menu → Ctrl+Alt+K ¶ 달력: F로 상자 → 맨 위 ‘‹ 2026년 12월 ›’ 글자 → 아래 날짜 칸은 회색 상자 7칸 줄을 Ctrl+D로 5줄 → 레이어 이름 date-picker → Ctrl+Alt+K ¶ 레이어 패널에 ◆ menu · ◆ date-picker가 보이면 성공'],
+            ['③-2', 'Open overlay 연결 (10분)', '어디: 오른쪽 패널 Prototype 탭 ¶ A-첫 화면의 오른쪽 위 동그라미 선택 → 가장자리 + 를 menu로 끌기 → 뜨는 창 Navigate to 칸 ▾ → Open overlay → Close when clicking outside 체크 ¶ ‘2026년 12월 ▾’ 글자도 같은 방법으로 date-picker ¶ 끌어 놓을 곳이 안 잡히면 dialog를 띄울 때 쓴 방법 그대로 한다 ¶ Present(▷)에서 두 곳을 눌러 열리고, 바깥을 누르면 닫히면 성공']))
+    w1.chk = '② 상태 3장과 menu · date-picker 부품이 있고, 눌러서 열리는가.'
+
+    w2 = find('2026-12-21', '09:00')
+    w2.title = '남은 와이어 ⑤ 반 설정 · 고정 시험'
+    w2.steps = (
+        f'① {PIC}의 ⑤ 줄을 본다. 반 설정은 이미 있는 A-반 화면의 이름을 A-반 설정으로 바꾸고, 그 안에 학생 chip과 고정 시험 카드를 넣는다(10분).\n'
+        '② 고정 시험 카드는 component 페이지에 card-fixed-exam 부품으로 만들고, A-고정 시험 만들기와 A-고정 시험 수정 2장을 그린다. 수정 화면에만 아래에 빨간 ‘그만하기’ 글자를 둔다(35분).\n'
+        '③ 학생 이름과 ‘＋ 재시험’은 새 Frame 없이 기존 dialog(폭 330)를 복제해 글자만 바꾸고 Open overlay로 잇는다. ⚙ → A-반 설정, 고정 시험 카드 → A-고정 시험 수정도 잇는다(15분).',
+        '다 된 모습\n그림:wire_class_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['②-1', 'card-fixed-exam 부품 (10분)', f'어디: {CP} ¶ F로 상자 → Shift+A → Vertical ↓ → 안에 T로 교재 이름 · 요일 · 범위 세 줄(그림 ⑤ 글자 그대로) → 레이어 이름 card-fixed-exam → Ctrl+Alt+K ¶ Assets 탭(Alt+2)에서 card-fixed-exam을 A-반 설정 안 학생 chip 아래로 끌어 넣기 ¶ A-반 설정에 고정 시험 카드가 보이면 성공'],
+            ['②-2', '만들기 · 수정 2장 (25분)', f'어디: {WP} ¶ A-시험 추가 Frame 클릭 → Ctrl+D → 이름 A-고정 시험 만들기 → 칸을 그림대로(교재 · 요일 칩 · 범위)로 바꾼다 ¶ 다 되면 A-고정 시험 만들기 클릭 → Ctrl+D → 이름 A-고정 시험 수정 → 맨 아래에 T로 그만하기(빨간 글자) ¶ 두 장이 이름대로 보이면 성공'],
+            ['③', 'dialog 두 개 · 연결 (15분)', f'어디: {CP} › dialog ¶ dialog Instance를 두 번 복제해 글자만 바꾼다: 학생 이름(반 옮기기 · 퇴원) · 재시험 추가(날짜 · 학생 칩) ¶ 오른쪽 Prototype 탭 → A-반 설정의 학생 이름 → 학생 이름 dialog, ‘＋ 재시험’ → 재시험 추가 dialog, Navigate to 칸 ▾ → Open overlay ¶ 반 카드 ⚙ → A-반 설정, 고정 시험 카드 → A-고정 시험 수정은 Navigate to ¶ Present에서 ⚙ → 고정 시험 수정까지 가면 성공']))
+    w2.chk = '⑤ 줄의 화면과 부품이 다 있고, ⚙부터 고정 시험 수정까지 눌러서 가는가.'
+
+    w3 = find('2026-12-21', '10:10')
+    w3.steps = (
+        f'① {PIC}의 ⑦ 줄을 보고 바탕 화면을 복제해 A-시험 추가-같은 시험 · A-시험 추가-빠짐 · A-시험 수정-같은 날 · A-첫 화면-저장 실패 · A-첫 화면-연결 실패로 이름을 붙이고, 이미 있는 A-올리기-실패는 A-시험 추가-실패로 이름만 바꾼다(5분).\n'
+        '② 장마다 바뀌는 것 하나만 그린다. 같은 시험은 banner와 toast, 빠짐은 chip에 state=error Variant, 같은 날은 미루기 dialog와 toast, 실패는 photo-item에 state=error Variant, 저장 실패는 맨 아래 save-bar, 연결 실패는 banner에 status=warning Variant(40분).\n'
+        '③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반 확인하고 올리기)를 한 번 더 끝까지 눌러 보고, 오늘 그린 화면 때문에 끊긴 연결이 없는지 본다(5분).',
+        '다 된 모습\n그림:wire_edge_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제 · 이름 (5분)', f'어디: {WP} ¶ A-시험 추가 → Ctrl+D 두 번 → A-시험 추가-같은 시험 · A-시험 추가-빠짐 ¶ A-시험 수정 → Ctrl+D → A-시험 수정-같은 날 ¶ A-첫 화면 → Ctrl+D 두 번 → A-첫 화면-저장 실패 · A-첫 화면-연결 실패 ¶ A-올리기-실패 이름 더블클릭 → A-시험 추가-실패 ¶ 여섯 장이 이름대로 보이면 성공'],
+            ['②-1', 'error · warning Variant (15분)', f'어디: {CP} ¶ chip 부품 클릭 → 오른쪽 Properties 옆 + → Variant → 속성 이름 state, 값 default ¶ + (Add variant) → 값 error → 테두리 빨간색 · 아래 안내 한 줄 ¶ photo-item도 같은 방법으로 state=error, banner는 속성 이름 status · 값 warning(주황 바탕) ¶ 화면의 Instance를 골라 오른쪽에서 값을 바꾸면 모양이 바뀌면 성공'],
+            ['②-2', 'save-bar · toast 놓기 (25분 중)', '어디: 캔버스 ¶ save-bar: R → 화면 폭으로 끌기 → H 40 → T로 안내 한 줄 → 둘 Shift+A → 레이어 이름 save-bar → A-첫 화면-저장 실패 맨 아래로 끌어 넣고 오른쪽 Position 칸 Absolute position 아이콘 켜기 ¶ toast는 이미 있는 toast 부품을 화면 아래쪽에 같은 방법으로 ¶ 화면 위에 띠가 떠 있고 목록은 그대로면 성공']))
+
+    # 12/29 · 1/6 상태 화면 디자인 글의 화면 이름도 새 이름으로
+    st1 = find('2026-12-29', '22:00')
+    st1.steps = tuple(x.replace('A-첫 화면-수업 없음 · 찾는 반 없음 · 공휴일 · 메뉴 · 달력 창을 디자인 페이지로 복제하고 이름 앞의 A-를 뺀다',
+                                'A-첫 화면-수업 없음 · 검색 없음 · 공휴일 3장을 디자인 페이지로 복제하고 이름 앞의 A-를 뺀다. menu · date-picker 부품은 키트 페이지로 복제한다')
+                      if isinstance(x, str) else x for x in st1.steps)
+    st1.title = '상태 화면 디자인 1 (② 첫 화면 상태 3장 · 메뉴 · 달력)'
+    st2 = find('2027-01-06', '08:00')
+    st2.steps = tuple(x.replace('시험 추가-이미 있음 · 반 안 고름 · 미루기-같은 날 · 올리기-사진 실패 · 첫 화면-저장 안 됨 · 연결 실패',
+                                '시험 추가-같은 시험 · 시험 추가-빠짐 · 시험 수정-같은 날 · 시험 추가-실패 · 첫 화면-저장 실패 · 첫 화면-연결 실패')
+                         .replace('띠와 토스트를 toast 부품 하나로 만들고(variant=primary · danger), 화면마다 끼운다',
+                                  '12/21에 만든 banner · save-bar · toast 부품과 error · warning Variant를 키트 변수로 칠하고, 화면마다 끼운다')
+                      if isinstance(x, str) else x for x in st2.steps)
+
+    # ── 12/22 ──
+    kt = find('2026-12-22', '09:00')
+    def fix(s):
+        if not isinstance(s, str): return s
+        return (s.replace('‘키트’ 페이지에 첫 화면에 쓰는 부품 button · chip · text-field를',
+                          '‘키트’ 페이지를 새로 만들고, 첫 화면에 쓰는 부품 button · chip · search-field를')
+                 .replace('| ② | 텍스트 스타일 (10분) | 어디: 캔버스 › 키트 페이지 ¶ ',
+                          '| ② | 텍스트 스타일 (10분) | 어디: 캔버스 › 키트 페이지 ¶ 키트 페이지가 없으면: 레이어 패널 맨 위 Pages 옆 + → 키트 → Enter ¶ ')
+                 .replace('chip(날짜 한 칸) · text-field(반 검색)', 'chip(날짜 한 칸) · search-field(반 검색)')
+                 .replace('◆ chip · ◆ text-field', '◆ chip · ◆ search-field'))
+    kt.steps = tuple(fix(x) for x in kt.steps)
+    fs = find('2026-12-22', '10:10')
+    fs.steps = (
+        '① wireframe 페이지 피드백 후 섹션의 A-첫 화면을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).\n'
+        '② 반 카드는 새로 만들지 않고, component 페이지의 card-class(12/20에 status Variant 넣은 것)를 복제해 키트 페이지로 옮긴 뒤 색과 글자를 키트 변수와 스타일로 바꾼다. status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)마다 띠와 함께 바뀌는 칸도 같이 칠한다(25분).\n'
+        '③ 나머지 회색 상자를 키트 부품과 텍스트 스타일로 바꾸고, 반 이름이 긴 반(TPD+TPD-1)으로도 넘치지 않는지 본다(20분).',
+        '다 된 모습\n그림:first_screen_1221',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제해 옮기기 (5분)', '어디: Figma › Case01_시험앱 › wireframe 페이지 › 피드백 후 섹션 ¶ A-첫 화면 Frame 이름 클릭 → Ctrl+C ¶ 왼쪽 Pages에서 디자인 클릭 → 빈 곳 클릭 → Ctrl+V ¶ 레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter ¶ 디자인 페이지에 첫 화면-기본이 보이면 성공'],
+            ['②', 'card-class 디자인 (25분)', '어디: component 페이지 → 키트 페이지 ¶ card-class 세트(보라 점선 테두리) 이름 클릭 → Ctrl+D → 복제본을 Ctrl+X → 키트 페이지 빈 곳 Ctrl+V ¶ 복제본 띠 사각형 Fill 칸 점 4개 아이콘 → status=danger는 background/danger/default, success · warning도 같은 방법, neutral은 띠 없이 바탕 gray/100 ¶ 글자는 반 이름 heading/medium, 나머지 body/small ¶ 첫 화면-기본의 반 카드를 골라 오른쪽 맨 위 Instance 이름 ▾(Swap instance) → 키트 페이지 쪽 card-class → 반마다 status 값을 고른다 ¶ 키트 페이지 card-class의 네 가지 상태가 띠 색으로 다 보이면 성공']),
+        '확인 (고해상도 화면 확인 기입표)\n| 확인할 것 | 통과 기준 |\n| 색 | 카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것) |\n| 간격 | Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다 |\n| 긴 데이터 | 반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다 |')
+    fs.chk = '첫 화면-기본이 키트 변수와 스타일만 쓰고, card-class 네 가지 상태가 다 보이는가.'

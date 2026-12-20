@@ -1692,7 +1692,7 @@ def kit_1221():
               '1.6fr 70px 1fr', 8.5)
     c = ('<div style="display:flex;gap:6px;padding:6px 8px;font-size:9px;flex-wrap:wrap">'
          + ''.join(f'<span style="border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED">◆ {E(n)}</span>'
-                   for n in ['button (variant=primary · secondary)', 'chip (날짜)', 'text-field (반 검색)'])
+                   for n in ['button (variant=primary · secondary)', 'chip (날짜)', 'search-field (반 검색)'])
          + '</div>')
     t = _grid(['텍스트 스타일', '크기/줄 간격'],
               [['heading/large', '24/32 Bold'], ['heading/medium', '20/28 Bold'], ['body/medium', '16/24 Regular'], ['body/small', '14/20 Regular'], ['label/medium', '16/16 Bold']],
@@ -1720,7 +1720,7 @@ def first_screen_1221():
            + _wf('A-첫 화면 (wireframe)', lo, 96) + '<div style="align-self:center;font-size:14px">→</div>'
            + _wf('첫 화면-기본 (디자인)', hi, 170, hl=True, tag_='새로'))
     return (win('다 된 모습 — 디자인 페이지의 첫 화면-기본', sec, '캔버스')
-            + caption('반 카드는 card 부품 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
+            + caption('반 카드는 component 페이지 card-class를 복제한 키트 쪽 card-class 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
 
 
 # ═════════════ 12/19 20시 형진 님 — 와이어 다 그리고 디자인 (12/21 남은 와이어 · 상태 화면 디자인) ═════════════
@@ -1732,35 +1732,39 @@ def _wrow(names, w=78):
 def wire_state_1221():
     top = _g('12월 ▾        ●', True)
     red = 'background:#FEE2E2;border-radius:3px;padding:2px 4px'
-    names = [('A-첫 화면-수업 없음', top + _g('반 검색') + _g('이 날은 수업이 없어요', h=60, center=True)),
-             ('A-첫 화면-찾는 반 없음', top + _g('XYZ') + _g('찾는 반이 없어요', h=60, center=True)),
-             ('A-첫 화면-공휴일', top + f'<div style="{red}">공휴일 · 수업 확인</div>' + _g('TPA  ＋') + _g('TPG  ＋')),
-             ('A-첫 화면-메뉴', top + '<div style="margin-left:auto;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px;background:#fff">메뉴<br>반 추가<br>설정</div>' + _g('TPA  ＋')),
-             ('A-첫 화면-달력 창', top + '<div style="border:1px solid #9CA3AF;border-radius:3px;padding:2px;background:#fff;text-align:center">‹ 2026년 12월 ›<br>1 2 3 4 5 6 7<br>…</div>')]
-    return (win('다 된 모습 — wireframe 페이지 A 섹션 ② 다섯 장', _wrow(names, 62), '캔버스')
-            + caption('회색 상자와 실제 문구만. 메뉴와 달력 창은 A-첫 화면에서 눌러 열리게 Open overlay로 잇는다'))
+    comp = 'border:1.5px dashed #7C3AED;border-radius:3px;padding:2px 4px;background:#fff;color:#5B21B6'
+    names = [('A-첫 화면-수업 없음', top + _g('반 검색') + _g('empty-text', h=60, center=True)),
+             ('A-첫 화면-검색 없음', top + _g('XYZ                ×') + _g('empty-text', h=60, center=True)),
+             ('A-첫 화면-공휴일', top + f'<div style="{red}">banner · 공휴일</div>' + _g('TPA  ＋') + _g('TPG  ＋')),
+             ('◆ menu (부품)', f'<div style="{comp}">메뉴 줄 1<br>메뉴 줄 2<br>메뉴 줄 3</div>'),
+             ('◆ date-picker (부품)', f'<div style="{comp};text-align:center">‹ 2026년 12월 ›<br>▢▢▢▢▢▢▢<br>▢▢▢▢▢▢▢<br>…</div>')]
+    return (win('다 된 모습 — 피드백 후 섹션 ② 3장 + component 페이지 부품 2개', _wrow(names, 62), '캔버스')
+            + caption('Frame은 상태 3장뿐. menu · date-picker는 Frame 없이 부품으로 만들고 A-첫 화면에서 Open overlay로 띄운다. 이름은 Figma용_실제앱_추가수정_1220_이름표.png ②'))
 
 @mini('wire_class_1221')
 def wire_class_1221():
-    names = [('A-반 설정', _g('TPA 반 설정', True) + _g('고정 시험: 뜯중 1200 매주') + _g('학생 5명') + _g('＋ 고정 시험')),
-             ('A-고정 시험 만들기', _g('고정 시험', True) + _g('교재') + _g('요일 월 수 금') + _g('범위') + _g('취소 | 저장', dark=True)),
-             ('A-학생 창', _g('김하나', True) + _g('반 옮기기') + _g('퇴원', center=True)),
-             ('A-재시험 추가 창', _g('TPA 재시험', True) + _g('날짜') + _g('김하나 · 박세나') + _g('추가', dark=True))]
-    return (win('다 된 모습 — wireframe 페이지 A 섹션 ⑤', _wrow(names, 76), '캔버스')
-            + caption('A-반 설정 · A-재시험 창이 이미 있으면 그림 ⑤대로 고치고, 없는 화면만 새로 그린다. 반 · 학생 이름은 예시'))
+    comp = 'border:1.5px dashed #7C3AED;border-radius:3px;padding:2px 4px;background:#fff;color:#5B21B6'
+    names = [('A-반 설정', _g('TPA 반 설정', True) + _g('학생 chip 5개') + f'<div style="{comp}">card-fixed-exam</div>' + _g('＋ 고정 시험')),
+             ('A-고정 시험 만들기', _g('고정 시험', True) + _g('교재') + _g('요일 월 수 금') + _g('범위') + _g('저장', dark=True)),
+             ('A-고정 시험 수정', _g('고정 시험', True) + _g('교재') + _g('요일 월 수 금') + _g('저장', dark=True) + '<div style="color:#E0483D;text-align:center">그만하기</div>'),
+             ('dialog (학생 이름)', f'<div style="{comp}">김하나<br>반 옮기기<br>퇴원</div>'),
+             ('dialog (재시험 추가)', f'<div style="{comp}">TPA 재시험<br>날짜<br>김하나 · 박세나</div>')]
+    return (win('다 된 모습 — 피드백 후 섹션 ⑤ (점선 = 부품 · dialog, Frame 없음)', _wrow(names, 70), '캔버스')
+            + caption('A-반 화면은 A-반 설정으로 이름만 바꾼다. 학생 이름 · 재시험 추가는 기존 dialog(폭 330)를 Open overlay로. 반 · 학생 이름은 예시'))
 
 @mini('wire_edge_1221')
 def wire_edge_1221():
     red = 'border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px'
     dark = 'background:#374151;color:#fff;border-radius:3px;padding:2px 4px'
-    names = [('A-시험 추가-이미 있음', _g('시험 추가', True) + f'<div style="{red}">이미 있는 시험이에요</div>'),
-             ('A-시험 추가-반 안 고름', _g('시험 추가', True) + f'<div style="{red}">반을 골라 주세요</div>'),
-             ('A-미루기-같은 날', _g('미루기', True) + f'<div style="{dark}">같은 날이에요</div>'),
-             ('A-올리기-사진 실패', _g('올리기', True) + f'<div style="{red}">사진을 못 올렸어요 · 다시</div>'),
-             ('A-첫 화면-저장 안 됨', _g('TPA  ＋') + f'<div style="{dark}">저장 안 됨 · 다시 시도</div>'),
-             ('A-첫 화면-연결 실패', f'<div style="{dark}">연결 실패 · 새로고침</div>' + _g('TPA  ＋'))]
-    return (win('다 된 모습 — wireframe 페이지 A 섹션 ⑦ 예외 여섯 장', _wrow(names, 76), '캔버스')
-            + caption('장마다 바뀌는 것은 상자 · 띠 · 토스트 하나뿐. 문구는 예외목록_1219.md · 그림 ⑦ 기준 예시'))
+    org = 'background:#FFF4E5;border:1.5px solid #F08C2E;border-radius:3px;padding:2px 4px'
+    names = [('A-시험 추가-같은 시험', _g('시험 추가', True) + f'<div style="{red}">banner · 이미 있는 시험</div>' + f'<div style="{dark}">toast</div>'),
+             ('A-시험 추가-빠짐', _g('시험 추가', True) + f'<div style="{red}">chip state=error</div>'),
+             ('A-시험 수정-같은 날', _g('미루기 dialog', True) + f'<div style="{dark}">toast · 같은 날</div>'),
+             ('A-시험 추가-실패', _g('시험 추가', True) + f'<div style="{red}">photo-item state=error</div>'),
+             ('A-첫 화면-저장 실패', _g('TPA  ＋') + f'<div style="{dark}">save-bar · 다시 시도</div>'),
+             ('A-첫 화면-연결 실패', f'<div style="{org}">banner status=warning</div>' + _g('TPA  ＋'))]
+    return (win('다 된 모습 — 피드백 후 섹션 ⑦ 예외 여섯 장', _wrow(names, 76), '캔버스')
+            + caption('장마다 바뀌는 것은 하나뿐. A-시험 추가-실패는 기존 A-올리기-실패 이름만 바꾼 것. 이름은 Figma용_실제앱_추가수정_1220_이름표.png ⑦'))
 
 @mini('state_design_1222')
 def state_design_1222():
