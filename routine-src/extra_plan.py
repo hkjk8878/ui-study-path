@@ -437,6 +437,7 @@ def apply(weeks):
     week7s(weeks)   # 12/20 밤 점검: 12/21 · 12/22 블록을 12/20 Figma 이름표(1220_이름표.png) 실제 이름에, 키트 페이지 · search-field · card-class 복제
     week7t(weeks)   # 12/21 밤 점검: 형진 님 실제 Frame 이름(CASE01/와이어바꿀것/*.png, 시험 목록-기본 등)으로 12/22 첫 화면 · 12/23 하루 전부 · 12/29 · 1/6 상태 디자인
     week7u(weeks)   # 12/22 00:05 형진 님: 12/20 · 12/21 못 함 + 12/23~27 시간 적음 → 12/29 테스트는 실제 앱으로, Figma 나머지는 1/1~1/9, 공부 블록은 1/10~1/24 주말 오후
+    week7v(weeks)   # 12/22 00:11 형진 님: 12/22 오전은 9시까지만 → 와이어 하루 두 칸씩, 디자인 셋 12/24, 기록 정리 검토 1/2 저녁
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -5163,3 +5164,32 @@ def week7u(weeks):
                '2027-01-03', '2027-01-09', '2027-01-10', '2027-01-17', '2027-01-23', '2027-01-24'):
         day(d_).blocks.sort(key=lambda b: b.t)
     assert not day('2026-12-26').blocks, day('2026-12-26').blocks
+
+
+def week7v(weeks):
+    # 12/22 00:11 형진 님: 12/22(화) 오전은 9시까지만. → 12/22 08~09 · 22시, 12/23 08~09 · 22시에 와이어를 하나씩.
+    # 디자인 셋(시각 방향 · 키트 · 첫 화면)은 12/24 오전, 기록 정리 검토는 1/2 저녁.
+    def day(d): return _day(weeks, d)
+    def find(date, t):
+        for b in day(date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    def mv(src, t, dst, nt):
+        b = find(src, t); day(src).blocks.remove(b); b.t = nt; day(dst).blocks.append(b); return b
+    fx = find('2026-12-22', '08:00'); fx.t = '08:00-09:00'
+    fx.steps = (fx.steps[0] + ' 오늘은 9시까지라 1시간 안에 끝낸다. 못 끝낸 화면은 이름만 적어 두고 12/27 밤에 실제 앱을 볼 때 같이 본다.',) + tuple(fx.steps[1:])
+    w2 = find('2026-12-22', '10:10'); w5 = find('2026-12-22', '22:00'); w7 = find('2026-12-23', '08:00')
+    vd = find('2026-12-23', '22:00'); kt = find('2026-12-24', '08:00'); fs = find('2026-12-24', '09:00'); rc = find('2026-12-24', '10:10')
+    w2.t = '22:00-23:00'
+    day('2026-12-22').blocks.remove(w5); w5.t = '08:00-09:00'; day('2026-12-23').blocks.append(w5)
+    day('2026-12-23').blocks.remove(w7); w7.t = '22:00-23:00'
+    day('2026-12-23').blocks.remove(vd); vd.t = '08:00-09:00'; day('2026-12-24').blocks.append(vd)
+    day('2026-12-23').blocks.append(w7)
+    kt.t = '09:00-10:00'; fs.t = '10:10-11:00'
+    day('2026-12-24').blocks.remove(rc); rc.t = '19:30-20:30'; day('2027-01-02').blocks.append(rc)
+    rc.note = (rc.note + ' 12/24 오전이 디자인으로 차서 1/2 저녁으로 한 번 더 옮겼다(12/22 형진 님).').strip()
+    day('2026-12-22').title = '피드백 화면 마무리 · 남은 와이어 ②'
+    day('2026-12-23').title = '남은 와이어 ⑤ · ⑦'
+    day('2026-12-24').title = '시각 방향 · UI 키트 · 첫 화면 디자인'
+    for d_ in ('2026-12-22', '2026-12-23', '2026-12-24', '2027-01-02'):
+        day(d_).blocks.sort(key=lambda b: b.t)

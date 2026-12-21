@@ -415,7 +415,7 @@
     "nng_heur"
    ],
    "coreOutput": "선택안을 서비스 수준의 완성도로 만든다. 모든 상태와 너비를 포함하고, 디자이너 1명 이상에게 UI 크리틱을 받는다.",
-   "aiOutput": "기록 정리 검토",
+   "aiOutput": "",
    "qualityCriterion": "고해상도 핵심 화면 전부: 정상·빈·오류·로딩·권한 없음 상태 포함 / 모바일·PC 너비: 직원 PC 화면과 학부모·강사 모바일 화면 / 접근성 점검표: 대비·터치 영역 44px·레이블·오류 문구 / UI 크리틱 기록: 리뷰어 1명 이상의 지적과 반영 여부 / 전체 프로토타입: 핵심 과업 + 예외 경로",
    "aiResources": [
     "pair",
@@ -459,7 +459,7 @@
     "smart"
    ],
    "coreOutput": "고해상도 프로토타입으로 실제 직원 3~5명과 사용성 테스트를 하고, 심각도 순서로 고친 뒤 같은 과업으로 다시 확인한다.",
-   "aiOutput": "학원 도구 반영 범위 정하기",
+   "aiOutput": "학원 도구 반영 범위 정하기 / 기록 정리 검토",
    "qualityCriterion": "테스트 계획 v2: 과업 3개·성공 기준·기록 양식 / 테스트 3~5명 기록: 과업별 성공·시간·막힘·발언 / 문제 목록: 심각도 0~4, 근거 테스트 번호 / 수정 전후 화면: 심각도 3 이상 전부 / 크리틱 반영 기록: 지적 / 반영 여부 / 이유",
    "aiResources": [
     "pair",
@@ -11553,24 +11553,24 @@
    "weekday": "화",
    "week": 8,
    "phase": "case01",
-   "title": "피드백 화면 마무리 · 남은 와이어 ② · ⑤",
+   "title": "피드백 화면 마무리 · 남은 와이어 ②",
    "blocks": [
     {
      "id": "w09u1",
      "label": "A 와이어를 실제 앱에 맞춰 고치기 (Figma)",
-     "time": "08:00–10:00",
-     "minutes": 120,
+     "time": "08:00–09:00",
+     "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "지금 하고 있는 피드백 화면 고치기를 마무리한다. 12/20 ‘남은 와이어 화면 목록’은 12/20 이름표 그림(Figma용_실제앱_추가수정_1220_이름표.png)에 이미 있으니 그 목록을 확인만 하고, 아래 ② · ⑤ · ⑦을 그 이름대로 그린다.",
+      "지금 하고 있는 피드백 화면 고치기를 마무리한다. 12/20 ‘남은 와이어 화면 목록’은 12/20 이름표 그림(Figma용_실제앱_추가수정_1220_이름표.png)에 이미 있으니 그 목록을 확인만 하고, 아래 ② · ⑤ · ⑦을 그 이름대로 그린다. 오늘은 9시까지라 1시간 안에 끝낸다. 못 끝낸 화면은 이름만 적어 두고 12/27 밤에 실제 앱을 볼 때 같이 본다.",
       "① ‘Figma용_실제앱_추가수정_1219_예외추가.png’(실제 앱 기준 고칠 것 그림, 12/19 밤 최신판)에서 ‘고칠 것’ 표시가 붙은 ① 첫 화면 · 반 카드, ③ 시험 추가, ④ 시험 수정, ⑥ 사진 크게 보기에 해당하는 와이어 화면을 Ctrl+D로 복사하고, 복사본 이름 끝에 ‘-테스트 전’을 붙인다(10분).\n② 원래 화면을 그림 속 실제 앱 화면과 같아지게 고친다. ‘새로 그리기’ 표시가 붙은 ② · ⑤ · ⑦은 오늘 하지 않고 13:00에 날짜만 정한다(80분).\n③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반이 올라가 있는지 보고 없으면 올리기)를 끝까지 눌러 보고 끊긴 연결을 잇는다(30분).",
       "다 된 모습\n그림:fix_wire_1220",
       "Figma 조작 (따라 하기)\n| 순서 | 만드는 것 | 하는 일 (시간) |\n| ① | 테스트 전 복사본 (10분) | 어디: Figma › Case01_시험앱 › wireframe 페이지 › A 섹션 ¶ 고칠 화면 Frame 이름을 클릭해 선택 → Ctrl+D(Duplicate) → 복사본이 겹쳐 생긴다 ¶ 복사본을 왼쪽 빈 곳으로 끌어 놓는다 ¶ 레이어 패널에서 복사본 이름 더블클릭 → 끝에 -테스트 전 → Enter ¶ 원래 화면 왼쪽에 ‘○○-테스트 전’이 보이면 성공 |\n| ③ | 눌러 보기 (30분) | 어디: 오른쪽 위 ▷(Present) ¶ 과업 1, 과업 2를 차례로 눌러 본다 ¶ 안 넘어가는 곳은 Esc → 오른쪽 Prototype 탭에서 그 버튼부터 다음 화면으로 연결선을 다시 끌어 잇는다 ¶ 두 과업이 끝 화면까지 가면 성공 |"
      ],
      "output": "고친 와이어 · 테스트 전 화면 나란히",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">A안은 테스트 뒤 teuim 실제 앱에서 이미 고쳤다. 와이어도 그대로 맞추고, 고치기 전 화면을 남겨 사례 페이지에 테스트 전 · 후를 나란히 보여 준다. 와이어는 손 실력을 보여 주는 결과물이라 직접 고친다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (테스트 전 화면과 고친 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">지금 하고 있는 피드백 화면 고치기를 마무리한다. 12/20 ‘남은 와이어 화면 목록’은 12/20 이름표 그림(Figma용_실제앱_추가수정_1220_이름표.png)에 이미 있으니 그 목록을 확인만 하고, 아래 ② · ⑤ · ⑦을 그 이름대로 그린다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">① ‘Figma용_실제앱_추가수정_1219_예외추가.png’(실제 앱 기준 고칠 것 그림, 12/19 밤 최신판)에서 ‘고칠 것’ 표시가 붙은 ① 첫 화면 · 반 카드, ③ 시험 추가, ④ 시험 수정, ⑥ 사진 크게 보기에 해당하는 와이어 화면을 Ctrl+D로 복사하고, 복사본 이름 끝에 ‘-테스트 전’을 붙인다(10분).<br>② 원래 화면을 그림 속 실제 앱 화면과 같아지게 고친다. ‘새로 그리기’ 표시가 붙은 ② · ⑤ · ⑦은 오늘 하지 않고 13:00에 날짜만 정한다(80분).<br>③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반이 올라가 있는지 보고 없으면 올리기)를 끝까지 눌러 보고 끊긴 연결을 잇는다(30분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — Figma A 섹션 (테스트 전 복사본은 왼쪽)</div><div style=\"display:flex;gap:8px;align-items:flex-start;padding:6px\"><div style=\"width:104px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-테스트 전</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">오늘 반 목록</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">ABC          ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">BCD          ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">CDE          ＋</div></div></div><div style=\"width:120px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면 <span style=\"color:#fff;background:#0D99FF;border-radius:3px;padding:0 3px\">고침</span></div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">오늘 반 목록</div><div style=\"border-left:3px solid #E0483D;padding:2px 4px;margin:2px 0;background:#fff\">ABC  ⚙<br>[＋ 시험 추가] [시험 없음]</div><div style=\"border-left:3px solid #E0483D;padding:2px 4px;margin:2px 0;background:#fff\">BCD  ⚙<br>[＋ 시험 추가] [시험 없음]</div><div style=\"border-left:3px solid #2E9E55;padding:2px 4px;margin:2px 0;background:#fff\">CDE  ⚙ · 올림</div></div></div><div style=\"font-size:9px;align-self:center;color:#374151;line-height:1.5\">고칠 것 그림<br>① 반 카드 ✓<br>③ 시험 추가<br>④ 시험 수정<br>⑥ 사진 크게 보기</div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">고친 화면이 teuim 실제 앱과 같으면 된다. 오른쪽 목록은 Figma용_실제앱_추가수정_1219_예외추가.png의 ‘고칠 것’ 네 묶음</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">테스트 전 복사본 (10분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지 › A 섹션</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">고칠 화면 Frame 이름을 클릭해 선택 → Ctrl+D(Duplicate) → 복사본이 겹쳐 생긴다</li><li style=\"margin:3px 0;\">복사본을 왼쪽 빈 곳으로 끌어 놓는다</li><li style=\"margin:3px 0;\">레이어 패널에서 복사본 이름 더블클릭 → 끝에 -테스트 전 → Enter</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 원래 화면 왼쪽에 ‘○○-테스트 전’이 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">눌러 보기 (30분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 오른쪽 위 ▷(Present)</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">과업 1, 과업 2를 차례로 눌러 본다</li><li style=\"margin:3px 0;\">안 넘어가는 곳은 Esc → 오른쪽 Prototype 탭에서 그 버튼부터 다음 화면으로 연결선을 다시 끌어 잇는다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 두 과업이 끝 화면까지 가면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 와이어 · 테스트 전 화면 나란히</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>고칠 것 네 묶음(① · ③ · ④ · ⑥)이 실제 앱과 같아졌는가, -테스트 전 복사본이 옆에 있는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/20 블록이다. 12/20 · 12/21을 못 해서 옮겼다(12/22 형진 님 확인).</p></section>",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">A안은 테스트 뒤 teuim 실제 앱에서 이미 고쳤다. 와이어도 그대로 맞추고, 고치기 전 화면을 남겨 사례 페이지에 테스트 전 · 후를 나란히 보여 준다. 와이어는 손 실력을 보여 주는 결과물이라 직접 고친다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (테스트 전 화면과 고친 화면)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">지금 하고 있는 피드백 화면 고치기를 마무리한다. 12/20 ‘남은 와이어 화면 목록’은 12/20 이름표 그림(Figma용_실제앱_추가수정_1220_이름표.png)에 이미 있으니 그 목록을 확인만 하고, 아래 ② · ⑤ · ⑦을 그 이름대로 그린다. 오늘은 9시까지라 1시간 안에 끝낸다. 못 끝낸 화면은 이름만 적어 두고 12/27 밤에 실제 앱을 볼 때 같이 본다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">① ‘Figma용_실제앱_추가수정_1219_예외추가.png’(실제 앱 기준 고칠 것 그림, 12/19 밤 최신판)에서 ‘고칠 것’ 표시가 붙은 ① 첫 화면 · 반 카드, ③ 시험 추가, ④ 시험 수정, ⑥ 사진 크게 보기에 해당하는 와이어 화면을 Ctrl+D로 복사하고, 복사본 이름 끝에 ‘-테스트 전’을 붙인다(10분).<br>② 원래 화면을 그림 속 실제 앱 화면과 같아지게 고친다. ‘새로 그리기’ 표시가 붙은 ② · ⑤ · ⑦은 오늘 하지 않고 13:00에 날짜만 정한다(80분).<br>③ Present로 과업 두 개(ABC 반 답지 올리기, BCD 반이 올라가 있는지 보고 없으면 올리기)를 끝까지 눌러 보고 끊긴 연결을 잇는다(30분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — Figma A 섹션 (테스트 전 복사본은 왼쪽)</div><div style=\"display:flex;gap:8px;align-items:flex-start;padding:6px\"><div style=\"width:104px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면-테스트 전</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">오늘 반 목록</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">ABC          ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">BCD          ＋</div><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;\">CDE          ＋</div></div></div><div style=\"width:120px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">A-첫 화면 <span style=\"color:#fff;background:#0D99FF;border-radius:3px;padding:0 3px\">고침</span></div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><div style=\"background:#E5E5E5;color:#1F2937;border-radius:3px;padding:2px 4px;font-weight:700;\">오늘 반 목록</div><div style=\"border-left:3px solid #E0483D;padding:2px 4px;margin:2px 0;background:#fff\">ABC  ⚙<br>[＋ 시험 추가] [시험 없음]</div><div style=\"border-left:3px solid #E0483D;padding:2px 4px;margin:2px 0;background:#fff\">BCD  ⚙<br>[＋ 시험 추가] [시험 없음]</div><div style=\"border-left:3px solid #2E9E55;padding:2px 4px;margin:2px 0;background:#fff\">CDE  ⚙ · 올림</div></div></div><div style=\"font-size:9px;align-self:center;color:#374151;line-height:1.5\">고칠 것 그림<br>① 반 카드 ✓<br>③ 시험 추가<br>④ 시험 수정<br>⑥ 사진 크게 보기</div></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">고친 화면이 teuim 실제 앱과 같으면 된다. 오른쪽 목록은 Figma용_실제앱_추가수정_1219_예외추가.png의 ‘고칠 것’ 네 묶음</div></div><div class=\"step-block\" style=\"margin:0 0 10px\">Figma 조작 (따라 하기)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">①</span><b style=\"font-size:1.02em\">테스트 전 복사본 (10분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · Figma › Case01_시험앱 › wireframe 페이지 › A 섹션</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">고칠 화면 Frame 이름을 클릭해 선택 → Ctrl+D(Duplicate) → 복사본이 겹쳐 생긴다</li><li style=\"margin:3px 0;\">복사본을 왼쪽 빈 곳으로 끌어 놓는다</li><li style=\"margin:3px 0;\">레이어 패널에서 복사본 이름 더블클릭 → 끝에 -테스트 전 → Enter</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 원래 화면 왼쪽에 ‘○○-테스트 전’이 보이면 성공</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">③</span><b style=\"font-size:1.02em\">눌러 보기 (30분)</b></div><div style=\"display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px\"><span style=\"display:inline-block;padding:2px 8px;border-radius:999px;background:#F3F4F6;color:#374151;font-size:.85em;font-weight:700;white-space:nowrap\">어디 · 오른쪽 위 ▷(Present)</span> </div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">과업 1, 과업 2를 차례로 눌러 본다</li><li style=\"margin:3px 0;\">안 넘어가는 곳은 Esc → 오른쪽 Prototype 탭에서 그 버튼부터 다음 화면으로 연결선을 다시 끌어 잇는다</li><li style=\"margin:3px 0;color:#166534;font-weight:700\">✓ 두 과업이 끝 화면까지 가면 성공</li></ol></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 와이어 · 테스트 전 화면 나란히</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>고칠 것 네 묶음(① · ③ · ④ · ⑥)이 실제 앱과 같아졌는가, -테스트 전 복사본이 옆에 있는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/20 블록이다. 12/20 · 12/21을 못 해서 옮겼다(12/22 형진 님 확인).</p></section>",
      "acceptance": "고칠 것 네 묶음(① · ③ · ④ · ⑥)이 실제 앱과 같아졌는가, -테스트 전 복사본이 옆에 있는가.",
      "recordSections": {
       "general": [
@@ -11595,8 +11595,8 @@
     {
      "id": "w09u2",
      "label": "남은 와이어 ② 첫 화면 상태 3장 · 메뉴 · 달력 창",
-     "time": "10:10–11:00",
-     "minutes": 50,
+     "time": "22:00–23:00",
+     "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
@@ -11627,11 +11627,20 @@
       "html": false,
       "images": true
      }
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "수",
+   "week": 8,
+   "phase": "case01",
+   "title": "남은 와이어 ⑤ · ⑦",
+   "blocks": [
     {
      "id": "w09u3",
      "label": "남은 와이어 ⑤ 반 설정 · 고정 시험",
-     "time": "22:00–23:00",
+     "time": "08:00–09:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
@@ -11663,20 +11672,11 @@
       "html": false,
       "images": true
      }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "수",
-   "week": 8,
-   "phase": "case01",
-   "title": "남은 와이어 ⑦ · 시각 방향",
-   "blocks": [
+    },
     {
      "id": "w09u4",
      "label": "남은 와이어 ⑦ 예외 화면 6장",
-     "time": "08:00–09:00",
+     "time": "22:00–23:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
@@ -11708,11 +11708,20 @@
       "html": false,
       "images": true
      }
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "목",
+   "week": 8,
+   "phase": "case01",
+   "title": "시각 방향 · UI 키트 · 첫 화면 디자인",
+   "blocks": [
     {
-     "id": "w08d2b1",
+     "id": "w08d3b0",
      "label": "시각 방향",
-     "time": "22:00–23:00",
+     "time": "08:00–09:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
@@ -11765,20 +11774,11 @@
       "html": false,
       "images": true
      }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "목",
-   "week": 8,
-   "phase": "case01",
-   "title": "UI 키트 · 첫 화면 디자인",
-   "blocks": [
+    },
     {
-     "id": "w08d3b0",
+     "id": "w08d3b1",
      "label": "UI 키트 v1 만들기 (변수 · 글자 · 부품 3개)",
-     "time": "08:00–09:00",
+     "time": "09:00–10:00",
      "minutes": 60,
      "category": "build",
      "categoryLabel": "제작",
@@ -11833,10 +11833,10 @@
      }
     },
     {
-     "id": "w08d3b1",
+     "id": "w08d3b2",
      "label": "첫 화면 디자인 (A안 고해상도 1장)",
-     "time": "09:00–10:00",
-     "minutes": 60,
+     "time": "10:10–11:00",
+     "minutes": 50,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
@@ -11888,85 +11888,6 @@
      },
      "attachments": {
       "html": false,
-      "images": true
-     }
-    },
-    {
-     "id": "w08d3b2",
-     "label": "기록 정리 검토",
-     "time": "10:10–11:10",
-     "minutes": 60,
-     "category": "ai",
-     "categoryLabel": "AI 실습",
-     "instructions": [
-      "오늘 하는 것: 관찰 원문과 결과표를 AI로 비교해 빠진 관찰과 해석이 섞인 칸을 찾고, 원문을 보며 고친다.\n채용 연결: 관찰과 해석을 나누는 능력. 결과표에 사실만 있어야 개선 전·후 비교가 믿을 만해진다.",
-      "1단계 자료 준비 (5분 · 메모장 · Figma 캡처)\n익명 관찰 기록(줄 번호 붙이기)과 결과표를 메모장에 모은다\n· 올리기 전에: 실제 이름·전화번호·학생 정보는 지우거나 E · A · 학생1로 바꾼다",
-      "2단계 AI로 점검하기 (10분 · AI 채팅창)\n그대로 붙여 넣을 요청문:\n“아래는 관찰 기록 원문과 그걸 옮긴 결과표야. 결과표 칸마다 ① 원문에 근거가 있는지 ② 본 것이 아니라 해석·평가가 섞였는지(예: 헷갈려했다) ③ 원문에 있는데 표에 빠진 관찰을 표(칸 | 문제 | 원문 줄 번호)로 알려 줘.”",
-      "3단계 AI 지적 검토 (35분 · 시트 인터뷰 기록 · 가설 탭을 옆에 열고)\n| 칸 | AI 지적 | 원문 확인 | 고친 내용 |\n| A 9번 | 해석 섞임: ‘헷갈려했다’ | 12줄 | 같은 버튼을 3번 눌렀다 |\n· AI가 고친 문장을 그대로 쓰지 않는다. 받아들일지와 고친 문장은 내가 정한다",
-      "기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)\n→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다\n· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다"
-     ],
-     "output": "고친 결과표",
-     "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">표로 옮기다 보면 본 것 대신 내 해석을 적게 된다. 한 번 더 걸러 결과표에 사실만 남긴다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">오늘 하는 것: 관찰 원문과 결과표를 AI로 비교해 빠진 관찰과 해석이 섞인 칸을 찾고, 원문을 보며 고친다.<br>채용 연결: 관찰과 해석을 나누는 능력. 결과표에 사실만 있어야 개선 전·후 비교가 믿을 만해진다.</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">1단계 <span style=\"font-weight:600\">자료 준비 (5분 · 메모장 · Figma 캡처)</span></div>익명 관찰 기록(줄 번호 붙이기)과 결과표를 메모장에 모은다<br>· 올리기 전에: 실제 이름·전화번호·학생 정보는 지우거나 E · A · 학생1로 바꾼다</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">2단계 <span style=\"font-weight:600\">AI로 점검하기 (10분 · AI 채팅창)</span></div>그대로 붙여 넣을 요청문:<br>“아래는 관찰 기록 원문과 그걸 옮긴 결과표야. 결과표 칸마다 ① 원문에 근거가 있는지 ② 본 것이 아니라 해석·평가가 섞였는지(예: 헷갈려했다) ③ 원문에 있는데 표에 빠진 관찰을 표(칸 | 문제 | 원문 줄 번호)로 알려 줘.”</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">3단계 <span style=\"font-weight:600\">AI 지적 검토 (35분 · 시트 인터뷰 기록 · 가설 탭을 옆에 열고)</span></div><div style=\"display:flex;flex-direction:column;gap:8px;margin:6px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:8px 12px;background:#fff\"><div style=\"font-weight:800;margin-bottom:4px\">A 9번</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">AI 지적</span>해석 섞임: ‘헷갈려했다’</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">원문 확인</span>12줄</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">고친 내용</span>같은 버튼을 3번 눌렀다</div></div></div>· AI가 고친 문장을 그대로 쓰지 않는다. 받아들일지와 고친 문장은 내가 정한다</div><div class=\"step-block\" style=\"margin:0 0 10px\">기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)<br>→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다<br>· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 결과표</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/24 블록이다. 12/20 · 12/21을 못 해서 옮겼다(12/22 형진 님 확인).</p></section>",
-     "acceptance": "",
-     "recordSections": {
-      "general": [
-       {
-        "key": "prompt",
-        "label": "AI에 보낸 요청문(처음 보낸 글을 그대로 붙여 넣기, 다시 요청한 글은 아래에 이어서)",
-        "kind": "text"
-       },
-       {
-        "key": "status",
-        "label": "실행해서 기대 결과와 비교한 결과",
-        "kind": "status"
-       },
-       {
-        "key": "requests",
-        "label": "전체 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "fixes",
-        "label": "수정 요청 횟수",
-        "kind": "number"
-       },
-       {
-        "key": "minutesSpent",
-        "label": "걸린 시간(분)",
-        "kind": "number"
-       },
-       {
-        "key": "judgement",
-        "label": "직접 판단한 것과 확인하지 못한 것",
-        "kind": "text"
-       }
-      ],
-      "output": [
-       {
-        "key": "airec",
-        "label": "AI 활용 기록",
-        "kind": "table",
-        "columns": [
-         "적을 것",
-         "내용"
-        ],
-        "example": [
-         "",
-         ""
-        ],
-        "rows": 3,
-        "tip": "AI에 맡긴 일: 결과표 검토 · AI가 틀리거나 지나친 것: 원문 줄 번호를 잘못 댐 · 내가 내린 판단 · 근거: 원문으로 다시 찾아 고침",
-        "fixed": [
-         "AI에 맡긴 일",
-         "AI가 틀리거나 지나친 것",
-         "내가 내린 판단 · 근거"
-        ]
-       }
-      ]
-     },
-     "attachments": {
-      "html": true,
       "images": true
      }
     }
@@ -13738,6 +13659,85 @@
         ]
        }
       ]
+     }
+    },
+    {
+     "id": "w09d5b6",
+     "label": "기록 정리 검토",
+     "time": "19:30–20:30",
+     "minutes": 60,
+     "category": "ai",
+     "categoryLabel": "AI 실습",
+     "instructions": [
+      "오늘 하는 것: 관찰 원문과 결과표를 AI로 비교해 빠진 관찰과 해석이 섞인 칸을 찾고, 원문을 보며 고친다.\n채용 연결: 관찰과 해석을 나누는 능력. 결과표에 사실만 있어야 개선 전·후 비교가 믿을 만해진다.",
+      "1단계 자료 준비 (5분 · 메모장 · Figma 캡처)\n익명 관찰 기록(줄 번호 붙이기)과 결과표를 메모장에 모은다\n· 올리기 전에: 실제 이름·전화번호·학생 정보는 지우거나 E · A · 학생1로 바꾼다",
+      "2단계 AI로 점검하기 (10분 · AI 채팅창)\n그대로 붙여 넣을 요청문:\n“아래는 관찰 기록 원문과 그걸 옮긴 결과표야. 결과표 칸마다 ① 원문에 근거가 있는지 ② 본 것이 아니라 해석·평가가 섞였는지(예: 헷갈려했다) ③ 원문에 있는데 표에 빠진 관찰을 표(칸 | 문제 | 원문 줄 번호)로 알려 줘.”",
+      "3단계 AI 지적 검토 (35분 · 시트 인터뷰 기록 · 가설 탭을 옆에 열고)\n| 칸 | AI 지적 | 원문 확인 | 고친 내용 |\n| A 9번 | 해석 섞임: ‘헷갈려했다’ | 12줄 | 같은 버튼을 3번 눌렀다 |\n· AI가 고친 문장을 그대로 쓰지 않는다. 받아들일지와 고친 문장은 내가 정한다",
+      "기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)\n→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다\n· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다"
+     ],
+     "output": "고친 결과표",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">표로 옮기다 보면 본 것 대신 내 해석을 적게 된다. 한 번 더 걸러 결과표에 사실만 남긴다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">오늘 하는 것: 관찰 원문과 결과표를 AI로 비교해 빠진 관찰과 해석이 섞인 칸을 찾고, 원문을 보며 고친다.<br>채용 연결: 관찰과 해석을 나누는 능력. 결과표에 사실만 있어야 개선 전·후 비교가 믿을 만해진다.</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">1단계 <span style=\"font-weight:600\">자료 준비 (5분 · 메모장 · Figma 캡처)</span></div>익명 관찰 기록(줄 번호 붙이기)과 결과표를 메모장에 모은다<br>· 올리기 전에: 실제 이름·전화번호·학생 정보는 지우거나 E · A · 학생1로 바꾼다</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">2단계 <span style=\"font-weight:600\">AI로 점검하기 (10분 · AI 채팅창)</span></div>그대로 붙여 넣을 요청문:<br>“아래는 관찰 기록 원문과 그걸 옮긴 결과표야. 결과표 칸마다 ① 원문에 근거가 있는지 ② 본 것이 아니라 해석·평가가 섞였는지(예: 헷갈려했다) ③ 원문에 있는데 표에 빠진 관찰을 표(칸 | 문제 | 원문 줄 번호)로 알려 줘.”</div><div class=\"step-block\" style=\"margin:0 0 10px\"><div style=\"font-weight:800;font-size:1.05em;margin:12px 0 2px;padding-top:6px;border-top:2px solid #E5E7EB\">3단계 <span style=\"font-weight:600\">AI 지적 검토 (35분 · 시트 인터뷰 기록 · 가설 탭을 옆에 열고)</span></div><div style=\"display:flex;flex-direction:column;gap:8px;margin:6px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:8px 12px;background:#fff\"><div style=\"font-weight:800;margin-bottom:4px\">A 9번</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">AI 지적</span>해석 섞임: ‘헷갈려했다’</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">원문 확인</span>12줄</div><div style=\"margin:3px 0;line-height:1.5\"><span style=\"display:inline-block;font-size:.82em;color:#4B5563;background:#F3F4F6;border-radius:6px;padding:0 6px;margin-right:6px\">고친 내용</span>같은 버튼을 3번 눌렀다</div></div></div>· AI가 고친 문장을 그대로 쓰지 않는다. 받아들일지와 고친 문장은 내가 정한다</div><div class=\"step-block\" style=\"margin:0 0 10px\">기록 (5분 · 앱의 결과물 기입표 · 요청 횟수와 시간은 ‘확인·수정 기록’ 칸)<br>→ 아래 ‘결과물 기입표’의 「AI 활용 기록」에 적는다<br>· 이 기록이 쌓여 사례의 ‘AI를 어떻게 썼나’ 단락과 면접 답이 된다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 결과표</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/24 블록이다. 12/20 · 12/21을 못 해서 옮겼다(12/22 형진 님 확인). 12/24 오전이 디자인으로 차서 1/2 저녁으로 한 번 더 옮겼다(12/22 형진 님).</p></section>",
+     "acceptance": "",
+     "recordSections": {
+      "general": [
+       {
+        "key": "prompt",
+        "label": "AI에 보낸 요청문(처음 보낸 글을 그대로 붙여 넣기, 다시 요청한 글은 아래에 이어서)",
+        "kind": "text"
+       },
+       {
+        "key": "status",
+        "label": "실행해서 기대 결과와 비교한 결과",
+        "kind": "status"
+       },
+       {
+        "key": "requests",
+        "label": "전체 요청 횟수",
+        "kind": "number"
+       },
+       {
+        "key": "fixes",
+        "label": "수정 요청 횟수",
+        "kind": "number"
+       },
+       {
+        "key": "minutesSpent",
+        "label": "걸린 시간(분)",
+        "kind": "number"
+       },
+       {
+        "key": "judgement",
+        "label": "직접 판단한 것과 확인하지 못한 것",
+        "kind": "text"
+       }
+      ],
+      "output": [
+       {
+        "key": "airec",
+        "label": "AI 활용 기록",
+        "kind": "table",
+        "columns": [
+         "적을 것",
+         "내용"
+        ],
+        "example": [
+         "",
+         ""
+        ],
+        "rows": 3,
+        "tip": "AI에 맡긴 일: 결과표 검토 · AI가 틀리거나 지나친 것: 원문 줄 번호를 잘못 댐 · 내가 내린 판단 · 근거: 원문으로 다시 찾아 고침",
+        "fixed": [
+         "AI에 맡긴 일",
+         "AI가 틀리거나 지나친 것",
+         "내가 내린 판단 · 근거"
+        ]
+       }
+      ]
+     },
+     "attachments": {
+      "html": true,
+      "images": true
      }
     }
    ]
