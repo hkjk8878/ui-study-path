@@ -1717,9 +1717,9 @@ def first_screen_1221():
           + card('TPG · 5명', '', '✓ 오늘 시험 없음', dim=True))
     lo = _g('반 검색') + _g('TWC   ＋') + _g('TPA   ＋') + _g('TPH   ＋')
     sec = (f'<div style="display:flex;gap:8px;align-items:flex-start;padding:6px">'
-           + _wf('A-첫 화면 (wireframe)', lo, 96) + '<div style="align-self:center;font-size:14px">→</div>'
-           + _wf('첫 화면-기본 (디자인)', hi, 170, hl=True, tag_='새로'))
-    return (win('다 된 모습 — 디자인 페이지의 첫 화면-기본', sec, '캔버스')
+           + _wf('시험 목록-기본 (wireframe)', lo, 96) + '<div style="align-self:center;font-size:14px">→</div>'
+           + _wf('시험 목록-기본 (디자인 페이지)', hi, 170, hl=True, tag_='새로'))
+    return (win('다 된 모습 — 디자인 페이지의 시험 목록-기본', sec, '캔버스')
             + caption('반 카드는 component 페이지 card-class를 복제한 키트 쪽 card-class 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
 
 
@@ -1769,11 +1769,11 @@ def wire_edge_1221():
 @mini('state_design_1222')
 def state_design_1222():
     sec = ('<div style="display:flex;gap:8px;align-items:flex-start;padding:6px">'
-           + _wf('A-첫 화면-수업 없음', _g('12월 ▾', True) + _g('이 날은 수업이 없어요', h=60, center=True), 96)
+           + _wf('시험 목록-수업 없음 (wireframe)', _g('12월 ▾', True) + _g('이 날은 수업이 없어요', h=60, center=True), 96)
            + '<div style="align-self:center">→</div>'
-           + _wf('첫 화면-수업 없음', '<b>2026년 12월 ▾</b><div style="background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280">반 검색</div>'
+           + _wf('시험 목록-수업 없음 (디자인)', '<b>2026년 12월 ▾</b><div style="background:#F3F4F6;border-radius:4px;padding:2px 4px;color:#6B7280">반 검색</div>'
                  '<div style="text-align:center;color:#6B7280;padding:24px 0">이 날은 수업이 없어요</div>', 120, hl=True, tag_='디자인'))
-    return win('다 된 모습 — 와이어 → 디자인 (② 다섯 장 모두 같은 방식)', sec, '캔버스') + caption('디자인 페이지 화면 이름은 A- 없이. 색 · 글자는 키트 변수와 스타일만')
+    return win('다 된 모습 — 와이어 → 디자인 (첫 화면 상태 화면 모두 같은 방식)', sec, '캔버스') + caption('디자인 페이지에서도 Frame 이름은 형진 님 wireframe 이름 그대로. 색 · 글자는 키트 변수와 스타일만')
 
 @mini('state_design_1229')
 def state_design_1229():
@@ -1794,3 +1794,50 @@ def compare_1222():
     c = ('<div style="padding:4px 8px 8px;font-size:9px;border-left:3px solid #7C3AED;margin:0 8px 8px">한 줄 결론: 다른 앱은 올리는 곳이 메뉴 안쪽에 있어 몇 번 더 눌러야 했다. 그래서 A안은 그날 반 목록에서 바로 올리게 했다.</div>')
     return (win('다 된 모습 — 비교표와 한 줄 결론 (사진 올리기 단계 칸은 생략해 보임)', g + c, '채팅')
             + caption('칸 내용은 예시다. 직접 써 본 캡처 번호, 못 본 건 ‘추측:’. 형식은 CASE01/비슷한서비스_비교_방법_예시.png'))
+
+
+# ═════════════ 12/21 밤 점검 — 12/23 핵심 화면 · 중간 점검 (형진 님 Frame 이름: CASE01/와이어바꿀것/*.png) ═════════════
+@mini('core_screens_1223')
+def core_screens_1223():
+    inp = 'border:1px solid #D1D5DB;border-radius:4px;padding:2px 4px;background:#fff'
+    chipd = 'background:#111;color:#fff;border-radius:8px;padding:0 4px'
+    chipo = 'border:1px solid #D1D5DB;border-radius:8px;padding:0 4px'
+    btn = 'background:#111;color:#fff;border-radius:4px;padding:3px;text-align:center;font-weight:700'
+    add = ('<b>‹ TWC 시험 추가</b>'
+           f'<div>어느 시험에 넣을까요<div style="{inp}">매주 · 뜯중 1200 Day 1 · 영단어만 쓰기</div></div>'
+           f'<div>날짜 <span style="{chipd}">12/21(월)</span> <span style="{chipo}">12/23(수)</span></div>'
+           '<div>답안지 <span style="display:inline-block;border:1px dashed #9CA3AF;border-radius:4px;width:34px;height:30px;text-align:center;line-height:30px">＋</span></div>'
+           f'<div style="{btn}">올리기</div>')
+    edit = ('<b>‹ TWC 시험 수정</b>'
+            '<div style="color:#6B7280">2026-12-21(월)</div>'
+            f'<div><b>매주 시험</b><br>뜯중 1200 Day 1<div style="{inp}">다음 수업으로 미루기</div><div style="{inp}">한동안 쉬기</div></div>'
+            f'<div style="{btn}">저장</div>')
+    re_ = ('<b>‹ TPH 재시험 추가</b>'
+           f'<div>날짜 <span style="{chipd}">12/23(수)</span></div>'
+           f'<div>학생 <span style="{chipd}">김하나 ✓</span> <span style="{chipo}">박세나</span></div>'
+           f'<div style="{btn}">추가</div>')
+    sec = ('<div style="display:flex;gap:6px;padding:6px;align-items:flex-start">'
+           + _wf('시험 추가-기본', add, 108, hl=True) + _wf('시험 수정-기본', edit, 104, hl=True) + _wf('재시험-추가', re_, 96, hl=True) + '</div>')
+    return (win('다 된 모습 — 디자인 페이지에 세 장 (키트 부품 · 변수만)', sec, '캔버스')
+            + caption('Frame 이름은 형진 님 wireframe 이름 그대로. 칸 모양과 문구는 CASE01/와이어바꿀것 그림 기준 예시이고, 긴 교재 이름(워드마스터 중등 베이직 Day 1 · 영단어만 쓰기)으로 넘침을 본다'))
+
+@mini('heuristic_1223')
+def heuristic_1223():
+    g = _grid(['원칙 (뜻)', '어느 화면 · 질문', 'AI 판정', '형진 님'],
+              [['상태 가시성 (지금 어떤지 바로 보이나)', '시험 목록-기본 · 올렸는지 띠 색만으로 아나', '통과', '맞음'],
+               ['오류 방지 (실수를 미리 막나)', '시험 추가-기본 · 날짜 없이 올리기가 눌리나', '고칠 것', ('고침: 날짜 없으면 올리기 꺼짐', 'color:#15803D;font-weight:700')],
+               ['일관성 (같은 건 같은 모양인가)', '시험 수정-기본 · 저장 버튼이 시험 추가와 같은 부품인가', '고칠 것', ('아님: 일부러 다름(이유 한 줄)', 'color:#B45309')]],
+              '1.2fr 1.4fr 52px 1fr', 8.5)
+    return (win('다 된 모습 — 점검표 (AI 초안 → 형진 님 판단)', g, '채팅')
+            + caption('AI 판정을 그대로 받지 않고, 고친 것과 안 고친 이유를 남긴다. 이 줄이 사례 페이지 ‘어떻게 다듬었나’ 근거다. 내용은 예시'))
+
+@mini('toss_settings_1223')
+def toss_settings_1223():
+    hd = '<div style="font-size:8px;color:#6B7280;padding:3px 2px 1px">{}</div>'
+    it = lambda t: f'<div style="display:flex;justify-content:space-between;padding:2px 3px;border-radius:3px;border:1.5px dashed #7C3AED;background:#fff"><span>{E(t)}</span><span>›</span></div>'
+    dv = '<div style="height:5px;background:#F3F4F6;margin:2px -4px"></div>'
+    body = ('<b>전체</b>' + hd.format('section-title · 내 정보') + it('계좌 관리') + it('알림 설정') + dv
+            + hd.format('section-title · 보안') + it('비밀번호 바꾸기') + it('로그인 기록'))
+    sec = '<div style="display:flex;gap:10px;padding:6px;align-items:flex-start">' + _wf('설정(전체 메뉴)-기본', body, 130, hl=True) + (
+        '<div style="font-size:9px;line-height:1.5;padding-top:14px">점선 = ◇ list-item (Instance)<br>회색 굵은 줄 = divider<br>작은 회색 글자 = section-title<br>메뉴 이름은 예시</div></div>')
+    return win('다 된 모습 — 묶음 제목 · 행 · 구분선이 반복되는 설정 목록', sec, '캔버스')

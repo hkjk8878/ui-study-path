@@ -435,6 +435,7 @@ def apply(weeks):
     week7q(weeks)   # 12/19 밤 점검: 12/20 최신 예외추가 그림 · 남은 화면 요청문, 12/21 하루 전부 새 형식(시각 방향 · 키트 처음 만들기 · 첫 화면 · 토스 tab-group)
     week7r(weeks)   # 12/19 20시 형진 님: 와이어 다 그리고 디자인 → 12/21 남은 와이어 ② · ⑤ · ⑦, 디자인 하루씩 뒤로, 겹치는 블록 자리 사용, 하루 제목
     week7s(weeks)   # 12/20 밤 점검: 12/21 · 12/22 블록을 12/20 Figma 이름표(1220_이름표.png) 실제 이름에, 키트 페이지 · search-field · card-class 복제
+    week7t(weeks)   # 12/21 밤 점검: 형진 님 실제 Frame 이름(CASE01/와이어바꿀것/*.png, 시험 목록-기본 등)으로 12/22 첫 화면 · 12/23 하루 전부 · 12/29 · 1/6 상태 디자인
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -4918,3 +4919,128 @@ def week7s(weeks):
             ['②', 'card-class 디자인 (25분)', '어디: component 페이지 → 키트 페이지 ¶ card-class 세트(보라 점선 테두리) 이름 클릭 → Ctrl+D → 복제본을 Ctrl+X → 키트 페이지 빈 곳 Ctrl+V ¶ 복제본 띠 사각형 Fill 칸 점 4개 아이콘 → status=danger는 background/danger/default, success · warning도 같은 방법, neutral은 띠 없이 바탕 gray/100 ¶ 글자는 반 이름 heading/medium, 나머지 body/small ¶ 첫 화면-기본의 반 카드를 골라 오른쪽 맨 위 Instance 이름 ▾(Swap instance) → 키트 페이지 쪽 card-class → 반마다 status 값을 고른다 ¶ 키트 페이지 card-class의 네 가지 상태가 띠 색으로 다 보이면 성공']),
         '확인 (고해상도 화면 확인 기입표)\n| 확인할 것 | 통과 기준 |\n| 색 | 카드를 모두 선택했을 때 오른쪽 Selection colors에 변수 이름만 보인다(hex 숫자가 보이면 연결 안 된 것) |\n| 간격 | Padding · Gap 칸이 space 변수 상자(8 · 16 · 24)다 |\n| 긴 데이터 | 반 이름 TPD+TPD-1 · 시험 제목 두 줄에서 잘리거나 넘치지 않는다 |')
     fs.chk = '첫 화면-기본이 키트 변수와 스타일만 쓰고, card-class 네 가지 상태가 다 보이는가.'
+
+
+def week7t(weeks):
+    # 12/21 밤 점검: 12/20 밤(23시)~12/21 Figma 스터디에서 형진 님 실제 Frame 이름 기준 그림이 새로 나옴
+    # (CASE01/와이어_바꿀것_형진님이름기준_1220.png → 12/21 CASE01/와이어바꿀것/ 10장). 형진 님 wireframe Frame 이름은
+    # ‘시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 · 반 설정-기본 …’(A- 붙인 이름 아님).
+    # 12/22 첫 화면 디자인 · 12/23 하루 전부 · 12/29 · 1/6 상태 디자인 화면 이름을 이 이름에 맞춘다.
+    def day(d): return _day(weeks, d)
+    def find(date, t):
+        for b in day(date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    def rep(b, pairs):
+        out = []
+        for x in b.steps:
+            if isinstance(x, str):
+                for a, z in pairs:
+                    x = x.replace(a, z)
+            out.append(x)
+        b.steps = tuple(out)
+    PL = '포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달'
+    WP = 'Figma › Case01_시험앱 › wireframe 페이지 › 피드백 후 섹션'
+
+    # ── 12/22 ──
+    vd = find('2026-12-22', '08:00')
+    vd.form_fix = dict(getattr(vd, 'form_fix', {}) or {}, **{'제작 기록': {
+        'example': ['시각 방향 Frame', 'Case01_시험앱 › 디자인 › 시각 방향', '키워드 3개 · 캡처 3장', '']}})
+    kt = find('2026-12-22', '09:00')
+    rep(kt, [('반 카드(card)는 10:10에 첫 화면을 만들며 만든다', '반 카드는 10:10에 component 페이지의 card-class를 복제해 쓴다')])
+    assert any('card-class를 복제해' in x for x in kt.steps if isinstance(x, str))
+    fs = find('2026-12-22', '10:10')
+    rep(fs, [
+        ('① wireframe 페이지 피드백 후 섹션의 A-첫 화면을 디자인 페이지로 복제하고 이름을 ‘첫 화면-기본’으로 바꾼다(5분).',
+         '① wireframe 페이지 피드백 후 섹션의 시험 목록-기본(CASE01/와이어바꿀것/1_있는화면바꾸기_1.png대로 고친 것)을 디자인 페이지로 복제한다. Frame 이름은 그대로 둔다(5분).'),
+        ('A-첫 화면 Frame 이름 클릭 → Ctrl+C', '시험 목록-기본 Frame 이름 클릭 → Ctrl+C'),
+        (' ¶ 레이어 패널 이름 더블클릭 → 첫 화면-기본 → Enter ¶ 디자인 페이지에 첫 화면-기본이 보이면 성공', ' ¶ 디자인 페이지에 시험 목록-기본이 보이면 성공'),
+        ('첫 화면-기본의 반 카드', '디자인 페이지 시험 목록-기본의 반 카드'),
+    ])
+    assert not any('A-첫 화면' in x or '첫 화면-기본' in x for x in fs.steps if isinstance(x, str)), fs.steps
+    fs.chk = '디자인 페이지의 시험 목록-기본이 키트 변수와 스타일만 쓰고, card-class 네 가지 상태가 다 보이는가.'
+    fs.out = '시험 목록-기본 디자인 (card-class status 4가지)'
+    fs.form_fix = dict(getattr(fs, 'form_fix', {}) or {}, **{'고해상도 화면 확인': {'example': ['시험 목록-기본', '없음', '○', '○', '']}})
+
+    # ── 12/23 08:00 핵심 화면 ──
+    kc = find('2026-12-23', '08:00')
+    kc.title = '핵심 화면 디자인 (시험 추가 · 시험 수정 · 재시험 추가)'
+    kc.purpose_label = '목적'
+    kc.place = PL + ' (핵심 화면 디자인)'
+    kc.why = '선생님이 답지를 올리고 고치는 세 화면을 어제 만든 키트로 디자인한다. 첫 화면만 디자인된 것보다 과업 흐름 전체가 같은 규칙으로 보여야 포트폴리오 완성도가 보이고, 화면 디자인은 신입이 직접 손으로 보여 줘야 하는 결과물이다.'
+    kc.steps = (
+        '① wireframe 페이지 피드백 후 섹션의 시험 추가-기본 · 시험 수정-기본 · 재시험-추가를 디자인 페이지로 복제한다. Frame 이름은 그대로 둔다(5분).\n'
+        '② 키트에 없는 부품부터 만든다. 입력칸은 text-field, 사진 추가 칸은 photo-item으로 키트 페이지에 만들고, 세 화면의 회색 상자를 이 부품과 button · chip, 텍스트 스타일로 바꾼다(90분).\n'
+        '③ 가장 긴 교재 이름(워드마스터 중등 베이직 Day 1 · 영단어만 쓰기)과 사진 3장으로 채워 넘치거나 잘리는 곳을 고치고, 아래 기입표에 세 화면을 적는다(25분).',
+        '다 된 모습\n그림:core_screens_1223',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제해 옮기기 (5분)', f'어디: {WP} ¶ 시험 추가-기본 이름 클릭 → Shift+클릭으로 시험 수정-기본 · 재시험-추가 → Ctrl+C ¶ 왼쪽 Pages에서 디자인 → 시험 목록-기본 오른쪽 빈 곳 클릭 → Ctrl+V ¶ 디자인 페이지에 세 장이 보이면 성공'],
+            ['②-1', 'text-field · photo-item 부품 (30분)', '어디: 캔버스 › 키트 페이지 ¶ text-field: T로 label(예: 교재 · 범위) → F로 input 상자 → 안에 T로 placeholder(예: English bus5 / unit5) → input Fill 칸 점 4개 아이콘 → background/surface/default · Stroke 1 · Corner radius radius/200 → label과 input을 Shift+클릭 → Shift+A → 방향 ↓ · Gap space/200 → 레이어 이름 text-field → Ctrl+Alt+K ¶ photo-item: F로 72×72 상자 → 가운데 T로 ＋ → 레이어 이름 photo-item → Ctrl+Alt+K → 오른쪽 Properties 옆 + → Variant → 속성 이름 state, 값 empty → + (Add variant) → 값 filled(사진 자리 회색) ¶ 레이어 패널에 ◆ text-field · ❖ photo-item이 보이면 성공'],
+            ['②-2', '화면에 끼우기 (60분)', '어디: 캔버스 › 디자인 페이지 ¶ 회색 입력 상자 선택 → Delete → 왼쪽 Assets 탭(Alt+2)에서 ◆ text-field를 끌어 같은 자리 파란 가로선에서 놓기 → label 글자 더블클릭해 바꾸기 ¶ 사진 칸은 photo-item, 아래 버튼은 button(variant=primary), 날짜와 학생 이름은 chip으로 같은 방법 ¶ 세 화면을 모두 선택했을 때 오른쪽 Selection colors에 hex 숫자가 없으면 성공']),
+    )
+    kc.chk = '세 화면이 키트 부품 · 변수 · 텍스트 스타일만 쓰고, 긴 교재 이름에서도 넘치지 않는가.'
+    kc.out = '핵심 화면 3장 (시험 추가-기본 · 시험 수정-기본 · 재시험-추가)'
+    kc.guide = ''
+    kc.form_fix = dict(getattr(kc, 'form_fix', {}) or {}, **{'고해상도 화면 확인': {'example': ['시험 추가-기본', '없음', '○', '○', '']}})
+
+    # ── 12/23 10:10 중간 자체 점검 ──
+    hc = find('2026-12-23', '10:10')
+    hc.purpose_label = '목적'
+    hc.place = PL + ' (다듬은 과정 · 고친 점)'
+    hc.why = '선생님 테스트 전에 뻔한 문제를 혼자 걸러 낸다. AI가 먼저 점검하고 형진 님이 맞는지 판단해 고친 점을 남기면, 사례 페이지의 “어떻게 다듬었나” 근거가 된다.'
+    hc.steps = (
+        '① 디자인 페이지의 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본을 PNG로 내보내 채팅에 붙이고, 아래 요청문을 그대로 보낸다(10분).\n'
+        '② AI 점검표에서 맞다고 보는 줄만 Figma에서 고친다. 아니라고 보는 줄은 왜 그대로 두는지 한 줄 남긴다(30분).\n'
+        '③ 아래 점검표 기입표에 원칙마다 판정과 고친 점을 적는다. 고치기 전후를 나란히 놓은 그림은 AI에게 맡긴다(10분).',
+        '휴리스틱이란\n닐슨(Nielsen)이 정리한 사용성 원칙 10가지다. 오늘은 그중 세 가지만 본다. 상태 가시성은 지금 어떤 상태인지 화면에서 바로 보이는가(예: 올렸는지 반 카드 띠 색으로 안다), 오류 방지는 실수를 미리 막는가(예: 날짜를 안 고르면 올리기가 안 눌린다), 일관성은 같은 일을 같은 모양으로 하는가(예: 저장 버튼이 화면마다 같은 button 부품이다).',
+        '그대로 붙여 넣을 요청문\n“붙인 세 장은 학원 선생님이 폰으로 시험 답지를 올리는 앱의 시험 목록-기본, 시험 추가-기본, 시험 수정-기본 화면이야. 닐슨 휴리스틱 중 상태 가시성, 오류 방지, 일관성 세 가지로만 점검해서 표로 줘. 칸은 원칙, 화면 이름, 질문, 판정(통과 · 고칠 것), 고칠 방법 한 줄. 화면에서 안 보이는 건 ‘추측:’을 붙이고, 원칙마다 두 줄 이내로.”',
+        '다 된 모습\n그림:heuristic_1223',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', 'PNG로 내보내기 (3분)', '어디: Figma › Case01_시험앱 › 디자인 페이지 ¶ 시험 목록-기본 이름 클릭 → Shift+클릭으로 시험 추가-기본 · 시험 수정-기본 ¶ 오른쪽 패널 맨 아래 Export 옆 + → 형식 PNG · 크기 1x → Export 3 layers ¶ 내려받은 PNG 세 장을 채팅 칸에 끌어 놓으면 성공']),
+    )
+    hc.chk = '세 원칙마다 판정과 고친 점(또는 그대로 둔 이유)이 한 줄씩 있는가.'
+    hc.out = '점검표 · 고친 점'
+    hc.guide = ''
+    hc.form_fix = dict(getattr(hc, 'form_fix', {}) or {}, **{'점검표': {
+        'columns': ['원칙', '화면 · 질문', '판정 · 고친 점'],
+        'example': ['', '시험 추가-기본 · 날짜 없이 올리기가 눌리나', '고침: 날짜 없으면 올리기 꺼짐']}})
+
+    # ── 12/23 22:00 따라 만들기 12 (고정 extra, 시간 그대로 · 새 형식) ──
+    cp = find('2026-12-23', '22:00')
+    cp.purpose_label = '목적'
+    cp.place = '연습용 (포트폴리오에는 넣지 않음)'
+    cp.why = '설정 화면처럼 묶음 제목과 행, 구분선이 되풀이되는 목록을 같은 값으로 다시 만들면, 반복 부품과 묶음 사이 간격을 손으로 익힌다.'
+    rest = [x for x in cp.steps if isinstance(x, str) and (x.startswith('순서표') or x.startswith('막히면'))]
+    assert len(rest) == 2, rest
+    ls = rest[0].split('\n')
+    i4 = next(k for k, l in enumerate(ls) if l.startswith('| ④ |'))
+    ls.insert(i4 + 1, '| ④-2 | 묶음 section · 구분선 divider | 어디: 캔버스 › 설정(전체 메뉴)-기본 안 ¶ 왜: 묶음 제목과 행을 한 Frame으로 묶어 두면 묶음 사이 간격을 한 번에 바꿀 수 있다 '
+              '¶ 묶음 제목 글자와 그 아래 ◇ list-item들을 Shift+클릭 → Shift+A → 방향 ↓ · Gap 0 → 레이어 이름 section, 묶음 제목 글자 이름은 section-title '
+              '¶ 묶음 사이에 R로 사각형 → W 칸 ▾ → Fill container · H 칸 → 잰 두께 → 레이어 이름 divider '
+              '¶ section · divider · section 순서가 캡처와 같으면 성공 (④ 시간 안에서) |')
+    rest[0] = '\n'.join(ls).replace('순서표', 'Figma 조작 (따라 하기)', 1)
+    cp.steps = (
+        '① 토스 ‘설정(전체 메뉴)’ 화면을 캡처해 Figma에 놓고, 여백과 행 높이, 묶음 사이 간격, 글자 크기를 잰다. 이름이나 계좌가 보이면 다른 글자로 바꿔 쓴다.\n'
+        '② 메뉴 한 줄을 list-item 부품으로 만들고, 묶음 제목(section-title)과 행, 구분선(divider)을 위에서부터 쌓아 화면을 똑같이 만든다.\n'
+        '③ 내 화면을 캡처 위에 50%로 겹쳐 보고, 다른 곳을 고친 뒤 기입표에 원본과 내 값을 적는다.',
+        '다 된 모습\n그림:toss_settings_1223',
+        '만들 구조\n' + T(['Frame', 'Auto layout 방향', 'W', 'H', '안에 들어가는 것'],
+            ['설정(전체 메뉴)-기본', 'Vertical ↓', '390', '844', 'header · section · divider · section …'],
+            ['section', 'Vertical ↓', 'Fill', 'Hug', 'section-title · list-item 여러 개'],
+            ['list-item (부품)', 'Horizontal →', 'Fill', 'Hug', '메뉴 이름(W Fill) · › 글자'],
+            ['divider (사각형)', '–', 'Fill', '잰 두께', '묶음 사이 회색 띠']),
+        *rest,
+    )
+    cp.guide = ''
+
+    # ── 12/29 · 1/6 상태 화면 디자인: 형진 님 Frame 이름으로 ──
+    st1 = find('2026-12-29', '22:00')
+    rep(st1, [('① 12/21에 그린 A-첫 화면-수업 없음 · 검색 없음 · 공휴일 3장을 디자인 페이지로 복제하고 이름 앞의 A-를 뺀다.',
+               '① wireframe 페이지 피드백 후 섹션의 시험 목록-수업 없음 · 시험 목록-빈 화면 · 시험 목록-공휴일 3장을 디자인 페이지로 복제한다. Frame 이름은 그대로 둔다.'),
+              ('12/22에 만든 첫 화면-기본의', '12/22에 디자인한 시험 목록-기본의')])
+    assert not any('A-첫 화면' in x for x in st1.steps if isinstance(x, str)), st1.steps
+    st2 = find('2027-01-06', '08:00')
+    rep(st2, [('① 12/21에 그린 예외 여섯 장(시험 추가-같은 시험 · 시험 추가-빠짐 · 시험 수정-같은 날 · 시험 추가-실패 · 첫 화면-저장 실패 · 첫 화면-연결 실패)',
+               '① wireframe 페이지 피드백 후 섹션의 예외 화면 여섯 장(시험 추가-같은 시험 · 시험 추가-날짜 빠짐 · 시험 수정-같은 날 · 시험 추가-실패 · 시험 목록-저장 실패 · 시험 목록-연결 실패)'),
+              ('12/21에 만든 banner · save-bar · toast 부품', '와이어에서 쓴 안내 상자 · 아래 저장 띠 · toast 부품')])
+    assert any('시험 목록-저장 실패' in x for x in st2.steps if isinstance(x, str)), st2.steps
