@@ -1883,3 +1883,22 @@ def wire_edge_1223():
              ('시험 목록-저장 실패', top + _g('반 검색') + _g('TWC · 5명') + _g('TPG · 5명') + f'<div style="{org};margin-top:auto">⚠ 저장이 안 됐어요 · 자동으로 다시 저장 중 <b>[지금 다시]</b></div>')]
     return (win('다 된 모습 — 피드백 후 섹션 예외 화면 6장', _wrow(names, 104), '캔버스')
             + caption('장마다 색이 있는 곳만 바뀐다. 문구는 와이어바꿀것 폴더의 그림에 있는 것 그대로'))
+
+
+@mini('wire_weekly_1223')
+def wire_weekly_1223():
+    on = 'background:#111;color:#fff;border-radius:3px;padding:0 3px'
+    off = 'border:1px solid #9CA3AF;border-radius:3px;padding:0 3px'
+    box = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px'
+    note = 'color:#6B7280'
+    add = _g('‹ TPV 시험추가', True)
+    ed = _g('‹ TPV 시험수정', True)
+    wk = f'<div><b>매주 시험</b><br>워드마스터 Day 1 · 영단어만</div>'
+    names = [('시험 추가-매주 시험', add + f'<div><b>어느 시험에 넣을까요</b><br><span style="{off}">매주 · 워드마스터 Day 1</span><br><span style="{on}">＋ 새 시험</span></div>' + _g('날짜 칩 4개') + _g('답안지')),
+             ('시험 추가-매주 고름', add + f'<div><b>어느 시험에 넣을까요</b><br><span style="{on}">매주 · 워드마스터 Day 1</span><br><span style="{off}">＋ 새 시험</span></div>' + '<div>날짜<br><b>2026-12-21(월)</b></div>' + _g('답안지')),
+             ('시험 수정-매주', ed + '<div>날짜 2026-12-21(월)</div>' + wk + f'<div style="{box}">다음 수업으로 미루기</div><div style="{box}">한동안 쉬기</div>' + _g('메모 · 범위')),
+             ('시험 수정-쉬기', ed + wk + f'<div style="{note}">언제부터 다시 보나요?</div><div style="{box}">2027-01-04(월) ▦</div>' + '<div style="display:flex;gap:3px"><div style="flex:1">' + _g('취소', center=True) + '</div><div style="flex:1">' + _g('이 날부터 다시 보기', dark=True, center=True) + '</div></div>'),
+             ('시험 수정-미룸', ed + wk + f'<div style="{note}">이 날: 다음 수업으로 미뤘어요</div><div style="{box}">원래대로 이 날 보기</div>'),
+             ('재시험-수정', _g('‹ TPH 재시험 수정', True) + f'<div><b>재시험 날짜</b><br><span style="{off}">12/21</span> <span style="{on}">12/23</span> <span style="{off}">12/28</span></div><div style="{note}">본 시험(12/21)은 그대로 두고, 이 재시험 날짜만 바뀌어요.</div>' + _g('답지') + '<div style="color:#E0483D;text-align:center">재시험 삭제</div>')]
+    return (win('다 된 모습 — 피드백 후 섹션 Frame 6장', _wrow(names, 104), '캔버스')
+            + caption('매주 시험이 있는 반만 나오는 화면이다. 실제 앱 그림: Figma용_실제앱_추가수정_1219.png ③ · ④, 재시험-수정은 와이어바꿀것 폴더 1_있는화면바꾸기_4.png'))
