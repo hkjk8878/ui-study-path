@@ -438,6 +438,7 @@ def apply(weeks):
     week7t(weeks)   # 12/21 밤 점검: 형진 님 실제 Frame 이름(CASE01/와이어바꿀것/*.png, 시험 목록-기본 등)으로 12/22 첫 화면 · 12/23 하루 전부 · 12/29 · 1/6 상태 디자인
     week7u(weeks)   # 12/22 00:05 형진 님: 12/20 · 12/21 못 함 + 12/23~27 시간 적음 → 12/29 테스트는 실제 앱으로, Figma 나머지는 1/1~1/9, 공부 블록은 1/10~1/24 주말 오후
     week7v(weeks)   # 12/22 00:11 형진 님: 12/22 오전은 9시까지만 → 와이어 하루 두 칸씩, 디자인 셋 12/24, 기록 정리 검토 1/2 저녁
+    week7w(weeks)   # 12/22 밤 점검: 12/23 남은 와이어 ⑤ · ⑦을 형진 님 실제 Frame 이름 · 문구로, 12/24 키트는 있는 부품 복제 · 변수 창 새 위치 · card-class status 실제 값
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -5193,3 +5194,98 @@ def week7v(weeks):
     day('2026-12-24').title = '시각 방향 · UI 키트 · 첫 화면 디자인'
     for d_ in ('2026-12-22', '2026-12-23', '2026-12-24', '2027-01-02'):
         day(d_).blocks.sort(key=lambda b: b.t)
+
+
+def week7w(weeks):
+    # 12/22 밤 점검: 12/23 두 블록은 12/21 블록 복사본이라 옛 이름(A-반 설정, A-첫 화면-저장 실패 …)과 옛 그림(1220_이름표)이 남아 있었다.
+    # 형진 님 wireframe 실제 이름 · 문구(CASE01/와이어바꿀것/*.png)로 다시 쓴다. 이미 있는 화면(학생 메뉴-기본 · 재시험-추가 · 시험 추가-실패)은 새로 그리지 않는다.
+    # 12/24: component 페이지에 이미 있는 button · search-field를 키트에서 처음부터 다시 만들지 않게, 변수 창 여는 곳은 왼쪽 막대 Variables(Figma Learn).
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    DIR = '프로젝트 파일 CASE01 › 와이어바꿀것 폴더'
+    WP = 'wireframe 페이지 › 피드백 후 섹션'
+
+    # ── 12/23 08:00 ⑤ ──
+    b = find('2026-12-23', '08:00')
+    b.title = '남은 와이어 ⑤ 반 설정 · 고정 시험'
+    b.steps = (
+        f'① 반 설정-기본에 두 가지를 더한다. 학생 이름 아래에 ‘새 학생 이름’ 칸과 [추가], 그 아래에 고정 시험 카드와 [＋ 고정 시험 추가]다. {DIR}의 1_있는화면바꾸기_5.png를 보고 그린다(20분).\n'
+        '② 고정 시험-만들기를 그리고, 복제해서 고정 시험-수정을 만든다. 수정에만 맨 아래에 빨간 글자 ‘이 고정 시험 그만하기’를 넣는다. 같은 폴더의 2_새로추가_3.png를 보고 그린다(30분).\n'
+        '③ 반 카드 톱니 → 반 설정-기본 → 고정 시험-만들기 · 고정 시험-수정으로 눌러서 가게 잇는다. 학생 메뉴-기본과 재시험-추가는 이미 있으니 새로 그리지 않는다(10분).',
+        '다 된 모습\n그림:wire_class_1223',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '고정 시험 카드 (15분)', '어디: Figma › Case01_시험앱 › component 페이지 ¶ F로 상자를 그리고 안에 T로 교재 이름, 요일, ‘수정 ›’을 쓴다 ¶ 상자를 선택하고 Shift+A → 레이어 이름 card-fixed-exam → Ctrl+Alt+K ¶ wireframe 페이지로 돌아와 Assets 탭(Alt+2)에서 card-fixed-exam을 반 설정-기본의 학생 칸 아래로 끌어 놓는다 ¶ 학생 칸 아래에 고정 시험 카드가 보이면 성공'],
+            ['②', '고정 시험 2장 (30분)', f'어디: {WP} ¶ 시험 추가-기본 이름 클릭 → Ctrl+D → 복제본 이름 고정 시험-만들기 ¶ 안의 칸을 교재, 요일, 종류, 다음 시험 순서로 바꾼다. 고르는 칸은 날짜 칩에 쓴 button을 복제해 글자만 바꾼다 ¶ 고정 시험-만들기 이름 클릭 → Ctrl+D → 복제본 이름 고정 시험-수정 → 맨 아래에 T로 ‘이 고정 시험 그만하기’(빨강) ¶ 두 장이 나란히 있고 수정에만 빨간 글자가 보이면 성공'],
+            ['③', '화면 잇기 (10분)', '어디: 오른쪽 패널 Prototype 탭 ¶ 시험 목록-기본의 반 카드 톱니 선택 → 가장자리 ＋를 반 설정-기본으로 끌기 ¶ 반 설정-기본의 ‘＋ 고정 시험 추가’는 고정 시험-만들기로, 카드의 ‘수정 ›’은 고정 시험-수정으로 같은 방법 ¶ ▷(Present)에서 톱니부터 고정 시험-수정까지 가면 성공']))
+    b.out = '반 설정-기본 · 고정 시험-만들기 · 고정 시험-수정 와이어'
+    b.chk = '세 화면이 있고, 반 카드 톱니부터 고정 시험-수정까지 눌러서 가는가.'
+
+    # ── 12/23 22:00 ⑦ ──
+    b = find('2026-12-23', '22:00')
+    b.title = '남은 와이어 ⑦ 예외 화면 6장'
+    b.why = '12/19 밤에 그리기로 정한 예외 화면 6장을 와이어에 넣는다. 오류 화면은 신입 포트폴리오에서 자주 빠져서, 있으면 실제로 쓰는 상황까지 생각했다는 근거가 된다.'
+    b.steps = (
+        '① 바탕 화면을 복제해 새 화면 5장을 만들고 이름을 붙인다. 시험 추가-실패는 이미 있으니 그 화면을 고친다(5분).\n'
+        '② 아래 표대로 장마다 한 곳만 바꾼다. 문구는 그림에 있는 그대로 쓴다(50분).\n'
+        '③ Present로 시험 추가부터 올리기까지 한 번 눌러 보고, 끊긴 곳이 있으면 잇는다(5분).',
+        '다 된 모습\n그림:wire_edge_1223',
+        '화면마다 바꿀 것\n' + T(['화면', '바꿀 것'],
+            ['시험 추가-같은 시험', '맨 위에 점선 상자 ‘TWC · 12/21(월)에 이미 있는 시험’, 아래에 토스트 ‘있는 시험에 넣었어요’'],
+            ['시험 추가-날짜 빠짐', '날짜 칸에 빨간 테두리와 ‘날짜를 골라 주세요’, 아래에 토스트'],
+            ['시험 추가-실패', '맨 위 빨간 상자를 지우고, 실패한 사진 칸에 빨간 테두리와 !, 그 아래 ‘사진을 못 올렸어요 · 다시 올리기’'],
+            ['시험 수정-같은 날', '반 목록 위에 검정 50% 사각형을 덮고 ‘어느 날로 미룰까요?’ 창(dialog)을 올린 뒤, 아래에 토스트 ‘같은 날이에요’'],
+            ['시험 목록-연결 실패', '날짜 줄 아래에 주황 상자 ‘연결이 안 돼서 이 화면에서만 유지돼요…’'],
+            ['시험 목록-저장 실패', '맨 아래에 주황 띠 ‘저장이 안 됐어요 · 자동으로 다시 저장 중’과 [지금 다시]']),
+        f'크게 볼 그림은 {DIR}에 있다. 시험 추가-실패는 1_있는화면바꾸기_3.png, 연결 실패 · 저장 실패는 2_새로추가_1.png, 같은 시험 · 날짜 빠짐은 2_새로추가_2.png, 같은 날은 2_새로추가_3.png다.',
+        'Figma 조작 (따라 하기)\n' + ST(
+            ['①', '복제 · 이름 (5분)', f'어디: {WP} ¶ 시험 추가-기본 이름 클릭 → Ctrl+D 두 번 → 복제본 이름 시험 추가-같은 시험, 시험 추가-날짜 빠짐 ¶ 시험 목록-기본 이름 클릭 → Ctrl+D 세 번 → 복제본 이름 시험 목록-연결 실패, 시험 목록-저장 실패, 시험 수정-같은 날 ¶ 새 화면 5장이 이름대로 보이면 성공'],
+            ['②', '맨 아래 띠 · 토스트 띄우기', '어디: 캔버스 ¶ 띠나 토스트를 화면 Frame 안에 넣고 선택한다 ¶ 오른쪽 패널에서 Ignore auto layout(예전 이름 Absolute position)을 누른다 ¶ 화면 아래쪽으로 옮긴다 ¶ 반 목록은 밀리지 않고 띠만 위에 떠 있으면 성공']))
+    b.out = '예외 화면 6장 와이어'
+    b.chk = '예외 화면 6장이 이름대로 있고, 시험 추가부터 올리기까지 끝까지 눌리는가.'
+
+    # ── 12/24 09:00 키트 ──
+    k = find('2026-12-24', '09:00')
+    k.title = 'UI 키트 v1 만들기 (변수 · 글자 · 부품 2개)'
+    k.why = '화면마다 색과 크기를 손으로 넣으면 고칠 때 다 다시 해야 한다. 변수와 텍스트 스타일을 먼저 만들고 와이어에서 쓰던 부품에 연결해 두면 이후 모든 화면이 같은 값을 쓴다. 신입 포트폴리오에서 “디자인 시스템을 이해한다”를 보여 주는 결과물이라 직접 만든다.'
+    st = list(k.steps)
+    i3 = st[0].index('③ ')
+    st[0] = st[0][:i3] + '③ ‘키트’ 페이지에 component 페이지의 button과 search-field를 복제해 놓고, 회색 대신 키트 변수와 스타일을 연결한다. 처음부터 다시 만들지 않는다. 날짜 칩과 학생 이름도 button을 쓴다(25분).'
+    names = [x for x in st if isinstance(x, str) and x.startswith('이름 짓기')]
+    assert len(names) == 1, st
+    ops = next(x for x in st if isinstance(x, str) and x.startswith('Figma 조작'))
+    text_row = next(l for l in ops.split('\n') if l.startswith('| ② |'))
+    cells = [c.strip() for c in text_row.strip().strip('|').split('|')]
+    new_ops = 'Figma 조작 (따라 하기)\n' + ST(
+        ['①', '컬렉션 · 변수 (25분)', '어디: 변수 창 › 화면 맨 왼쪽 막대의 Variables 클릭 ¶ ＋ Create variable → Color → 이름 green/500 → 값 칸에 색 입력 ¶ 처음 생긴 컬렉션 이름을 Primitives로 바꾸고, 표의 나머지 색을 같은 방법으로 넣는다 ¶ 컬렉션 목록 옆 More options(점 세 개) → Create collection → 이름 Semantic ¶ Semantic에서 ＋ Create variable → Color → 이름 background/success/default → 값 칸 오른쪽 클릭 → Create alias → green/500 ¶ 나머지 Semantic도 같은 방법으로 Primitives 색을 고른다 ¶ 컬렉션 Size를 하나 더 만들고 ＋ Create variable → Number → 이름 space/400, 값 16 ¶ Semantic 값 칸마다 Primitives 이름이 보이면 성공'],
+        cells,
+        ['③', '부품 2개 연결 (25분)', '어디: component 페이지 → 키트 페이지 ¶ component 페이지에서 button 세트(보라 점선 테두리) 이름 클릭 → Ctrl+D → 복제본을 Ctrl+X → 키트 페이지에서 Ctrl+V ¶ 복제한 button의 Fill 칸 점 4개 아이콘 → 변수 이름을 고른다. 흰 버튼은 background/surface/default, 검정 버튼은 background/inverse/default ¶ Corner radius 칸은 radius/200, Padding 칸은 space/400, 글자는 label/medium ¶ search-field도 같은 방법. 안의 글자는 body/medium ¶ 키트 페이지의 두 부품을 선택했을 때 Selection colors에 변수 이름만 보이면 성공'])
+    nm = names[0].replace('background/surface/default · text', 'background/surface/default · background/inverse/default(검정 버튼, gray/900) · text')
+    assert nm != names[0]
+    k.steps = tuple(new_ops if x is ops else nm if x is names[0] else x for x in st)
+    k.out = 'UI 키트 v1 (변수 · 텍스트 스타일 · 부품 2개)'
+    k.chk = '부품 두 개의 색 · 간격 · 모서리가 모두 변수 이름으로 보이는가(hex 숫자 없음).'
+
+    # ── 12/24 10:10 첫 화면: card-class status는 형진 님 파일 값(success · danger · retest · none) ──
+    f = find('2026-12-24', '10:10')
+    def r(x):
+        if not isinstance(x, str): return x
+        return (x.replace('status 네 가지(success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음)마다',
+                          'status 네 가지(success 다 올림 · danger 안 올린 게 있음 · retest 재시험 · none 오늘 시험 없음)마다')
+                 .replace('status=danger는 background/danger/default, success · warning도 같은 방법, neutral은 띠 없이 바탕 gray/100',
+                          'status=danger는 background/danger/default, success는 background/success/default, retest는 background/warning/default, none은 띠 없이 바탕 gray/100')
+                 .replace('어디: Figma › Case01_시험앱 › wireframe 페이지 › 피드백 후 섹션', '어디: wireframe 페이지 › 피드백 후 섹션'))
+    f.steps = tuple(r(x) for x in f.steps)
+    j = ' '.join(x for x in f.steps if isinstance(x, str))
+    assert 'neutral' not in j and 'retest는 background/warning/default' in j, f.steps
+
+    # 12/25 핵심 화면: 키트에 chip이 따로 없으므로 button으로
+    c = find('2026-12-25', '08:00')
+    c.steps = tuple(x.replace('이 부품과 button · chip, 텍스트 스타일로', '이 부품과 button, 텍스트 스타일로')
+                     .replace('아래 버튼은 button(variant=primary), 날짜와 학생 이름은 chip으로 같은 방법', '아래 버튼과 날짜, 학생 이름은 키트 페이지의 button으로 같은 방법')
+                    if isinstance(x, str) else x for x in c.steps)
+    assert not any('chip' in x for x in c.steps if isinstance(x, str)), c.steps
+
+    for d_, t_ in (('2026-12-23', '08:00'), ('2026-12-23', '22:00')):
+        assert not any(o in x for x in find(d_, t_).steps if isinstance(x, str) for o in ('A-', '1220_이름표'))

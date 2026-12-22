@@ -173,7 +173,7 @@
 | `checked` | Variant | `true` · `false` | HTML · Primer · Polaris · Atlassian(isChecked) | – |
 | `shape` | Variant | 파일에 있는 값 그대로 소문자 | 파일에만 있는 속성 | Shape |
 | `variant` (annotation) | Variant | `action` · `condition` · `error` · `accessibility` | 같은 부품 종류를 variant 값으로 나누는 방식(위 variant 줄과 같음). 값은 주석 내용 종류: 동작 · 조건 · 오류 · 접근성 (11/25 추가) | – |
-| `status` (card) | Variant | `success` · `danger` · `warning` · `neutral` | 누를 때 모양(state)이 아니라 데이터 상태(답지 올림 여부)라 state와 나눈다. 값은 Semantic 색 역할 이름과 같게 써서 띠 색 변수와 바로 짝이 맞는다. CASE01 반 카드: success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음 (12/19 추가) | – |
+| `status` (card) | Variant | `success` · `danger` · `warning` · `neutral` | 누를 때 모양(state)이 아니라 데이터 상태(답지 올림 여부)라 state와 나눈다. 값은 Semantic 색 역할 이름과 같게 써서 띠 색 변수와 바로 짝이 맞는다. CASE01 반 카드: success 다 올림 · danger 안 올린 게 있음 · warning 재시험 · neutral 오늘 시험 없음 (12/19 추가) → 형진 님 파일의 card-class는 재시험 `retest` · 시험 없음 `none`으로 만들었으니 그 값을 그대로 쓴다(12/20 Figma 스터디) | – |
 | `number` · `description` (annotation) | Text | 주석 번호 · 설명 문장 | 7장 label처럼 속성 이름 = 안쪽 글자 레이어 이름 (11/25 추가) | – |
 | `show description` (annotation) | Boolean | true · false (false면 번호 동그라미만 → 화면 위 표시) | show icon과 같은 ‘show ○○’ 방식 (11/25 추가) | – |
 
@@ -206,7 +206,7 @@
 | 칩 한 줄 · 가게 카드 (12/7 추가) | 칩 부품 `chip`을 가로로 늘어놓은 줄 `chip-group` · 가게 카드 `card` 안 사진 사각형 `store-image` · 글자 묶음 `content`(`title` · `description`) — UI 따라 만들기 배민 가게 목록 | chip · card: Material 3 컴포넌트 이름 · chip-group: 위 `button-group`과 같은 ‘부품-group’ 형식 · store-image: 위 `product-image`와 같은 ‘그 밖’ 규칙 |
 | 2열 상품 목록 (12/12 추가) | 상품 카드 `card` 두 장을 가로로 묶은 줄 `product-row`(card는 각각 W Fill) — UI 따라 만들기 29CM 상품 목록(2열) | 위 `message-row`와 같은 ‘무엇-row’ 형식 |
 | 메뉴 옵션 (12/10 추가) | 옵션 한 줄 부품 `list-item` 안 `radio-button`(필수 · 동그라미) 또는 `checkbox`(선택 · 네모) · `label`(옵션 이름, W Fill) · `price` / 제목과 줄을 묶은 `option-group` · 맨 아래 `bottom-bar` 안 `button` — UI 따라 만들기 배민 메뉴 옵션 선택 | radio-button: Material 3 · Carbon · Primer 컴포넌트 이름(6장 규칙) · label: 8장 버튼 안 이름과 같게 · option-group: 위 ‘그 밖’ 규칙 |
-| CASE01 시험 앱 와이어 (12/20 Figma 스터디에서 정함) | 반 카드 `card-class`(status Variant + 특이사항 · 재시험 줄 Boolean) · 고정 시험 카드 `card-fixed-exam` · 반 검색칸 `search-field` · 빈 목록 글자 `empty-text` · 위쪽 안내 띠 `banner`(status=warning) · 아래 저장 안내 띠 `save-bar` · 사진 한 칸 `photo-item`(state=error) · 위에 띄우는 `menu` · `date-picker` · `dialog`(Frame 없이 Open overlay). 상태 Frame은 짧게 `A-화면-상태`(예: A-첫 화면-검색 없음 · A-시험 추가-빠짐 · A-첫 화면-저장 실패). 기준 그림 CASE01/Figma용_실제앱_추가수정_1220_이름표.png | 형진 님 파일에 이미 있는 이름(card-class 등)은 그대로 쓴다 · 나머지는 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) · status는 7장 status 줄과 같은 값 |
+| CASE01 시험 앱 와이어 (12/20 Figma 스터디에서 정함) | 반 카드 `card-class`(status Variant + 특이사항 · 재시험 줄 Boolean) · 고정 시험 카드 `card-fixed-exam` · 반 검색칸 `search-field` · 빈 목록 글자 `empty-text` · 위쪽 안내 띠 `banner`(status=warning) · 아래 저장 안내 띠 `save-bar` · 사진 한 칸 `photo-item`(state=error) · 위에 띄우는 `menu` · `date-picker` · `dialog`(Frame 없이 Open overlay). (12/21부터 화면 Frame 이름은 형진 님 실제 이름 `시험 목록-기본` · `시험 추가-실패` 식, 기준 CASE01/와이어바꿀것/*.png) 옛 표기: 상태 Frame은 짧게 `A-화면-상태`(예: A-첫 화면-검색 없음 · A-시험 추가-빠짐 · A-첫 화면-저장 실패). 기준 그림 CASE01/Figma용_실제앱_추가수정_1220_이름표.png | 형진 님 파일에 이미 있는 이름(card-class 등)은 그대로 쓴다 · 나머지는 위 ‘그 밖’ 규칙(무엇인지 + 하이픈) · status는 7장 status 줄과 같은 값 |
 
 ---
 

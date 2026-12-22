@@ -1692,13 +1692,13 @@ def kit_1221():
               '1.6fr 70px 1fr', 8.5)
     c = ('<div style="display:flex;gap:6px;padding:6px 8px;font-size:9px;flex-wrap:wrap">'
          + ''.join(f'<span style="border:1px dashed #7C3AED;border-radius:4px;padding:2px 6px;color:#7C3AED">◆ {E(n)}</span>'
-                   for n in ['button (variant=primary · secondary)', 'chip (날짜)', 'search-field (반 검색)'])
+                   for n in ['button (시험 추가 · 날짜 칩)', 'search-field (반 검색)'])
          + '</div>')
     t = _grid(['텍스트 스타일', '크기/줄 간격'],
               [['heading/large', '24/32 Bold'], ['heading/medium', '20/28 Bold'], ['body/medium', '16/24 Regular'], ['body/small', '14/20 Regular'], ['label/medium', '16/16 Bold']],
               '1fr 1fr', 8.5)
     return (win('다 된 모습 1 — 변수 창 Semantic 컬렉션', v, '변수 창')
-            + win('다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 3개', t + c, '캔버스')
+            + win('다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 2개', t + c, '캔버스')
             + caption('색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 아침에 정한 시각 방향대로 넣는다'))
 
 @mini('first_screen_1221')
@@ -1720,7 +1720,7 @@ def first_screen_1221():
            + _wf('시험 목록-기본 (wireframe)', lo, 96) + '<div style="align-self:center;font-size:14px">→</div>'
            + _wf('시험 목록-기본 (디자인 페이지)', hi, 170, hl=True, tag_='새로'))
     return (win('다 된 모습 — 디자인 페이지의 시험 목록-기본', sec, '캔버스')
-            + caption('반 카드는 component 페이지 card-class를 복제한 키트 쪽 card-class 하나에 status 4가지(success · danger · warning · neutral). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
+            + caption('반 카드는 component 페이지 card-class를 복제한 키트 쪽 card-class 하나에 status 4가지(success 올림 · danger 안 올림 · retest 재시험 · none 시험 없음). 색 · 글자는 키트 변수와 스타일만 쓴다. 반 이름은 teuim 실제 앱 화면 기준 예시'))
 
 
 # ═════════════ 12/19 20시 형진 님 — 와이어 다 그리고 디자인 (12/21 남은 와이어 · 상태 화면 디자인) ═════════════
@@ -1841,3 +1841,45 @@ def toss_settings_1223():
     sec = '<div style="display:flex;gap:10px;padding:6px;align-items:flex-start">' + _wf('설정(전체 메뉴)-기본', body, 130, hl=True) + (
         '<div style="font-size:9px;line-height:1.5;padding-top:14px">점선 = ◇ list-item (Instance)<br>회색 굵은 줄 = divider<br>작은 회색 글자 = section-title<br>메뉴 이름은 예시</div></div>')
     return win('다 된 모습 — 묶음 제목 · 행 · 구분선이 반복되는 설정 목록', sec, '캔버스')
+
+
+# ═════════════ 12/22 밤 점검 — 12/23 남은 와이어 ⑤ · ⑦ (형진 님 Frame 이름, CASE01/와이어바꿀것/*.png의 실제 문구) ═════════════
+@mini('wire_class_1223')
+def wire_class_1223():
+    box = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px'
+    new = 'border:1.5px solid #2563EB;border-radius:4px;padding:3px;display:flex;flex-direction:column;gap:3px'
+    on = 'background:#111;color:#fff;border-radius:3px;padding:0 3px'
+    off = 'border:1px solid #9CA3AF;border-radius:3px;padding:0 3px'
+    days = ' '.join(f'<span style="{on if d in "월수금" else off}">{d}</span>' for d in '월화수목금')
+    fixed = (_g('‹ TPV 고정 시험', True)
+             + f'<div><b>교재</b><br><span style="{on}">워드마스터 중등 베이직</span> <span style="{off}">＋ 직접 적기</span></div>'
+             + f'<div><b>요일</b><br>{days}</div>'
+             + f'<div><b>종류</b><br><span style="{on}">영단어 → 뜻 번갈아</span></div>'
+             + f'<div><b>다음 시험</b><br><span style="{off}">날짜 ▾</span> <span style="{off}">− Day 1 ＋</span></div>')
+    foot = '<div style="display:flex;gap:3px"><div style="flex:1">' + _g('취소', center=True) + '</div><div style="flex:1">' + _g('저장', dark=True, center=True) + '</div></div>'
+    cls = (_g('‹ TWC반 설정 ▼', True) + _g('특이사항')
+           + '<div>학생 5명 · 김하나 이두리 …</div>'
+           + f'<div style="{new}"><div style="{box};color:#6B7280">새 학생 이름 <b style="float:right;color:#111">추가</b></div></div>'
+           + f'<div style="{new}"><b>고정 시험 1개</b><div style="{box}">다음 1 · <b>뜯중 1200</b><br>월 수 금 <span style="float:right">수정 ›</span></div><div style="{box};text-align:center">＋ 고정 시험 추가</div></div>')
+    names = [('반 설정-기본', cls), ('고정 시험-만들기', fixed + foot),
+             ('고정 시험-수정', fixed + foot + '<div style="color:#E0483D;text-align:center">이 고정 시험 그만하기</div>')]
+    return (win('다 된 모습 — 피드백 후 섹션 Frame 3장', _wrow(names, 104), '캔버스')
+            + caption('반 설정-기본은 파란 테두리 두 곳만 더한다. 고정 시험-수정은 만들기와 같고 맨 아래 빨간 글자만 있다. 크게 볼 때: 와이어바꿀것 폴더의 1_있는화면바꾸기_5.png · 2_새로추가_3.png'))
+
+@mini('wire_edge_1223')
+def wire_edge_1223():
+    red = 'border:1.5px solid #E0483D;border-radius:3px;padding:2px 4px'
+    rt = 'color:#E0483D;font-weight:700'
+    toast = 'background:#374151;color:#fff;border-radius:3px;padding:2px 4px;text-align:center'
+    org = 'background:#FFF4E5;border:1.5px solid #F08C2E;border-radius:3px;padding:2px 4px'
+    dash = 'border:1px dashed #6B7280;border-radius:3px;padding:2px 4px'
+    add = _g('‹ TWC 시험추가', True)
+    top = _g('2026년 12월 ▾', True)
+    names = [('시험 추가-같은 시험', add + f'<div style="{dash}"><b>TWC · 12/21(월)에 이미 있는 시험</b><br>뜯중 1200 Day 1</div>' + _g('날짜') + _g('답안지') + f'<div style="{toast}">있는 시험에 넣었어요</div>'),
+             ('시험 추가-날짜 빠짐', add + f'<div style="{red}">날짜<br><span style="{rt}">날짜를 골라 주세요</span></div>' + _g('답안지') + f'<div style="{toast}">날짜를 골라주세요</div>'),
+             ('시험 추가-실패', add + _g('날짜') + f'<div style="background:{GRAY};border-radius:3px;padding:2px 4px">답안지<div style="{red};{rt};width:26px;text-align:center">!</div><span style="{rt}">사진을 못 올렸어요 · 다시 올리기</span></div>' + f'<div style="{toast}">사진 실패 — 인터넷 연결을 확인해 주세요</div>'),
+             ('시험 수정-같은 날', top + '<div style="background:#fff;border:1px solid #111;border-radius:4px;padding:4px"><b>어느 날로 미룰까요?</b><br>2026-12-21<br>취소 · <b>미루기</b></div>' + f'<div style="{toast}">같은 날이에요</div>'),
+             ('시험 목록-연결 실패', top + f'<div style="{org}">⚠ 연결이 안 돼서 이 화면에서만 유지돼요</div>' + _g('반 검색') + _g('TWC · 5명') + _g('TPG · 5명')),
+             ('시험 목록-저장 실패', top + _g('반 검색') + _g('TWC · 5명') + _g('TPG · 5명') + f'<div style="{org};margin-top:auto">⚠ 저장이 안 됐어요 · 자동으로 다시 저장 중 <b>[지금 다시]</b></div>')]
+    return (win('다 된 모습 — 피드백 후 섹션 예외 화면 6장', _wrow(names, 104), '캔버스')
+            + caption('장마다 색이 있는 곳만 바뀐다. 문구는 와이어바꿀것 폴더의 그림에 있는 것 그대로'))
