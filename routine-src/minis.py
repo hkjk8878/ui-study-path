@@ -1699,7 +1699,7 @@ def kit_1221():
               '1fr 1fr', 8.5)
     return (win('다 된 모습 1 — 변수 창 Semantic 컬렉션', v, '변수 창')
             + win('다 된 모습 2 — 텍스트 스타일 5개 · ‘키트’ 페이지 부품 2개', t + c, '캔버스')
-            + caption('색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 아침에 정한 시각 방향대로 넣는다'))
+            + caption('색 이름은 naming_guide 확정판(속성/역할/변형). 값은 예시라 12/24에 정한 시각 방향대로 넣는다'))
 
 @mini('first_screen_1221')
 def first_screen_1221():
@@ -1902,3 +1902,68 @@ def wire_weekly_1223():
              ('재시험-수정', _g('‹ TPH 재시험 수정', True) + f'<div><b>재시험 날짜</b><br><span style="{off}">12/21</span> <span style="{on}">12/23</span> <span style="{off}">12/28</span></div><div style="{note}">본 시험(12/21)은 그대로 두고, 이 재시험 날짜만 바뀌어요.</div>' + _g('답지') + '<div style="color:#E0483D;text-align:center">재시험 삭제</div>')]
     return (win('다 된 모습 — 피드백 후 섹션 Frame 6장', _wrow(names, 104), '캔버스')
             + caption('매주 시험이 있는 반만 나오는 화면이다. 실제 앱 그림: Figma용_실제앱_추가수정_1219.png ③ · ④, 재시험-수정은 와이어바꿀것 폴더 1_있는화면바꾸기_4.png'))
+
+
+# ═════════════ 12/23 밤 점검 — 12/24 반 설정 · 고정 시험, 12/25 핵심 화면 · 크리틱 자료 (형진 님 12/21 · 12/22 Figma 캡처 기준) ═════════════
+@mini('wire_class_1224')
+def wire_class_1224():
+    box = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:2px 4px'
+    new = 'border:1.5px solid #2563EB;border-radius:4px;padding:3px;display:flex;flex-direction:column;gap:3px'
+    on = 'background:#111;color:#fff;border-radius:3px;padding:0 3px;white-space:nowrap'
+    off = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:0 3px;white-space:nowrap'
+    sub = 'color:#6B7280;font-size:7.5px;margin-top:2px'
+    sec = lambda t, body: f'<div style="background:#E5E7EB;border-radius:3px;padding:3px 4px;line-height:1.55"><b>{t}</b><br>{body}</div>'
+    days = ' '.join(f'<span style="{on if d in "월수금" else off}">{d}</span>' for d in '월화수목금')
+    def fixed(title, dates, day_name, day):
+        return (_g('‹ ABC 고정시험', True)
+                + sec('교재', f'<span style="{on}">뜯중 1200</span> <span style="{off}">뜯중 1800</span> <span style="{off}">+추가</span>')
+                + sec('요일', days)
+                + sec('종류', f'<span style="{on}">영단어→뜻 번갈아</span> <span style="{off}">뜻만</span>')
+                + sec(title, dates + f'<div style="{sub}">{day_name}</div><span style="{off}">− {day} ＋</span>'
+                      + f'<div style="{sub}">먼저 볼 것</div><span style="{on}">영단어</span> <span style="{off}">뜻</span>'))
+    first = f'<span style="{on}">오늘</span> <span style="{off}">12/14(월)</span> <span style="{off}">다른 날짜</span>'
+    nxt = f'<span style="{on}">12/14(월)</span> <span style="{off}">12/16(수)</span> <span style="{off}">다른 날짜</span>'
+    foot = '<div style="display:flex;gap:3px"><div style="flex:1">' + _g('취소', center=True) + '</div><div style="flex:1">' + _g('저장', dark=True, center=True) + '</div></div>'
+    cls = (_g('‹ TWC반 설정 ▼', True) + _g('특이사항')
+           + '<div>학생 5명 · 김하나 이두리 …</div>'
+           + f'<div style="{new}"><div style="{box};color:#6B7280">새 학생 이름 <b style="float:right;color:#111">추가</b></div></div>'
+           + f'<div style="{new}"><b>고정 시험 1개</b><div style="{box}">다음 1 · <b>뜯중 1200</b><br>월 수 금 <span style="float:right">수정 ›</span></div><div style="{box};text-align:center">＋ 고정 시험 추가</div></div>')
+    names = [('반 설정-기본', cls), ('반 설정-고정 시험 추가', fixed('첫 시험', first, '시작 Day', 'Day 1') + foot),
+             ('반 설정-고정 시험 수정', fixed('다음 시험', nxt, '다음 Day', 'Day 5') + '<div style="color:#E0483D;text-align:center">이 고정 시험 그만하기</div>' + foot)]
+    return (win('다 된 모습 — 피드백 후 섹션 Frame 3장', _wrow(names, 126), '캔버스')
+            + caption('고정 시험 추가는 형진 님이 12/22 밤에 그린 화면에서 제목 굵기와 고른 표시만 맞춘 모습이다. 수정은 제목이 ‘다음 시험’이고 빨간 글자가 있다. 반 이름, 날짜, Day는 예시'))
+
+@mini('core_screens_1225')
+def core_screens_1225():
+    on = 'background:#111;color:#fff;border-radius:3px;padding:0 3px;white-space:nowrap'
+    off = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:0 3px;white-space:nowrap'
+    inp = 'background:#fff;border:1px solid #9CA3AF;border-radius:3px;padding:2px 3px'
+    btn = 'background:#111;color:#fff;border-radius:4px;padding:3px;text-align:center;font-weight:700;flex:1'
+    btn2 = 'background:#E5E7EB;border-radius:4px;padding:3px;text-align:center;flex:1'
+    card = lambda t, body: f'<div style="border:1px solid #E5E7EB;border-radius:4px;padding:3px 4px;line-height:1.6"><b>{t}</b><br>{body}</div>'
+    ph = lambda t, d='solid': f'<span style="display:inline-block;border:1px {d} #9CA3AF;border-radius:3px;width:27px;height:32px;text-align:center;line-height:32px;background:#fff">{t}</span>'
+    date = card('날짜', f'<span style="{on}">12/21(월)</span> <span style="{off}">12/23(수)</span><br><span style="{off}">다른 날짜</span>')
+    pics = ph('1') + ' ' + ph('2') + ' ' + ph('3') + ' ' + ph('＋', 'dashed')
+    rng = card('교재/시험범위', f'<div style="{inp}">워드마스터 중등 베이직 Day 1 · 영단어만 쓰기</div>')
+    add = '<b>‹ ABC 시험추가</b>' + date + card('답안지', pics) + rng + f'<div style="display:flex;gap:3px"><div style="{btn2}">취소</div><div style="{btn}">올리기</div></div>'
+    edit = '<b>‹ ABC 시험수정</b>' + date + card('답안지', pics) + rng + '<div style="color:#E0483D;text-align:center;text-decoration:underline">시험 삭제</div>' + f'<div style="{btn}">저장</div>'
+    re_ = ('<b>ABC 재시험 추가</b>' + card('날짜', f'<span style="{on}">12/23(수)</span>')
+           + card('학생', f'<span style="{on}">김하나</span> <span style="{off}">박세나</span>')
+           + f'<div style="display:flex;gap:3px"><div style="{btn2}">취소</div><div style="{btn}">추가</div></div>')
+    sec = ('<div style="display:flex;gap:6px;padding:6px;align-items:flex-start;flex-wrap:wrap">'
+           + _wf('시험 추가-기본', add, 138, hl=True) + _wf('시험 수정-기본', edit, 138, hl=True) + _wf('재시험-추가', re_, 110, hl=True) + '</div>')
+    return (win('다 된 모습 — 디자인 페이지에 세 장', sec, '캔버스')
+            + caption('칸과 순서는 형진 님 와이어 그대로 두고 색, 글자, 간격만 키트로 바꾼다. 긴 교재 이름과 사진 3장을 넣은 상태다. 반 이름과 학생 이름은 예시'))
+
+@mini('critique_1225')
+def critique_1225():
+    ln = lambda k, v: f'<div style="display:flex;gap:6px"><b style="width:34px;flex:none">{k}</b><span>{v}</span></div>'
+    img = lambda t: f'<div style="flex:1;border:1px solid #9CA3AF;border-radius:4px;background:#F3F4F6;height:62px;display:flex;align-items:center;justify-content:center;font-size:8px;text-align:center">{t}</div>'
+    body = ('<div style="padding:8px;font-size:9px;line-height:1.5;display:flex;flex-direction:column;gap:5px">'
+            '<b style="font-size:12px">시험 답지 올리기 앱 · 크리틱 요청</b>'
+            + ln('사용자', '수업 사이에 폰으로 답지를 올리는 학원 선생님')
+            + ln('과업', '오늘 답지를 안 올린 반을 찾아 사진을 올린다')
+            + ln('제약', '지금 쓰는 앱을 고친다. 2027년 1월 8일 출시')
+            + '<div style="display:flex;gap:5px">' + img('시험 목록-기본') + img('시험 추가-기본') + img('시험 수정-기본') + '</div>'
+            '<div><b>봐 주셨으면 하는 것</b><br>1. 답지를 안 올린 반이 바로 눈에 들어오나요?<br>2. ‘시험 추가’와 톱니(반 설정)가 헷갈리지 않나요?<br>3. 시험 추가 화면에서 무엇을 먼저 해야 할지 보이나요?</div></div>')
+    return win('다 된 모습 — ‘크리틱 요청’ Frame 한 장', body, '캔버스')
