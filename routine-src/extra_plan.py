@@ -441,6 +441,7 @@ def apply(weeks):
     week7w(weeks)   # 12/22 밤 점검: 12/23 남은 와이어 ⑤ · ⑦을 형진 님 실제 Frame 이름 · 문구로, 12/24 키트는 있는 부품 복제 · 변수 창 새 위치 · card-class status 실제 값
     week7x(weeks)   # 12/23 00:10 형진 님: 매주 시험 와이어 12/23 아침 이어서, 12/23 · 12/24 밤 안 됨 → 와이어 끝 12/24 10시, 디자인 12/24 10:10부터, 반 설정 디자인 1/9
     week7y(weeks)   # 12/23 밤 점검: 12/24 고정 시험을 형진 님 실제 Frame(반 설정-고정 시험 추가)과 12/22 밤 결정대로, 시각 방향 50분, 12/25 핵심 화면 부품 복제 · 크리틱 자료 새 형식
+    week7z(weeks)   # 12/24 밤 점검: 12/25 키트에 빠진 변수 4개 · 실제 앱 색 값, 12/27 테스트 과업 3개 초안 · 실제 기록과 섞이지 않는 테스트 링크 요청문
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -5432,3 +5433,66 @@ def week7y(weeks):
     q.out = '크리틱 요청 Frame 한 장 · 보기 권한 링크'
     q.chk = '화면 세 장과 질문 3개가 한 Frame에 있고, 링크가 로그아웃한 창에서도 열리는가.'
     q.no_out = True; q.guide = ''
+
+
+def week7z(weeks):
+    # 12/24 밤 점검. 근거: teuim index.html(12/23 최신) 카드 색 #2E9E5B · #E5484D · #F08C2E · 글자 #2B2B2B, 저장하는 곳은 ROOM 'exam-tracker' 하나(직원 모두 같이 씀),
+    # Figma Learn ‘Create and manage variables and collections’(값에서 마우스 오른쪽 버튼 → Create alias → Libraries 탭).
+    def find(date, t):
+        for b in _day(weeks, date).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((date, t))
+    def rep(b, pairs):
+        for a_, c_ in pairs:
+            assert any(isinstance(x, str) and a_ in x for x in b.steps), (b.t, a_)
+            b.steps = tuple(x.replace(a_, c_) if isinstance(x, str) else x for x in b.steps)
+
+    # ── 12/25 08:00 키트: 검정 버튼 글자 · 테두리 · 회색 칸 · 빨간 글자 변수가 없어 hex가 남을 수밖에 없었다 ──
+    k = find('2026-12-25', '08:00')
+    rep(k, [
+        ('상태 색 세 개(success · danger · warning)와 카드 바탕, 글자색, 간격, 모서리 변수를 넣는다. 값은 12/24에 고른 시각 방향대로(25분).',
+         '아래 표의 변수를 넣는다. 상태 색 세 개는 실제 앱 색 그대로 쓰고, 나머지는 12/24에 고른 시각 방향에 맞춰 바꿔도 된다. 아직 못 골랐으면 표의 값 그대로 넣는다(25분).'),
+        ('그림:kit_1221', '그림:kit_1225'),
+        ('| Primitives | green/500 · red/500 · orange/500 · gray/100 · gray/500 · gray/900 · white |',
+         '| Primitives | green/500(2E9E5B) · red/500(E5484D) · orange/500(F08C2E) · gray/100(F3F4F6) · gray/300(D1D5DB) · gray/500(6B7280) · gray/900(2B2B2B) · white(FFFFFF) |'),
+        ('background/inverse/default(검정 버튼, gray/900) · text/default/default · text/default/subtle |',
+         'background/inverse/default(검정 버튼, gray/900) · background/neutral/default(검색칸 · 취소 버튼 · 시험 없는 반 카드, gray/100) · text/default/default(gray/900) · text/default/subtle(보조 글자, gray/500) · text/on-inverse/default(검정 버튼 글자, white) · text/danger/default(빨간 글자, red/500) · border/default/default(테두리, gray/300) |'),
+        ('값 칸 오른쪽 클릭 → Create alias → green/500', '값 칸에서 마우스 오른쪽 버튼 → Create alias → Libraries 탭에서 green/500'),
+        ('이름 space/400, 값 16 ¶', '이름 space/400, 값 16 → 표의 나머지 크기도 같은 방법 ¶'),
+        ('검정 버튼은 background/inverse/default ¶', '검정 버튼은 background/inverse/default ¶ 글자 Fill은 흰 버튼 text/default/default, 검정 버튼 text/on-inverse/default. 테두리가 있으면 Stroke 칸은 border/default/default ¶'),
+        ('search-field도 같은 방법. 안의 글자는 body/medium', 'search-field도 같은 방법. 바탕은 background/neutral/default, 안의 글자는 body/medium과 text/default/subtle'),
+    ])
+
+    # ── 12/25 09:00 첫 화면: none 바탕도 Semantic으로, shadow/100은 여기서 만든다 ──
+    rep(find('2026-12-25', '09:00'), [
+        ('none은 띠 없이 바탕 gray/100 ¶', 'none은 띠 없이 바탕 background/neutral/default ¶ 카드 바탕은 background/surface/default로 바꾸고, Effects 칸 + → Drop shadow → 점 4개 아이콘 → + → 이름 shadow/100 → Create style ¶'),
+    ])
+    rep(find('2026-12-25', '10:10'), [
+        ('background/surface/default, Corner radius 칸 → radius/200 ¶ label', 'background/surface/default, Stroke 칸은 border/default/default, Corner radius 칸 → radius/200 ¶ label'),
+    ])
+    # 첫 화면 디자인은 12/22가 아니라 12/25
+    rep(find('2026-12-29', '22:00'), [('12/22에 디자인한 시험 목록-기본', '12/25에 디자인한 시험 목록-기본')])
+
+    # ── 12/27 21:00 실제 앱 확인: 과업은 12/28에 정하는데 12/27에 눌러 보라고 했고, 실제 앱에 올리면 직원 모두가 보는 기록에 들어간다 ──
+    h = find('2026-12-27', '21:00')
+    h.purpose_label = '목적'
+    h.place = '포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)'
+    h.why = '12/29~31 선생님 테스트 전에 내가 먼저 끝까지 눌러 보고 막히는 곳을 고친다. 실제 앱에 그대로 올리면 직원 모두가 보는 시험 기록에 테스트 답지가 섞이기 때문에, 실제 앱과 똑같고 저장하는 곳만 다른 테스트 링크로 한다.'
+    h.steps = (
+        '① 채팅에 아래 요청문을 그대로 보내 테스트 링크를 받는다(10분).\n'
+        '② 내 폰에서 그 링크를 열고 과업 3개를 처음부터 끝까지 눌러 본다. 막힌 곳과 이상한 문구는 바로 캡처한다(25분).\n'
+        '③ 캡처를 채팅에 붙여 고쳐 달라고 한다. 오늘 못 고친 것은 아래 기입표에 남겨 12/28 09:00 파일럿 때 다시 본다(25분).',
+        '그대로 붙여 넣을 요청문\n'
+        '“실제 시험 앱(teuim 저장소 index.html)을 그대로 복사해서 선생님 테스트용 링크를 하나 만들어 줘. 저장하는 곳(ROOM)만 exam-tracker-test로 바꾸고, 반과 시간표는 실제 앱 것을 한 번 복사해 넣어 줘. '
+        '학생 이름과 전화번호는 넣지 말고 예시 이름으로 바꾸고, 문자 보내기는 막아 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”',
+        '눌러 볼 과업 3개 (AI 초안, 12/28 08:00에 확정)\n' + T(['과업', '선생님께 읽어 드릴 말'],
+            ['1 시험 추가', '“오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.”'],
+            ['2 시험 수정', '“방금 올린 시험에 사진을 한 장 더 넣어 주세요.”'],
+            ['3 재시험 추가', '“이 반 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.”']),
+        '다 된 모습\n그림:app_check_1227')
+    h.out = '테스트 링크 · 과업 3개 확인 메모'
+    h.chk = '테스트 링크에서 과업 3개가 끝까지 되고, 실제 앱에는 테스트 답지가 안 보이는가.'
+    h.guide = ''
+    h.form_fix = dict(getattr(h, 'form_fix', {}) or {}, **{'제작 기록': {
+        'label': '과업 확인', 'columns': ['과업', '끝까지 됐나', '막힌 곳 · 이상한 문구', '고쳤나'],
+        'example': ['1 시험 추가', '○', '사진을 고른 뒤 올리기 버튼이 안 보임', '12/28 파일럿 때 다시 봄']}})

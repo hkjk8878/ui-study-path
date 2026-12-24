@@ -1967,3 +1967,41 @@ def critique_1225():
             + '<div style="display:flex;gap:5px">' + img('시험 목록-기본') + img('시험 추가-기본') + img('시험 수정-기본') + '</div>'
             '<div><b>봐 주셨으면 하는 것</b><br>1. 답지를 안 올린 반이 바로 눈에 들어오나요?<br>2. ‘시험 추가’와 톱니(반 설정)가 헷갈리지 않나요?<br>3. 시험 추가 화면에서 무엇을 먼저 해야 할지 보이나요?</div></div>')
     return win('다 된 모습 — ‘크리틱 요청’ Frame 한 장', body, '캔버스')
+
+
+# ═════════════ 12/24 밤 점검 — 12/25 키트 변수 보충 · 12/27 테스트 링크 확인 ═════════════
+@mini('kit_1225')
+def kit_1225():
+    dot = lambda c: (f'<span style="display:inline-block;width:9px;height:9px;border-radius:2px;border:1px solid #D1D5DB;background:{c};vertical-align:-1px"></span>')
+    rows = [('background/success/default', '#2E9E5B', 'green/500', '올린 반 띠'), ('background/danger/default', '#E5484D', 'red/500', '안 올린 반 띠'),
+            ('background/warning/default', '#F08C2E', 'orange/500', '재시험 띠'), ('background/surface/default', '#FFFFFF', 'white', '카드 · 흰 버튼'),
+            ('background/inverse/default', '#2B2B2B', 'gray/900', '검정 버튼'), ('background/neutral/default', '#F3F4F6', 'gray/100', '검색칸 · 취소 버튼'),
+            ('text/default/default', '#2B2B2B', 'gray/900', '반 이름'), ('text/default/subtle', '#6B7280', 'gray/500', '시간 · 요일'),
+            ('text/on-inverse/default', '#FFFFFF', 'white', '검정 버튼 글자'), ('text/danger/default', '#E5484D', 'red/500', '빨간 글자'),
+            ('border/default/default', '#D1D5DB', 'gray/300', '테두리')]
+    v = ('<div style="display:grid;grid-template-columns:1.6fr 74px 1fr;gap:3px 5px;padding:6px 8px;font-size:8.5px;line-height:1.3">'
+         + ''.join(f'<b style="color:{SUB}">{t}</b>' for t in ('변수 (Semantic)', '가리키는 값', '쓰는 곳'))
+         + ''.join(f'<span>{E(n)}</span><span>{dot(c)} {E(a)}</span><span>{E(u)}</span>' for n, c, a, u in rows) + '</div>')
+    t = _grid(['텍스트 스타일', '크기/줄 간격'],
+              [['heading/large', '24/32 Bold'], ['heading/medium', '20/28 Bold'], ['body/medium', '16/24 Regular'], ['body/small', '14/20 Regular'], ['label/medium', '16/16 Bold']],
+              '1fr 1fr', 8.5)
+    c = ('<div style="display:flex;gap:6px;padding:4px 8px 8px;font-size:9px;align-items:center;flex-wrap:wrap">'
+         '<span style="background:#2B2B2B;color:#fff;border-radius:6px;padding:4px 10px;font-weight:700">저장</span>'
+         '<span style="background:#fff;border:1px solid #D1D5DB;border-radius:6px;padding:4px 10px;font-weight:700">시험 없음</span>'
+         '<span style="background:#F3F4F6;color:#6B7280;border-radius:6px;padding:4px 10px;flex:1">반 검색 (예: TPG, 티피지)</span></div>')
+    return (win('다 된 모습 1 — 변수 창 Semantic 컬렉션', v, '변수 창')
+            + win('다 된 모습 2 — 텍스트 스타일 5개 · 키트 페이지의 button과 search-field', t + c, '캔버스')
+            + caption('상태 색 세 개는 실제 앱(teuim)에서 쓰는 색이다. 회색은 예시라 시각 방향에 맞춰 바꿔도 된다'))
+
+@mini('app_check_1227')
+def app_check_1227():
+    r = lambda col, name, body: (f'<div style="border-left:4px solid {col};background:#E5E7EB;border-radius:6px;padding:3px 5px"><b>{name}</b><br>{body}</div>')
+    b = '<span style="background:#fff;border-radius:4px;padding:0 4px">＋ 시험 추가</span>'
+    phone = _wf('테스트 링크 (폰)', '<b>2026년 12월 ▾</b>' + r('#2E9E5B', 'ABC · 5명', '테스트 답지 1장') + r('#E5484D', 'BCD · 5명', b) + r('#F08C2E', 'ABC 재시험', '학생 1'), 112, hl=True)
+    real = _wf('실제 앱 (폰)', '<b>2026년 12월 ▾</b>' + r('#E5484D', 'ABC · 5명', b) + r('#E5484D', 'BCD · 5명', b)
+               + '<div style="color:#6B7280;margin-top:4px">테스트 답지가 안 보인다</div>', 112)
+    t = _grid(['과업', '끝까지', '막힌 곳', '고쳤나'],
+              [['1 시험 추가', '○', '없음', '—'], ['2 시험 수정', '○', '사진 추가 문구가 헷갈림', '○'], ['3 재시험 추가', '○', '날짜가 안 보임', '12/28에 다시']],
+              '1fr 40px 1.3fr 1fr', 9)
+    return (win('다 된 모습 1 — 테스트 답지는 테스트 링크에만', f'<div style="display:flex;gap:14px;padding:8px">{phone}{real}</div>', '캔버스')
+            + win('다 된 모습 2 — 과업 확인 기입표 (예시)', t, '앱 기입표'))
