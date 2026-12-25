@@ -12058,13 +12058,13 @@
      "categoryLabel": "제작",
      "instructions": [
       "① 채팅에 아래 요청문을 그대로 보내 테스트 링크를 받는다(10분).\n② 내 폰에서 그 링크를 열고 과업 3개를 처음부터 끝까지 눌러 본다. 막힌 곳과 이상한 문구는 바로 캡처한다(25분).\n③ 캡처를 채팅에 붙여 고쳐 달라고 한다. 오늘 못 고친 것은 아래 기입표에 남겨 12/28 09:00 파일럿 때 다시 본다(25분).",
-      "그대로 붙여 넣을 요청문\n“실제 시험 앱(teuim 저장소 index.html)을 그대로 복사해서 선생님 테스트용 링크를 하나 만들어 줘. 저장하는 곳(ROOM)만 exam-tracker-test로 바꾸고, 반과 시간표는 실제 앱 것을 한 번 복사해 넣어 줘. 학생 이름과 전화번호는 넣지 말고 예시 이름으로 바꾸고, 문자 보내기는 막아 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”",
-      "눌러 볼 과업 3개 (AI 초안, 12/28 08:00에 확정)\n| 과업 | 선생님께 읽어 드릴 말 |\n| 1 시험 추가 | “오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.” |\n| 2 시험 수정 | “방금 올린 시험에 사진을 한 장 더 넣어 주세요.” |\n| 3 재시험 추가 | “이 반 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.” |",
+      "그대로 붙여 넣을 요청문\n“실제 시험 앱(teuim 저장소 index.html)을 그대로 복사해서 선생님 테스트용 링크를 하나 만들어 줘. 저장하는 곳(ROOM)만 exam-tracker-test로 바꾸고, 반과 시간표는 실제 앱 것을 한 번 복사해 넣어 줘. 학생 이름과 전화번호는 넣지 말고 예시 이름으로 바꾸고, 문자 보내기는 막아 줘. 오른쪽 위 구석을 빠르게 3번 누르면 걸린 시간과 거친 화면 수가 보이고, 거기서 처음 상태로 되돌릴 수 있게 해 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”",
+      "눌러 볼 과업 3개 (AI 초안, 12/28 08:00에 확정)\n| 과업 | 선생님께 읽어 드릴 말 |\n| 1 시험 추가 | “오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.” |\n| 2 시험 수정 | “방금 올린 시험에 사진을 한 장 더 넣어 주세요.” |\n| 3 재시험 추가 | “방금 올린 반의 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.” |",
       "다 된 모습\n그림:app_check_1227"
      ],
      "output": "테스트 링크 · 과업 3개 확인 메모",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">12/29~31 선생님 테스트 전에 내가 먼저 끝까지 눌러 보고 막히는 곳을 고친다. 실제 앱에 그대로 올리면 직원 모두가 보는 시험 기록에 테스트 답지가 섞이기 때문에, 실제 앱과 똑같고 저장하는 곳만 다른 테스트 링크로 한다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보내 테스트 링크를 받는다(10분).<br>② 내 폰에서 그 링크를 열고 과업 3개를 처음부터 끝까지 눌러 본다. 막힌 곳과 이상한 문구는 바로 캡처한다(25분).<br>③ 캡처를 채팅에 붙여 고쳐 달라고 한다. 오늘 못 고친 것은 아래 기입표에 남겨 12/28 09:00 파일럿 때 다시 본다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“실제 시험 앱(teuim 저장소 index.html)을 그대로 복사해서 선생님 테스트용 링크를 하나 만들어 줘. 저장하는 곳(ROOM)만 exam-tracker-test로 바꾸고, 반과 시간표는 실제 앱 것을 한 번 복사해 넣어 줘. 학생 이름과 전화번호는 넣지 말고 예시 이름으로 바꾸고, 문자 보내기는 막아 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">눌러 볼 과업 3개 (AI 초안, 12/28 08:00에 확정)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">과업</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">선생님께 읽어 드릴 말</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">1 시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.”</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">2 시험 수정</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“방금 올린 시험에 사진을 한 장 더 넣어 주세요.”</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">3 재시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“이 반 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.”</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 1 — 테스트 답지는 테스트 링크에만</div><div style=\"display:flex;gap:14px;padding:8px\"><div style=\"width:112px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">테스트 링크 (폰)</div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><b>2026년 12월 ▾</b><div style=\"border-left:4px solid #2E9E5B;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC · 5명</b><br>테스트 답지 1장</div><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>BCD · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"border-left:4px solid #F08C2E;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC 재시험</b><br>학생 1</div></div></div><div style=\"width:112px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">실제 앱 (폰)</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><b>2026년 12월 ▾</b><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>BCD · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"color:#6B7280;margin-top:4px\">테스트 답지가 안 보인다</div></div></div></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 과업 확인 기입표 (예시)</div><div style=\"display:grid;grid-template-columns:1fr 40px 1.3fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업</span><span style=\"font-weight:700;color:#6B7280\">끝까지</span><span style=\"font-weight:700;color:#6B7280\">막힌 곳</span><span style=\"font-weight:700;color:#6B7280\">고쳤나</span><span style=\"\">1 시험 추가</span><span style=\"\">○</span><span style=\"\">없음</span><span style=\"\">—</span><span style=\"\">2 시험 수정</span><span style=\"\">○</span><span style=\"\">사진 추가 문구가 헷갈림</span><span style=\"\">○</span><span style=\"\">3 재시험 추가</span><span style=\"\">○</span><span style=\"\">날짜가 안 보임</span><span style=\"\">12/28에 다시</span></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>테스트 링크 · 과업 3개 확인 메모</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>테스트 링크에서 과업 3개가 끝까지 되고, 실제 앱에는 테스트 답지가 안 보이는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/27 16:00 ‘고해상도 화면으로 폰 테스트 링크 다시 만들기(hifi.html)’ 자리다. 테스트를 실제 앱으로 하기로 해서 바꿨다(12/22 형진 님 결정).</p></section>",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">12/29~31 선생님 테스트 전에 내가 먼저 끝까지 눌러 보고 막히는 곳을 고친다. 실제 앱에 그대로 올리면 직원 모두가 보는 시험 기록에 테스트 답지가 섞이기 때문에, 실제 앱과 똑같고 저장하는 곳만 다른 테스트 링크로 한다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 채팅에 아래 요청문을 그대로 보내 테스트 링크를 받는다(10분).<br>② 내 폰에서 그 링크를 열고 과업 3개를 처음부터 끝까지 눌러 본다. 막힌 곳과 이상한 문구는 바로 캡처한다(25분).<br>③ 캡처를 채팅에 붙여 고쳐 달라고 한다. 오늘 못 고친 것은 아래 기입표에 남겨 12/28 09:00 파일럿 때 다시 본다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“실제 시험 앱(teuim 저장소 index.html)을 그대로 복사해서 선생님 테스트용 링크를 하나 만들어 줘. 저장하는 곳(ROOM)만 exam-tracker-test로 바꾸고, 반과 시간표는 실제 앱 것을 한 번 복사해 넣어 줘. 학생 이름과 전화번호는 넣지 말고 예시 이름으로 바꾸고, 문자 보내기는 막아 줘. 오른쪽 위 구석을 빠르게 3번 누르면 걸린 시간과 거친 화면 수가 보이고, 거기서 처음 상태로 되돌릴 수 있게 해 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">눌러 볼 과업 3개 (AI 초안, 12/28 08:00에 확정)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">과업</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">선생님께 읽어 드릴 말</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">1 시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.”</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">2 시험 수정</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“방금 올린 시험에 사진을 한 장 더 넣어 주세요.”</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">3 재시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“방금 올린 반의 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.”</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 1 — 테스트 답지는 테스트 링크에만</div><div style=\"display:flex;gap:14px;padding:8px\"><div style=\"width:112px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">테스트 링크 (폰)</div><div style=\"border:1.5px solid #0D99FF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><b>2026년 12월 ▾</b><div style=\"border-left:4px solid #2E9E5B;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC · 5명</b><br>테스트 답지 1장</div><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>BCD · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"border-left:4px solid #F08C2E;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC 재시험</b><br>학생 1</div></div></div><div style=\"width:112px;flex:none\"><div style=\"font-size:8.5px;color:#6B7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">실제 앱 (폰)</div><div style=\"border:1.5px solid #9CA3AF;border-radius:6px;background:#fff;padding:4px;min-height:150px;font-size:8.5px;line-height:1.3;display:flex;flex-direction:column;gap:3px\"><b>2026년 12월 ▾</b><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>ABC · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"border-left:4px solid #E5484D;background:#E5E7EB;border-radius:6px;padding:3px 5px\"><b>BCD · 5명</b><br><span style=\"background:#fff;border-radius:4px;padding:0 4px\">＋ 시험 추가</span></div><div style=\"color:#6B7280;margin-top:4px\">테스트 답지가 안 보인다</div></div></div></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 과업 확인 기입표 (예시)</div><div style=\"display:grid;grid-template-columns:1fr 40px 1.3fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업</span><span style=\"font-weight:700;color:#6B7280\">끝까지</span><span style=\"font-weight:700;color:#6B7280\">막힌 곳</span><span style=\"font-weight:700;color:#6B7280\">고쳤나</span><span style=\"\">1 시험 추가</span><span style=\"\">○</span><span style=\"\">없음</span><span style=\"\">—</span><span style=\"\">2 시험 수정</span><span style=\"\">○</span><span style=\"\">사진 추가 문구가 헷갈림</span><span style=\"\">○</span><span style=\"\">3 재시험 추가</span><span style=\"\">○</span><span style=\"\">날짜가 안 보임</span><span style=\"\">12/28에 다시</span></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>테스트 링크 · 과업 3개 확인 메모</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>테스트 링크에서 과업 3개가 끝까지 되고, 실제 앱에는 테스트 답지가 안 보이는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/27 16:00 ‘고해상도 화면으로 폰 테스트 링크 다시 만들기(hifi.html)’ 자리다. 테스트를 실제 앱으로 하기로 해서 바꿨다(12/22 형진 님 결정).</p></section>",
      "acceptance": "테스트 링크에서 과업 3개가 끝까지 되고, 실제 앱에는 테스트 답지가 안 보이는가.",
      "recordSections": {
       "general": [
@@ -12113,47 +12113,90 @@
    "weekday": "월",
    "week": 9,
    "phase": "case01",
-   "title": "고해상도 테스트 준비 (파일럿)",
+   "title": "선생님 테스트 준비 · 리뷰어 요청",
    "blocks": [
     {
      "id": "w09d0b0",
-     "label": "계획 갱신",
+     "label": "테스트 계획 확정 (과업 3개 · 부를 분 5명)",
      "time": "08:00–09:00",
      "minutes": 60,
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "8주차 계획을 고해상도 기준으로 고친다. 과업 3개, 성공 기준(완료·시간·도움 없이), 사후 질문 2개.",
-      "어디서: 문서(테스트 계획 v2)\n| 칸 | 내용 |\n| 과업 3개 | 12/18 테스트 과업을 고해상도 화면 기준으로 고침 |\n| 성공 기준 | 완료 · 시간 · 도움 없이 |\n| 사후 질문 | “가장 헷갈렸던 곳은?” “실제로 쓴다면 무엇이 걱정되나요?” |"
+      "① 아래 과업 3개를 소리 내어 읽어 보고 어색한 말만 고친다. 어젯밤 눌러 보다가 막힌 과업이 있으면 그 문장도 같이 본다(20분).\n② ‘끝난 것으로 보는 때’가 맞는지 테스트 링크에서 확인한다(15분).\n③ 부를 분 다섯 명을 정해 기입표에 적고, 오늘 출근해서 아래 메시지로 부탁한다. 고친 앱을 처음 써 보는 분을 먼저 고르고, 모자라면 12/18에 해 본 E · A 선생님께 부탁한다(25분).",
+      "과업 3개와 끝난 것으로 보는 때 (AI 초안)\n| 과업 | 읽어 드릴 말 | 끝난 것으로 보는 때 |\n| 1 시험 추가 | “오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.” | 그 반에 올린 답지가 보인다 |\n| 2 시험 수정 | “방금 올린 시험에 사진을 한 장 더 넣어 주세요.” | 그 시험에 사진이 두 장 보인다 |\n| 3 재시험 추가 | “방금 올린 반의 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.” | 다음 수업 날 목록에 재시험이 보인다 |",
+      "그대로 보낼 부탁 메시지 (U3~U5는 ‘내일’만 바꾸기)\n“선생님, 내일 1시 30분쯤 10분만 시간 괜찮으실까요? 시험 앱 화면을 고쳤는데, 폰으로 세 가지만 눌러 봐 주시면 돼요. 잘하시는지 보는 게 아니라 앱이 불편한 곳을 찾는 거예요.”",
+      "다 된 모습\n그림:plan_1228"
      ],
-     "output": "테스트 계획 v2",
+     "output": "확정한 과업 3개 · 부를 분 5명",
      "resourceKeys": [
       "nng_tasks"
      ],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">고해상도는 와이어와 보는 것이 다르다. 과업과 성공 기준을 그에 맞춘다.</p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/task-scenarios-usability-testing/\">NN/g · Task Scenarios for Usability Testing</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 좋은 과업 문장 쓰는 법</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">8주차 계획을 고해상도 기준으로 고친다. 과업 3개, 성공 기준(완료·시간·도움 없이), 사후 질문 2개.</div><div class=\"step-block\" style=\"margin:0 0 10px\">어디서: 문서(테스트 계획 v2)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">칸</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">내용</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">과업 3개</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">12/18 테스트 과업을 고해상도 화면 기준으로 고침</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">성공 기준</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">완료 · 시간 · 도움 없이</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">사후 질문</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“가장 헷갈렸던 곳은?” “실제로 쓴다면 무엇이 걱정되나요?”</td></tr></table></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>테스트 계획 v2</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">다섯 분에게 같은 말로 시키고 같은 기준으로 봐야 결과를 합쳐서 말할 수 있다. 오늘 정한 문장과 기준은 12/31까지 바꾸지 않는다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/task-scenarios-usability-testing/\">NN/g · Task Scenarios for Usability Testing</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 좋은 과업 문장 쓰는 법</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 아래 과업 3개를 소리 내어 읽어 보고 어색한 말만 고친다. 어젯밤 눌러 보다가 막힌 과업이 있으면 그 문장도 같이 본다(20분).<br>② ‘끝난 것으로 보는 때’가 맞는지 테스트 링크에서 확인한다(15분).<br>③ 부를 분 다섯 명을 정해 기입표에 적고, 오늘 출근해서 아래 메시지로 부탁한다. 고친 앱을 처음 써 보는 분을 먼저 고르고, 모자라면 12/18에 해 본 E · A 선생님께 부탁한다(25분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">과업 3개와 끝난 것으로 보는 때 (AI 초안)<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">과업</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">읽어 드릴 말</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">끝난 것으로 보는 때</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">1 시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.”</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">그 반에 올린 답지가 보인다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">2 시험 수정</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“방금 올린 시험에 사진을 한 장 더 넣어 주세요.”</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">그 시험에 사진이 두 장 보인다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">3 재시험 추가</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“방금 올린 반의 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.”</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">다음 수업 날 목록에 재시험이 보인다</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 보낼 부탁 메시지 (U3~U5는 ‘내일’만 바꾸기)<br>“선생님, 내일 1시 30분쯤 10분만 시간 괜찮으실까요? 시험 앱 화면을 고쳤는데, 폰으로 세 가지만 눌러 봐 주시면 돼요. 잘하시는지 보는 게 아니라 앱이 불편한 곳을 찾는 거예요.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 1 — 부를 분</div><div style=\"display:grid;grid-template-columns:28px 1fr 1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\"></span><span style=\"font-weight:700;color:#6B7280\">누구</span><span style=\"font-weight:700;color:#6B7280\">언제</span><span style=\"font-weight:700;color:#6B7280\">폰</span><span style=\"\">U1</span><span style=\"\">C 선생님</span><span style=\"\">12/29 13:30</span><span style=\"\">갤럭시</span><span style=\"\">U2</span><span style=\"\">D 선생님</span><span style=\"\">12/29 13:40</span><span style=\"\">아이폰</span><span style=\"\">U3</span><span style=\"\">F 선생님</span><span style=\"\">12/30 13:30</span><span style=\"\">갤럭시</span><span style=\"\">U4</span><span style=\"\">G 선생님</span><span style=\"\">12/30 13:40</span><span style=\"\">아이폰</span><span style=\"\">U5</span><span style=\"\">L 선생님</span><span style=\"\">12/31 13:30</span><span style=\"\">갤럭시</span></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 과업에서 고친 말</div><div style=\"display:grid;grid-template-columns:34px 1.2fr 1.2fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업</span><span style=\"font-weight:700;color:#6B7280\">고친 말</span><span style=\"font-weight:700;color:#6B7280\">왜 고쳤나</span><span style=\"\">1</span><span style=\"\">“오늘 수업하는 반 중에 …”</span><span style=\"\">‘안 올린 반’이 어디까지인지 헷갈려서</span><span style=\"\">2</span><span style=\"\">그대로</span><span style=\"\"></span><span style=\"\">3</span><span style=\"\">그대로</span><span style=\"\"></span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">선생님 이름과 폰은 지어낸 예시다. 고칠 말이 없으면 ‘그대로’만 적는다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>확정한 과업 3개 · 부를 분 5명</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>과업 문장에 버튼 이름이 없고, 다섯 분의 날짜가 모두 적혀 있는가.</p></section>",
+     "acceptance": "과업 문장에 버튼 이름이 없고, 다섯 분의 날짜가 모두 적혀 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 과업 문장에 버튼 이름이 없고, 다섯 분의 날짜가 모두 적혀 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
-        "key": "out",
-        "label": "테스트 계획",
+        "key": "st1",
+        "label": "부를 분",
         "kind": "table",
         "columns": [
-         "과업 번호",
-         "과업 문장(참여자에게 읽어 줄 말)",
-         "성공 기준",
-         "측정(시간·오류)",
-         "시작 화면"
+         "순서",
+         "누구(E처럼 알파벳)",
+         "날짜 · 시각",
+         "폰 기종",
+         "답"
         ],
         "example": [
-         "T1",
-         "오늘 수업한 반의 시험 답지를 올려 주세요",
-         "도움 없이 올림 완료까지",
-         "시간, 되돌림 수",
-         "시험 목록"
+         "",
+         "",
+         "",
+         "",
+         ""
         ],
-        "rows": 4,
-        "tip": "과업 문장에 버튼 이름 같은 정답 힌트를 넣지 않습니다."
+        "rows": 5,
+        "tip": "",
+        "fixed": [
+         "U1 (12/29)",
+         "U2 (12/29)",
+         "U3 (12/30)",
+         "U4 (12/30)",
+         "U5 (12/31)"
+        ]
+       },
+       {
+        "key": "st2",
+        "label": "과업에서 고친 말",
+        "kind": "table",
+        "columns": [
+         "과업",
+         "고친 말",
+         "왜 고쳤나"
+        ],
+        "example": [
+         "",
+         "",
+         ""
+        ],
+        "rows": 3,
+        "tip": "고칠 말이 없으면 ‘그대로’만 적는다",
+        "fixed": [
+         "1 시험 추가",
+         "2 시험 수정",
+         "3 재시험 추가"
+        ]
        }
       ]
      },
@@ -12164,39 +12207,59 @@
     },
     {
      "id": "w09d0b1",
-     "label": "파일럿",
+     "label": "파일럿 (가족이나 친구 한 명과 먼저 해 보기)",
      "time": "09:00–10:00",
      "minutes": 60,
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "비참여자와 전체를 돌려 깨진 연결과 시간을 확인한다.",
-      "파일럿에서 볼 것\n| 볼 것 | 고칠 방법 |\n| 되물은 문장 | 과업 · 질문 문장을 쉬운 말로 |\n| 예정보다 길어진 곳 | 과업 줄이기 · 순서 바꾸기 |\n| 깨진 연결 · 막힌 화면 | 실제 앱에서 고치기 · 못 고치면 과업 바꾸기 |\n| 답이 짧았던 질문 | “최근에 ~했던 때”로 바꾸기 |"
+      "① 종이에 단어 몇 개를 적어 사진 두 장을 찍는다. 이 연습용 답지 사진과 테스트 링크를 가족이나 친구 한 명에게 카톡으로 보낸다. 부탁할 사람이 없으면 내가 선생님 역할로 문장만 읽으면서 해 본다(15분).\n② “학원 선생님이 시험 답지를 올리는 앱이야”까지만 알려 주고, 옆에서 또는 통화하면서 과업 3개를 그대로 읽어 준다. 막혀도 답은 알려 주지 않는다(25분).\n③ 되물은 말과 멈춘 곳을 기입표에 적고, 아래 표를 보고 고칠지 정한다(20분).",
+      "이럴 때는 이렇게\n| 있었던 일 | 할 일 |\n| 과업 문장을 되물었다 | 문장을 쉬운 말로 고친다 |\n| 세 과업이 8분을 넘었다 | 과업 2를 뺀다 |\n| 링크가 안 눌리거나 오류가 났다 | 10:10에 테스트 링크를 고친다 |\n| 화면에서 헷갈려 멈췄다 | 고치지 않고 선생님도 같은 곳에서 멈추는지 본다 |",
+      "다 된 모습\n그림:pilot_1228"
      ],
-     "output": "파일럿 수정",
+     "output": "파일럿 기록",
      "resourceKeys": [
       "nng_pilot"
      ],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">실제 참여자와의 시간은 다시 얻기 어렵다. 참여자가 아닌 사람과 먼저 돌려 보면 헷갈리는 문장·너무 긴 시간·깨진 연결을 실전 전에 고칠 수 있다.</p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/pilot-testing/\">NN/g · Pilot Testing</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 파일럿에서 확인할 것</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">비참여자와 전체를 돌려 깨진 연결과 시간을 확인한다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">파일럿에서 볼 것<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">볼 것</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">고칠 방법</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">되물은 문장</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">과업 · 질문 문장을 쉬운 말로</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">예정보다 길어진 곳</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">과업 줄이기 · 순서 바꾸기</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">깨진 연결 · 막힌 화면</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">실제 앱에서 고치기 · 못 고치면 과업 바꾸기</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">답이 짧았던 질문</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">“최근에 ~했던 때”로 바꾸기</td></tr></table></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>파일럿 수정</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">파일럿은 진짜 테스트 전에 다른 사람과 한 번 해 보는 연습이다. 선생님 시간은 다시 얻기 어려우니 헷갈리는 문장과 너무 긴 과업을 여기서 먼저 찾는다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/pilot-testing/\">NN/g · Pilot Testing</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 파일럿에서 확인할 것</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 종이에 단어 몇 개를 적어 사진 두 장을 찍는다. 이 연습용 답지 사진과 테스트 링크를 가족이나 친구 한 명에게 카톡으로 보낸다. 부탁할 사람이 없으면 내가 선생님 역할로 문장만 읽으면서 해 본다(15분).<br>② “학원 선생님이 시험 답지를 올리는 앱이야”까지만 알려 주고, 옆에서 또는 통화하면서 과업 3개를 그대로 읽어 준다. 막혀도 답은 알려 주지 않는다(25분).<br>③ 되물은 말과 멈춘 곳을 기입표에 적고, 아래 표를 보고 고칠지 정한다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">이럴 때는 이렇게<br><div style=\"overflow-x:auto;margin:6px 0\"><table style=\"border-collapse:collapse;font-size:.95em;min-width:100%\"><tr><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">있었던 일</th><th style=\"border:1px solid #D1D5DB;padding:6px 8px;background:#F3F4F6;text-align:left;font-weight:700;min-width:7em;white-space:nowrap\">할 일</th></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">과업 문장을 되물었다</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">문장을 쉬운 말로 고친다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">세 과업이 8분을 넘었다</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">과업 2를 뺀다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">링크가 안 눌리거나 오류가 났다</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">10:10에 테스트 링크를 고친다</td></tr><tr><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">화면에서 헷갈려 멈췄다</td><td style=\"border:1px solid #D1D5DB;padding:6px 8px;vertical-align:top;text-align:left;min-width:7em;line-height:1.5\">고치지 않고 선생님도 같은 곳에서 멈추는지 본다</td></tr></table></div></div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 파일럿 기록</div><div style=\"display:grid;grid-template-columns:30px 54px 1.4fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업</span><span style=\"font-weight:700;color:#6B7280\">걸린 시간</span><span style=\"font-weight:700;color:#6B7280\">되물은 말 · 멈춘 곳</span><span style=\"font-weight:700;color:#6B7280\">고칠 것</span><span style=\"\">1</span><span style=\"\">1분 10초</span><span style=\"\">“안 올라간 게 어떤 거야?”</span><span style=\"\">과업 문장</span><span style=\"\">2</span><span style=\"\">0분 40초</span><span style=\"\">사진 추가를 한참 찾음</span><span style=\"\">두고 본다</span><span style=\"\">3</span><span style=\"\">1분 50초</span><span style=\"\">학생을 고른 뒤 멈춤</span><span style=\"\">테스트 링크</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">숫자와 말은 지어낸 예시다. 화면이 불편해서 멈춘 것은 고치지 않고 선생님도 같은 곳에서 멈추는지 본다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>파일럿 기록</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>과업 3개의 걸린 시간과 고칠 것이 한 줄씩 있는가.</p></section>",
+     "acceptance": "과업 3개의 걸린 시간과 고칠 것이 한 줄씩 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 과업 3개의 걸린 시간과 고칠 것이 한 줄씩 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
-        "key": "out",
-        "label": "파일럿 수정 목록",
+        "key": "st1",
+        "label": "파일럿 기록",
         "kind": "table",
         "columns": [
-         "발견한 문제",
-         "종류(과업 문장·순서·시간·장비)",
-         "수정 내용"
+         "과업",
+         "걸린 시간",
+         "되물은 말 · 멈춘 곳",
+         "고칠 것"
         ],
         "example": [
-         "과업 문장에 “재시험” 버튼 이름이 그대로 나옴",
-         "과업 문장",
-         "“다음 주에 다시 볼 날을 정해 두세요”로 변경"
+         "",
+         "",
+         "",
+         ""
         ],
-        "rows": 5,
-        "tip": ""
+        "rows": 3,
+        "tip": "",
+        "fixed": [
+         "1 시험 추가",
+         "2 시험 수정",
+         "3 재시험 추가"
+        ]
        }
       ]
      },
@@ -12207,34 +12270,49 @@
     },
     {
      "id": "w09d0b2",
-     "label": "파일럿 수정 반영",
+     "label": "파일럿에서 나온 것 고치기 · 휴대폰 메모 만들기",
      "time": "10:10–11:00",
      "minutes": 50,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "연결·문구를 고치고 테스트용 시작 화면을 준비한다.",
-      "→ 아래 ‘결과물 기입표’의 「파일럿 수정 반영」에 적는다 (예시 한 줄 있음)"
+      "① 파일럿 기록을 붙여서 아래 요청문을 채팅에 보낸다(10분).\n② 고친 링크로 과업 3개를 폰에서 다시 눌러 본다. 오른쪽 위를 3번 눌러 시간과 화면 수가 보이는지, 처음 상태로 되돌아가는지도 본다(25분).\n③ 받은 메모를 읽어 보고 내 말투로 고쳐 휴대폰 메모에 넣는다(15분).",
+      "그대로 붙여 넣을 요청문\n“파일럿 기록이야: [기입표 내용 붙여 넣기]. 여기서 ‘테스트 링크’라고 적은 것만 테스트 링크에서 고쳐 줘. 실제 앱 파일은 건드리지 마. 그리고 내일 선생님 앞에서 보고 읽을 메모 한 장을 만들어 줘. 시작할 때 할 말, 과업 3개, 막혔을 때 할 말, 끝나고 물을 말 2개 순서로, 과업 문장은 오늘 확정한 그대로 넣어 줘.”",
+      "다 된 모습\n그림:memo_1228"
      ],
-     "output": "테스트 준비 완료",
+     "output": "고친 테스트 링크 · 휴대폰 메모 한 장",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">파일럿에서 나온 문제를 고치지 않으면 실제 테스트에서 같은 곳에서 막힌다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">연결·문구를 고치고 테스트용 시작 화면을 준비한다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">→ 아래 ‘결과물 기입표’의 「파일럿 수정 반영」에 적는다 (예시 한 줄 있음)</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>테스트 준비 완료</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">파일럿에서 걸린 곳을 그대로 두면 내일 선생님도 같은 곳에서 걸려서, 앱이 불편한 건지 테스트 준비가 덜 된 건지 알 수 없다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 파일럿 기록을 붙여서 아래 요청문을 채팅에 보낸다(10분).<br>② 고친 링크로 과업 3개를 폰에서 다시 눌러 본다. 오른쪽 위를 3번 눌러 시간과 화면 수가 보이는지, 처음 상태로 되돌아가는지도 본다(25분).<br>③ 받은 메모를 읽어 보고 내 말투로 고쳐 휴대폰 메모에 넣는다(15분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“파일럿 기록이야: [기입표 내용 붙여 넣기]. 여기서 ‘테스트 링크’라고 적은 것만 테스트 링크에서 고쳐 줘. 실제 앱 파일은 건드리지 마. 그리고 내일 선생님 앞에서 보고 읽을 메모 한 장을 만들어 줘. 시작할 때 할 말, 과업 3개, 막혔을 때 할 말, 끝나고 물을 말 2개 순서로, 과업 문장은 오늘 확정한 그대로 넣어 줘.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 휴대폰 메모 한 장</div><div style=\"display:grid;grid-template-columns:44px 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">언제</span><span style=\"font-weight:700;color:#6B7280\">읽을 말</span><span style=\"\">시작</span><span style=\"\">“잘하시는지 보는 게 아니라 앱이 불편한 곳을 찾는 거예요. 이름 없이 메모만 할게요. 떠오르는 생각을 말하면서 해 주세요.”</span><span style=\"\">과업 1</span><span style=\"\">“오늘 수업하는 반 중에 답지가 안 올라간 반을 찾아서 답지를 올려 주세요.”</span><span style=\"\">과업 2</span><span style=\"\">“방금 올린 시험에 사진을 한 장 더 넣어 주세요.”</span><span style=\"\">과업 3</span><span style=\"\">“방금 올린 반의 학생 한 명이 시험을 다시 봐야 해요. 다음 수업 날에 다시 보게 해 주세요.”</span><span style=\"\">막히면</span><span style=\"\">“지금 무엇을 찾고 계세요?”</span><span style=\"\">끝나고</span><span style=\"\">“가장 헷갈렸던 곳은 어디였어요?” “수업 사이에 쓴다면 무엇이 걱정되세요?”</span></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 테스트 링크 · 휴대폰 메모 한 장</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>고친 링크에서 과업 3개가 끝까지 되고, 처음 상태로 되돌릴 수 있는가.</p></section>",
+     "acceptance": "고친 링크에서 과업 3개가 끝까지 되고, 처음 상태로 되돌릴 수 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 고친 링크에서 과업 3개가 끝까지 되고, 처음 상태로 되돌릴 수 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
         "key": "st1",
-        "label": "파일럿 수정 반영",
+        "label": "고친 것",
         "kind": "table",
         "columns": [
          "파일럿에서 나온 것",
-         "고친 곳"
+         "고친 것",
+         "다시 눌러 봄"
         ],
         "example": [
-         "과업 2 문장을 되물음",
-         "“재시험을 넣으세요” → “다음 주에 다시 볼 날을 정해 두세요”"
+         "과업 1을 되물음",
+         "“답지가 안 올라간 반”으로 말을 바꿈",
+         "○"
         ],
-        "rows": 5,
+        "rows": 4,
         "tip": ""
        }
       ]
@@ -12246,20 +12324,33 @@
     },
     {
      "id": "w09d0b3",
-     "label": "리뷰어 찾기와 요청",
+     "label": "리뷰어에게 크리틱 요청 보내기",
      "time": "22:00–23:00",
      "minutes": 60,
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "디자이너 1~2명에게 요청한다: 지인, 디자인 커뮤니티, 무료 멘토링 플랫폼(ADPList 등). 칭찬보다 결함을 짚어 달라고 부탁한다.",
-      "요청 메시지 틀 (메신저 · 메일)\n“안녕하세요, UI/UX로 직무를 바꾸려고 준비 중인 ○○입니다. [사례 이름] 사례를 15분 정도 봐 주실 수 있을까요? 특히 ① ○○ ② ○○ ③ ○○ 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. 링크: [보기 권한 링크]”\n· 질문 3개를 구체적으로(“반 목록에서 안 올린 반이 바로 보이나요?”) → 막연한 칭찬 대신 고칠 거리가 돌아온다\n· 찾을 곳 — 지인 · 디자인 커뮤니티 · ADPList(무료 멘토링) · 디스콰이엇"
+      "① 보낼 분을 고른다. 디자이너 지인이 있으면 먼저 부탁하고, 없으면 ADPList(무료 멘토링 사이트)의 한국 멘토 목록 adplist.org/mentors/location/south-korea에서 한 명을 예약한다(25분).\n② 12/25에 만든 ‘크리틱 요청’ Frame 링크를 넣어 아래 메시지를 보낸다. 그 Frame을 아직 못 만들었으면 12/25 12:20 블록 문구부터 붙여 넣는다(25분).\n③ 누구에게 보냈는지 기입표에 적는다(10분).",
+      "그대로 보낼 메시지 (○○와 링크만 채우기)\n“안녕하세요, UI/UX 디자이너로 이직을 준비하는 ○○입니다. 학원 선생님이 수업 사이에 폰으로 시험 답지를 올리는 앱을 고치고 있어요. 15분 정도 봐 주실 수 있을까요? 특히 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. 1. 답지를 안 올린 반이 바로 눈에 들어오나요? 2. ‘시험 추가’와 톱니(반 설정)가 헷갈리지 않나요? 3. 시험 추가 화면에서 무엇을 먼저 해야 할지 보이나요? 12/31까지 알려 주시면 1월 8일 출시 전에 고칠 수 있어요. 링크: [크리틱 요청 링크]”",
+      "다 된 모습\n그림:review_1228"
      ],
-     "output": "요청 발송 기록",
+     "output": "보낸 메시지 · 리뷰 요청 기록",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">칭찬은 기분이 좋지만 고칠 거리를 주지 않는다. 결함을 짚어 달라고 부탁해야 쓸모 있는 피드백이 돌아온다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">디자이너 1~2명에게 요청한다: 지인, 디자인 커뮤니티, 무료 멘토링 플랫폼(ADPList 등). 칭찬보다 결함을 짚어 달라고 부탁한다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">요청 메시지 틀 (메신저 · 메일)<br>“안녕하세요, UI/UX로 직무를 바꾸려고 준비 중인 ○○입니다. [사례 이름] 사례를 15분 정도 봐 주실 수 있을까요? 특히 ① ○○ ② ○○ ③ ○○ 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. 링크: [보기 권한 링크]”<br>· 질문 3개를 구체적으로(“반 목록에서 안 올린 반이 바로 보이나요?”) → 막연한 칭찬 대신 고칠 거리가 돌아온다<br>· 찾을 곳 — 지인 · 디자인 커뮤니티 · ADPList(무료 멘토링) · 디스콰이엇</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>요청 발송 기록</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 12/25 블록이다. 12/20 · 12/21을 못 해서 옮겼다(12/22 형진 님 확인). 답이 늦으면 10주차 중 받은 대로 반영한다. 끝내 못 받으면 “자기 점검만 함”이라고 기록한다. 12/23 · 12/24 밤에 일정이 있어 옮겼다(12/23 형진 님).</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">크리틱은 다른 디자이너에게 화면의 부족한 점을 듣는 일이다. 받은 지적과 그중 무엇을 왜 고쳤는지가 사례 페이지에 들어간다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달 (크리틱과 고친 점)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 보낼 분을 고른다. 디자이너 지인이 있으면 먼저 부탁하고, 없으면 ADPList(무료 멘토링 사이트)의 한국 멘토 목록 adplist.org/mentors/location/south-korea에서 한 명을 예약한다(25분).<br>② 12/25에 만든 ‘크리틱 요청’ Frame 링크를 넣어 아래 메시지를 보낸다. 그 Frame을 아직 못 만들었으면 12/25 12:20 블록 문구부터 붙여 넣는다(25분).<br>③ 누구에게 보냈는지 기입표에 적는다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 보낼 메시지 (○○와 링크만 채우기)<br>“안녕하세요, UI/UX 디자이너로 이직을 준비하는 ○○입니다. 학원 선생님이 수업 사이에 폰으로 시험 답지를 올리는 앱을 고치고 있어요. 15분 정도 봐 주실 수 있을까요? 특히 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. 1. 답지를 안 올린 반이 바로 눈에 들어오나요? 2. ‘시험 추가’와 톱니(반 설정)가 헷갈리지 않나요? 3. 시험 추가 화면에서 무엇을 먼저 해야 할지 보이나요? 12/31까지 알려 주시면 1월 8일 출시 전에 고칠 수 있어요. 링크: [크리틱 요청 링크]”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 1 — 보낸 메시지</div><div style=\"padding:8px;font-size:9.5px;line-height:1.5\"><div style=\"background:#FEF3C7;border-radius:8px;padding:6px 8px\">안녕하세요, UI/UX 디자이너로 이직을 준비하는 ○○입니다. … 특히 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. …<br><span style=\"color:#1D4ED8;text-decoration:underline\">크리틱 요청 (Figma 링크)</span></div></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 리뷰 요청 기록</div><div style=\"display:grid;grid-template-columns:1.2fr 44px 50px 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">받는 사람</span><span style=\"font-weight:700;color:#6B7280\">보낸 날</span><span style=\"font-weight:700;color:#6B7280\">어디로</span><span style=\"font-weight:700;color:#6B7280\">답</span><span style=\"\">디자이너 지인</span><span style=\"\">12/28</span><span style=\"\">카톡</span><span style=\"\">기다림</span><span style=\"\">ADPList 멘토</span><span style=\"\">12/28</span><span style=\"\">예약</span><span style=\"\">1/3 저녁 상담</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">받는 사람과 날짜는 지어낸 예시다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>보낸 메시지 · 리뷰 요청 기록</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>한 명 이상에게 보냈고, 링크가 로그아웃한 창에서도 열리는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>받은 지적은 1/1 10:10 블록에서 반영한다. 늦게 오면 받은 날 반영하고, 끝내 못 받으면 혼자 점검했다고 그대로 쓴다.</p></section>",
+     "acceptance": "한 명 이상에게 보냈고, 링크가 로그아웃한 창에서도 열리는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 한 명 이상에게 보냈고, 링크가 로그아웃한 창에서도 열리는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
         "key": "out",
@@ -12267,19 +12358,17 @@
         "kind": "table",
         "columns": [
          "받는 사람",
-         "보낸 날짜",
-         "보낸 자료",
-         "구체적으로 물은 것",
+         "보낸 날",
+         "어디로 보냈나",
          "답 상태"
         ],
         "example": [
-         "디자이너 A",
-         "1/12",
-         "사례 링크",
-         "결과 섹션이 설득력 있는지",
-         "답 받음"
+         "디자이너 지인",
+         "12/28",
+         "카톡",
+         "기다림"
         ],
-        "rows": 5,
+        "rows": 4,
         "tip": ""
        }
       ]
@@ -12296,49 +12385,61 @@
    "weekday": "화",
    "week": 9,
    "phase": "case01",
-   "title": "고해상도 테스트 U1 · U2",
+   "title": "선생님 테스트 1일차 (U1 · U2)",
    "blocks": [
     {
      "id": "w09d1b0",
-     "label": "테스트 준비 (U1·U2 진행표 · 실제 앱 · 기록 양식)",
+     "label": "테스트 직전 점검 · 남은 디자인 마무리",
      "time": "08:00–10:00",
      "minutes": 120,
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "오늘 13:30 U1 · U2 테스트를 준비한다. 아래 진행 순서를 휴대폰 메모로 옮기고, 실제 앱(hkjk8878.github.io/teuim)에서 과업이 휴대폰으로 끝까지 되는지, 기록 양식 칸이 있는지 본다. 테스트는 13:30 근무 중 블록에서 한다.",
-      "“하면서 떠오르는 생각을 소리 내어 말해 주세요”라고 안내한다(생각 말하기) → 어디서 왜 헤매는지 알 수 있다.",
-      "막혀도 답을 알려주지 않는다.",
-      "진행 순서 (계획서를 옆에 두고)\n| 순서 | 할 말 · 할 일 |\n| 시작 | “화면을 평가하는 게 아니라 화면을 시험하는 거예요. 틀려도 괜찮아요” → 메모 동의(녹음 · 녹화 안 함) |\n| 과업 | 계획서 문장을 그대로 읽어 준다(버튼 이름을 말하지 않는다) |\n| 진행 중 | “생각나는 걸 소리 내어 말해 주세요” · 막히면 “지금 무엇을 찾고 계세요?”만 |\n| 기록 | 과업마다 시작·끝 시각, 멈춘 곳, 도움 요청 여부 |\n| 끝나고 | 사후 질문 2개 → 감사 |\n→ 아래 ‘결과물 기입표’의 「기록 양식」에 적는다 (예시 한 줄 있음)\n· 기록은 메모로만 한다. 막힌 화면은 테스트가 끝난 뒤 같은 화면을 내가 다시 열어 캡처한다"
+      "① 테스트 링크를 처음 상태로 되돌리고, 내 폰에서 과업 3개가 되는지 한 번 눌러 본다. 다 해 본 뒤 다시 처음 상태로 되돌린다(15분).\n② 휴대폰 메모를 소리 내어 한 번 읽는다. 선생님께 보낼 링크와 연습용 답지 사진 두 장도 카톡에 준비해 둔다(15분).\n③ 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 디자인 중 못 끝낸 화면을 마무리한다. 다 끝났으면 밤 22:00의 상태 화면 디자인을 먼저 시작한다(90분).",
+      "다 된 모습\n그림:ready_1229"
      ],
-     "output": "U1·U2 기록",
+     "output": "테스트 준비 끝 · 디자인 화면 4장",
      "resourceKeys": [
       "nng_test"
      ],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">생각을 소리 내 말하게 하면 어디서 왜 헷갈렸는지 들을 수 있다. 답을 알려 주지 않는 것은 실제로 쓸 때는 옆에서 도와줄 사람이 없기 때문이다.</p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/usability-testing-101/\">NN/g · Usability Testing 101</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 테스트 진행 기본</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">오늘 13:30 U1 · U2 테스트를 준비한다. 아래 진행 순서를 휴대폰 메모로 옮기고, 실제 앱(hkjk8878.github.io/teuim)에서 과업이 휴대폰으로 끝까지 되는지, 기록 양식 칸이 있는지 본다. 테스트는 13:30 근무 중 블록에서 한다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">“하면서 떠오르는 생각을 소리 내어 말해 주세요”라고 안내한다(생각 말하기) → 어디서 왜 헤매는지 알 수 있다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">막혀도 답을 알려주지 않는다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">진행 순서 (계획서를 옆에 두고)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">시작</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">“화면을 평가하는 게 아니라 화면을 시험하는 거예요. 틀려도 괜찮아요”</li><li style=\"margin:3px 0;\">메모 동의(녹음 · 녹화 안 함)</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">과업</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">계획서 문장을 그대로 읽어 준다(버튼 이름을 말하지 않는다)</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">진행 중</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">“생각나는 걸 소리 내어 말해 주세요” · 막히면 “지금 무엇을 찾고 계세요?”만</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">기록</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">과업마다 시작·끝 시각, 멈춘 곳, 도움 요청 여부</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">끝나고</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">사후 질문 2개</li><li style=\"margin:3px 0;\">감사</li></ol></div></div>→ 아래 ‘결과물 기입표’의 「기록 양식」에 적는다 (예시 한 줄 있음)<br>· 기록은 메모로만 한다. 막힌 화면은 테스트가 끝난 뒤 같은 화면을 내가 다시 열어 캡처한다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>U1·U2 기록</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">오후 1시 30분 테스트가 끊기지 않게 링크와 사진, 읽을 말을 마지막으로 확인한다. 준비는 어제 거의 끝났으니 남는 시간에는 12/25에 못 끝낸 디자인을 마친다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/usability-testing-101/\">NN/g · Usability Testing 101</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 테스트 진행 기본</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 테스트 링크를 처음 상태로 되돌리고, 내 폰에서 과업 3개가 되는지 한 번 눌러 본다. 다 해 본 뒤 다시 처음 상태로 되돌린다(15분).<br>② 휴대폰 메모를 소리 내어 한 번 읽는다. 선생님께 보낼 링크와 연습용 답지 사진 두 장도 카톡에 준비해 둔다(15분).<br>③ 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 디자인 중 못 끝낸 화면을 마무리한다. 다 끝났으면 밤 22:00의 상태 화면 디자인을 먼저 시작한다(90분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 테스트 직전 점검</div><div style=\"display:grid;grid-template-columns:1fr 1.2fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">점검</span><span style=\"font-weight:700;color:#6B7280\">결과</span><span style=\"\">테스트 링크가 처음 상태인가</span><span style=\"color:#15803D;font-weight:700\">안 올린 반이 빨간색으로 보임 ✓</span><span style=\"\">내 폰에서 과업 3개</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">연습용 답지 사진 2장</span><span style=\"color:#15803D;font-weight:700\">카톡으로 보낼 준비 됨 ✓</span><span style=\"\">휴대폰 메모</span><span style=\"color:#15803D;font-weight:700\">소리 내어 한 번 읽음 ✓</span></div></div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>테스트 준비 끝 · 디자인 화면 4장</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>테스트 링크가 처음 상태이고, 휴대폰에 링크 · 사진 두 장 · 메모가 있는가.</p></section>",
+     "acceptance": "테스트 링크가 처음 상태이고, 휴대폰에 링크 · 사진 두 장 · 메모가 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 테스트 링크가 처음 상태이고, 휴대폰에 링크 · 사진 두 장 · 메모가 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
         "key": "st1",
-        "label": "기록 양식",
+        "label": "디자인 마무리",
         "kind": "table",
         "columns": [
-         "과업",
-         "성공",
-         "시간",
-         "멈춘 곳",
-         "한 말"
+         "화면",
+         "다 됐나",
+         "남은 것"
         ],
         "example": [
-         "1",
-         "○",
-         "48초",
-         "올리기 화면",
-         "“어느 반으로 올라간 거지?”"
+         "",
+         "",
+         ""
         ],
-        "rows": 5,
-        "tip": ""
+        "rows": 4,
+        "tip": "",
+        "fixed": [
+         "시험 목록-기본",
+         "시험 추가-기본",
+         "시험 수정-기본",
+         "재시험-추가"
+        ]
        }
       ]
      },
@@ -12349,42 +12450,50 @@
     },
     {
      "id": "w09d1b1",
-     "label": "결과표 · 캡처 폴더 준비",
+     "label": "결과표 틀 · 캡처 폴더 준비",
      "time": "10:10–11:00",
      "minutes": 50,
      "category": "evidence",
      "categoryLabel": "분석",
      "instructions": [
-      "결과표에 U1~U5 줄을 미리 만들고, 캡처를 모을 폴더(참여자-과업 이름)를 만든다. 정리는 내일 아침에 한다."
+      "① 아래 요청문을 채팅에 보내 빈 결과표를 받는다(10분).\n② 사례 페이지에 쓸 숫자가 빠지지 않았는지 보고 고친다. 출시 전 숫자는 E · A 선생님 것이라, 두 분이 다시 해 주실 때만 바로 견줄 수 있다(25분).\n③ PC에 테스트_1229 폴더를 만들고 캡처 이름은 U1-과업2처럼 쓴다(15분).",
+      "그대로 붙여 넣을 요청문\n“선생님 테스트 결과표를 빈 표로 만들어 줘. 줄은 U1~U5, 칸은 과업 1 · 2 · 3마다 도움 없이 끝냈나, 걸린 시간, 화면 수를 넣고 맨 끝에 헷갈린 점을 넣어 줘. 맨 위 두 줄에는 CASE01 시트 전후 비교 탭의 출시 전 숫자(E 선생님 4분 · 18화면, A 선생님 2분 · 13화면)를 참고로 넣어 줘. 시트는 고치지 마.”",
+      "다 된 모습\n그림:result_1229"
      ],
-     "output": "결과표",
+     "output": "빈 결과표 · 캡처 폴더",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">같은 형식으로 쌓아야 참여자끼리, 수정 전후끼리 비교할 수 있다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><p>결과표에 U1~U5 줄을 미리 만들고, 캡처를 모을 폴더(참여자-과업 이름)를 만든다. 정리는 내일 아침에 한다.</p></section><section class=\"sx sx-out\"><h4>결과물</h4><p>결과표</p></section><section class=\"sx sx-note\"><h4>예시</h4><p>그림 참고: 형식은 12/23 테스트 기록표 그림과 같다.</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">다섯 분 기록을 같은 표에 모아야 몇 분이 어디서 막혔는지 숫자로 말할 수 있다. 표는 AI가 만들고 나는 빠진 칸이 없는지 본다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 아래 요청문을 채팅에 보내 빈 결과표를 받는다(10분).<br>② 사례 페이지에 쓸 숫자가 빠지지 않았는지 보고 고친다. 출시 전 숫자는 E · A 선생님 것이라, 두 분이 다시 해 주실 때만 바로 견줄 수 있다(25분).<br>③ PC에 테스트_1229 폴더를 만들고 캡처 이름은 U1-과업2처럼 쓴다(15분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“선생님 테스트 결과표를 빈 표로 만들어 줘. 줄은 U1~U5, 칸은 과업 1 · 2 · 3마다 도움 없이 끝냈나, 걸린 시간, 화면 수를 넣고 맨 끝에 헷갈린 점을 넣어 줘. 맨 위 두 줄에는 CASE01 시트 전후 비교 탭의 출시 전 숫자(E 선생님 4분 · 18화면, A 선생님 2분 · 13화면)를 참고로 넣어 줘. 시트는 고치지 마.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 1 — 빈 결과표</div><div style=\"display:grid;grid-template-columns:52px 1.2fr 1fr 1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">누구</span><span style=\"font-weight:700;color:#6B7280\">과업 1</span><span style=\"font-weight:700;color:#6B7280\">과업 2</span><span style=\"font-weight:700;color:#6B7280\">과업 3</span><span style=\"font-weight:700;color:#6B7280\">헷갈린 점</span><span style=\"color:#6B7280\">출시 전 E</span><span style=\"color:#6B7280\">4분 · 18화면</span><span style=\"color:#6B7280\">—</span><span style=\"color:#6B7280\">—</span><span style=\"color:#6B7280\">참고</span><span style=\"color:#6B7280\">출시 전 A</span><span style=\"color:#6B7280\">2분 · 13화면</span><span style=\"color:#6B7280\">—</span><span style=\"color:#6B7280\">—</span><span style=\"color:#6B7280\">참고</span><span style=\"\">U1</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\">U2</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\">U3</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\">U4</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\">U5</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span></div></div><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 2 — 캡처 폴더 (테스트 뒤)</div><div style=\"padding:6px 8px;font-size:9.5px;line-height:1.6\"><b>테스트_1229</b> 폴더<br>U1-과업1.png<br>U1-과업3.png<br>U2-과업2.png</div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">출시 전 숫자는 시트 전후 비교 탭에 있는 실제 값이다. 과업마다 도움 없이 끝냈나 · 시간 · 화면 수를 한 칸에 적는다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>빈 결과표 · 캡처 폴더</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>다섯 분과 과업 3개 칸이 모두 있고, 캡처 폴더가 있는가.</p></section>",
+     "acceptance": "다섯 분과 과업 3개 칸이 모두 있고, 캡처 폴더가 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 다섯 분과 과업 3개 칸이 모두 있고, 캡처 폴더가 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
         "key": "out",
-        "label": "과업별 결과표",
+        "label": "결과표에서 고친 점",
         "kind": "table",
         "columns": [
-         "과업",
-         "안(A/B 또는 회차)",
-         "성공 / 전체",
-         "평균 시간",
-         "주요 오류·막힘",
-         "본 사람 수"
+         "AI가 만든 것",
+         "고친 것",
+         "이유"
         ],
         "example": [
-         "T1",
-         "고른 안 · 1회차",
-         "3 / 3",
-         "1분 30초",
-         "올리기 전 반 확인을 지나침",
-         "1/3"
+         "헷갈린 점 칸이 하나",
+         "과업마다 나눔",
+         "어느 과업에서 막혔는지 알아야 해서"
         ],
-        "rows": 6,
-        "tip": "참여자별 기록(테스트 기록)을 과업 단위로 모아 숫자로 정리합니다."
+        "rows": 3,
+        "tip": ""
        }
       ]
      },
@@ -12395,45 +12504,85 @@
     },
     {
      "id": "w09d1b2",
-     "label": "근무 중 · 테스트 U1·U2 (한 사람 10분)",
+     "label": "근무 중 · 선생님 테스트 U1 · U2 (한 분 10분)",
      "time": "13:30–13:55",
      "minutes": 25,
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "참여자 2명과 진행한다. 이름 없이 메모만 한다는 동의를 받는다(녹음 · 녹화는 하지 않는다).",
-      "“하면서 떠오르는 생각을 소리 내어 말해 주세요”라고 안내한다(생각 말하기) → 어디서 왜 헤매는지 알 수 있다.",
-      "막혀도 답을 알려주지 않는다.",
-      "진행 순서 (계획서를 옆에 두고)\n| 순서 | 할 말 · 할 일 |\n| 시작 | “화면을 평가하는 게 아니라 화면을 시험하는 거예요. 틀려도 괜찮아요” → 메모 동의(녹음 · 녹화 안 함) |\n| 과업 | 계획서 문장을 그대로 읽어 준다(버튼 이름을 말하지 않는다) |\n| 진행 중 | “생각나는 걸 소리 내어 말해 주세요” · 막히면 “지금 무엇을 찾고 계세요?”만 |\n| 기록 | 과업마다 시작·끝 시각, 멈춘 곳, 도움 요청 여부 |\n| 끝나고 | 사후 질문 2개 → 감사 |\n→ 아래 ‘결과물 기입표’의 「기록 양식」에 적는다 (예시 한 줄 있음)\n· 기록은 메모로만 한다. 막힌 화면은 테스트가 끝난 뒤 같은 화면을 내가 다시 열어 캡처한다"
+      "① 링크와 연습용 답지 사진 두 장을 선생님 폰으로 보내고, 휴대폰 메모의 시작하는 말을 읽는다. 녹음과 녹화는 하지 않는다(한 분 2분).\n② 과업 3개를 하나씩 읽어 드리고 지켜본다. 멈추시면 “지금 무엇을 찾고 계세요?”만 묻는다(한 분 6분).\n③ 끝나고 두 가지를 묻고, 오른쪽 위를 3번 눌러 시간과 화면 수를 적는다. U2를 시작하기 전에 처음 상태로 되돌린다(한 분 2분).",
+      "끝나고 물을 말\n“가장 헷갈렸던 곳은 어디였어요?”\n“수업 사이에 쓴다면 무엇이 걱정되세요?”",
+      "다 된 모습\n그림:test_1229"
      ],
-     "output": "U1·U2 기록",
+     "output": "U1 · U2 기록",
      "resourceKeys": [
       "nng_test"
      ],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">생각을 소리 내 말하게 하면 어디서 왜 헷갈렸는지 들을 수 있다. 답을 알려 주지 않는 것은 실제로 쓸 때는 옆에서 도와줄 사람이 없기 때문이다.</p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/usability-testing-101/\">NN/g · Usability Testing 101</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 테스트 진행 기본</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">참여자 2명과 진행한다. 이름 없이 메모만 한다는 동의를 받는다(녹음 · 녹화는 하지 않는다).</div><div class=\"step-block\" style=\"margin:0 0 10px\">“하면서 떠오르는 생각을 소리 내어 말해 주세요”라고 안내한다(생각 말하기) → 어디서 왜 헤매는지 알 수 있다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">막혀도 답을 알려주지 않는다.</div><div class=\"step-block\" style=\"margin:0 0 10px\">진행 순서 (계획서를 옆에 두고)<br><div class=\"step-cards\" style=\"display:flex;flex-direction:column;gap:10px;margin:8px 0\"><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">시작</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">“화면을 평가하는 게 아니라 화면을 시험하는 거예요. 틀려도 괜찮아요”</li><li style=\"margin:3px 0;\">메모 동의(녹음 · 녹화 안 함)</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">과업</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">계획서 문장을 그대로 읽어 준다(버튼 이름을 말하지 않는다)</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">진행 중</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">“생각나는 걸 소리 내어 말해 주세요” · 막히면 “지금 무엇을 찾고 계세요?”만</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">기록</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">과업마다 시작·끝 시각, 멈춘 곳, 도움 요청 여부</li></ol></div><div style=\"border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;background:#fff\"><div style=\"display:flex;align-items:center;gap:8px;margin-bottom:4px\"><span style=\"display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:13px;background:#1F2937;color:#fff;font-weight:700\">끝나고</span></div><ol start=\"1\" style=\"margin:0;padding-left:1.4em;line-height:1.6\"><li style=\"margin:3px 0;\">사후 질문 2개</li><li style=\"margin:3px 0;\">감사</li></ol></div></div>→ 아래 ‘결과물 기입표’의 「기록 양식」에 적는다 (예시 한 줄 있음)<br>· 기록은 메모로만 한다. 막힌 화면은 테스트가 끝난 뒤 같은 화면을 내가 다시 열어 캡처한다</div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>U1·U2 기록</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>원래 01-05 08:00 오전 블록이다. 선생님은 근무 중(13:30 이후)에만 만날 수 있어 옮겼다.</p></section>",
-     "acceptance": "",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">화면을 고친 뒤 선생님이 도움 없이 답지를 올릴 수 있는지 직접 본다. 실제로 쓸 때는 옆에서 도와줄 사람이 없으니 막혀도 답을 알려 드리지 않는다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 테스트 결과 (디자인한 뒤 테스트)</span></p></section><section class=\"sx sx-res\"><h4>강의·자료</h4><table style=\"width:100%;table-layout:fixed;border-collapse:collapse;margin:10px 0\"><thead><tr><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9\">자료 · 제목을 누르면 열림</th><th style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;background:#eff5f9;width:34%\">길이·범위</th></tr></thead><tbody><tr><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nngroup.com/articles/usability-testing-101/\">NN/g · Usability Testing 101</a></td><td style=\"padding:8px;text-align:left;vertical-align:top;border-bottom:1px solid #d4dfe7;overflow-wrap:anywhere;\">문서 · 테스트 진행 기본</td></tr></tbody></table></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 링크와 연습용 답지 사진 두 장을 선생님 폰으로 보내고, 휴대폰 메모의 시작하는 말을 읽는다. 녹음과 녹화는 하지 않는다(한 분 2분).<br>② 과업 3개를 하나씩 읽어 드리고 지켜본다. 멈추시면 “지금 무엇을 찾고 계세요?”만 묻는다(한 분 6분).<br>③ 끝나고 두 가지를 묻고, 오른쪽 위를 3번 눌러 시간과 화면 수를 적는다. U2를 시작하기 전에 처음 상태로 되돌린다(한 분 2분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">끝나고 물을 말<br>“가장 헷갈렸던 곳은 어디였어요?”<br>“수업 사이에 쓴다면 무엇이 걱정되세요?”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — U1 · U2 기록 6줄</div><div style=\"display:grid;grid-template-columns:42px 40px 58px 1.2fr 1.2fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업</span><span style=\"font-weight:700;color:#6B7280\">도움 없이</span><span style=\"font-weight:700;color:#6B7280\">시간 · 화면 수</span><span style=\"font-weight:700;color:#6B7280\">헷갈린 점</span><span style=\"font-weight:700;color:#6B7280\">한 말</span><span style=\"\">U1 · 1</span><span style=\"\">예</span><span style=\"\">0:48 · 4</span><span style=\"\"></span><span style=\"\">“빨간 거 누르면 되죠?”</span><span style=\"\">U1 · 2</span><span style=\"\">예</span><span style=\"\">0:35 · 3</span><span style=\"\">올린 시험을 어디서 여는지 찾음</span><span style=\"\"></span><span style=\"\">U1 · 3</span><span style=\"\">아니오</span><span style=\"\">1:50 · 6</span><span style=\"\">날짜 고르는 곳을 못 찾음</span><span style=\"\">“다음 수업이 언제더라?”</span><span style=\"color:#6B7280\">U2도 3줄</span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span><span style=\"\"></span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">숫자와 말은 지어낸 예시다. 한 말은 “따옴표”, 내 생각은 [대괄호]로 적는다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>U1 · U2 기록</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>두 분의 과업 3개가 모두 한 줄씩 적혀 있는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>12/30 08:00에 이 기록을 결과표에 옮긴다.</p></section>",
+     "acceptance": "두 분의 과업 3개가 모두 한 줄씩 적혀 있는가.",
      "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 두 분의 과업 3개가 모두 한 줄씩 적혀 있는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
       "output": [
        {
         "key": "st1",
-        "label": "기록 양식",
+        "label": "U1 · U2 기록",
         "kind": "table",
         "columns": [
-         "과업",
-         "성공",
-         "시간",
-         "멈춘 곳",
-         "한 말"
+         "누구 · 과업",
+         "도움 없이 끝냈나",
+         "시간 · 화면 수",
+         "헷갈린 점",
+         "한 말(그대로)"
         ],
         "example": [
-         "1",
-         "○",
-         "48초",
-         "올리기 화면",
-         "“어느 반으로 올라간 거지?”"
+         "",
+         "",
+         "",
+         "",
+         ""
         ],
-        "rows": 5,
-        "tip": ""
+        "rows": 6,
+        "tip": "",
+        "fixed": [
+         "U1 · 1 시험 추가",
+         "U1 · 2 시험 수정",
+         "U1 · 3 재시험 추가",
+         "U2 · 1 시험 추가",
+         "U2 · 2 시험 수정",
+         "U2 · 3 재시험 추가"
+        ]
+       },
+       {
+        "key": "st2",
+        "label": "끝나고 하신 말",
+        "kind": "table",
+        "columns": [
+         "누구",
+         "가장 헷갈린 곳",
+         "걱정되는 것"
+        ],
+        "example": [
+         "",
+         "",
+         ""
+        ],
+        "rows": 2,
+        "tip": "",
+        "fixed": [
+         "U1",
+         "U2"
+        ]
        }
       ]
      },
