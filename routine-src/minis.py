@@ -2074,3 +2074,90 @@ def test_1229():
               '42px 40px 58px 1.2fr 1.2fr', 9)
     return (win('다 된 모습 — U1 · U2 기록 6줄', g, '앱 기입표')
             + caption('숫자와 말은 지어낸 예시다. 한 말은 “따옴표”, 내 생각은 [대괄호]로 적는다'))
+
+
+# ═════════════ 12/26 밤 점검 — 12/30 · 12/31 테스트 2 · 3일차, 문제 목록, 고칠 방법 ═════════════
+_EX = '숫자와 말은 지어낸 예시다. '
+
+def _scene(name, who, said, mark='날짜  12/30(수) ▾'):
+    bar = '<div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">{}</div>'
+    ph = _wf('재시험-추가', bar.format('학생 1') + f'<div style="border:2px solid #E5484D;border-radius:4px;padding:2px 4px;margin-top:3px"><b>{E(mark)}</b></div>' + bar.format('저장'), 104)
+    return (f'<div style="font-size:9.5px;line-height:1.45;width:160px"><b style="color:#7C3AED">{E(name)}</b>'
+            f'<div style="display:flex;align-items:flex-start;gap:3px">{ph}<span style="color:#E5484D;font-size:18px;font-weight:700;margin-top:36px">←</span></div>'
+            f'<div style="margin-top:4px">{E(who)}</div><div style="color:#1D4ED8">{E(said)}</div></div>')
+
+@mini('sum_1230')
+def sum_1230():
+    g = _grid(['누구', '과업 1', '과업 2', '과업 3', '헷갈린 점'],
+              [['U1', '○ 0:48 · 4', '○ 0:35 · 3', '✕ 1:50 · 6', '날짜 칸을 두 번 누름'], ['U2', '○ 0:55 · 4', '○ 0:41 · 3', '○ 1:20 · 5', '올린 뒤 다시 확인'],
+               ['U3', '', '', '', ''], ['U4', '', '', '', ''], ['U5', '', '', '', '']], '28px 1fr 1fr 1fr 1.2fr', 9.5)
+    s = '<div style="padding:8px">' + _scene('U1-과업3', 'U1이 날짜 바꾸는 곳을 못 찾고 멈춤', '“다음 수업이 언제더라?”') + '</div>'
+    return (win('다 된 모습 1 — U1 · U2가 채워진 결과표', g, '캔버스') + win('다 된 모습 2 — Figma 테스트 결과 섹션', s, '캔버스')
+            + caption(_EX + '○는 도움 없이 끝냄, ✕는 도와드림. 그 뒤는 시간과 화면 수다'))
+
+@mini('ready_1230')
+def ready_1230():
+    ok = 'color:#15803D;font-weight:700'
+    g = _grid(['점검', '결과'],
+              [['되물은 낱말', ('과업 3에서 한 낱말만 바꿈 ✓', ok)], ['테스트 링크가 처음 상태인가', ('안 올린 반이 빨간색으로 보임 ✓', ok)],
+               ['U3 · U4 선생님 시간', ('두 분 다 1시 30분 괜찮다고 하심 ✓', ok)], ['상태 화면 3장', ('시험 목록-수업 없음 · 빈 화면 · 공휴일 ✓', ok)]], '1fr 1.3fr', 9.5)
+    return win('다 된 모습 — U3 · U4 테스트 준비', g, '캔버스')
+
+@mini('test_1230')
+def test_1230():
+    g = _grid(['과업', '도움 없이', '시간 · 화면 수', '헷갈린 점', '한 말'],
+              [['U3 · 1', '예', '0:52 · 4', '', '“아, 빨간 반이 안 올린 거네”'], ['U3 · 2', '예', '0:44 · 3', '', ''],
+               ['U3 · 3', '아니오', '2:05 · 7', 'U1과 같은 날짜 칸에서 멈춤', '“날짜는 어디서 바꿔요?”'], [('U4도 3줄', 'color:#6B7280'), '', '', '', '']],
+              '42px 40px 58px 1.2fr 1.2fr', 9)
+    return win('다 된 모습 — U3 · U4 기록 6줄', g, '앱 기입표') + caption(_EX + '한 말은 “따옴표”, 내 생각은 [대괄호]로 적는다')
+
+@mini('daangn_rule_1230')
+def daangn_rule_1230():
+    def cap(t):
+        line = '<div style="background:#E5E7EB;height:5px;border-radius:2px;margin:4px 0"></div>'
+        return (f'<div style="font-size:8.5px"><div style="color:#7C3AED">{t}</div><div style="width:48px;height:82px;border:1px solid #9CA3AF;border-radius:5px;background:#fff;display:flex">'
+                f'<div style="width:6px;background:rgba(229,72,77,.35)"></div><div style="flex:1;padding:4px 5px 4px 0"><b style="font-size:8px">제목</b>{line * 4}</div></div></div>')
+    r = _grid(['규칙', '값', '몇 장'], [['좌우 여백', '16', '4장 중 4장'], ['제목 글자', '18 · 굵게', '4장 중 3장'], ['강조색', '주황, 누르는 버튼에만', '4장 중 4장'], ['버튼 모서리', '6', '4장 중 3장']], '56px 1fr 60px', 9)
+    return (win('다 된 모습 — 03 당근-규칙 페이지', '<div style="display:flex;gap:7px;padding:8px 8px 2px">' + ''.join(cap(x) for x in ('홈', '동네생활', '글 상세', '채팅')) + '</div>'
+                + '<div style="padding:4px 8px 0;font-size:9.5px;color:#7C3AED">규칙</div>' + r, '캔버스')
+            + caption('빨간 띠가 R로 그려서 잰 좌우 여백이다. 값은 지어낸 예시라 직접 잰 값으로 적는다'))
+
+@mini('sum_1231')
+def sum_1231():
+    g = _grid(['누구', '과업 1', '과업 2', '과업 3', '헷갈린 점'],
+              [['U1', '○ 0:48 · 4', '○ 0:35 · 3', '✕ 1:50 · 6', '날짜 칸'], ['U2', '○ 0:55 · 4', '○ 0:41 · 3', '○ 1:20 · 5', '올린 뒤 다시 확인'],
+               ['U3', '○ 0:52 · 4', '○ 0:44 · 3', '✕ 2:05 · 7', '날짜 칸'], ['U4', '○ 1:02 · 4', '✕ 1:30 · 6', '○ 1:15 · 5', '사진 추가'],
+               [('합계', 'font-weight:700'), ('4명 중 4명', 'font-weight:700'), ('4명 중 3명', 'font-weight:700'), ('4명 중 2명', 'font-weight:700'), '']], '30px 1fr 1fr 1fr .8fr', 9.5)
+    return win('다 된 모습 — 네 분이 채워진 결과표', g, '캔버스') + caption(_EX + '○는 도움 없이 끝냄, ✕는 도와드림')
+
+@mini('problem_1231')
+def problem_1231():
+    red, gr = 'color:#DC2626;font-weight:700', 'color:#6B7280'
+    g = _grid(['문제', '어느 화면', '막힌 분', '점수', '이유'],
+              [['날짜 고르는 곳을 못 찾는다', '재시험-추가', 'U1 · U3', ('3', red), '두 분 다 물어보고 끝냄'], ['사진 더 넣는 버튼을 못 찾는다', '시험 수정-기본', 'U4', ('3', red), '도와드려야 끝냄'],
+               ['올린 뒤 됐는지 다시 확인한다', '시험 목록-기본', 'U2', ('2', gr), '혼자 끝냄']], '1.4fr 1fr 46px 28px 1.1fr', 9)
+    return win('다 된 모습 — 문제 목록', g, '앱 기입표') + caption(_EX + '점수가 높은 것부터 적는다')
+
+@mini('fixplan_1231')
+def fixplan_1231():
+    a = _wf('재시험-추가 (지금)', '<div style="background:#E5E7EB;border-radius:4px;padding:3px 5px">학생 1</div><div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">메모</div><div style="border:1.5px solid #E5484D;border-radius:4px;padding:3px 5px;margin-top:3px">날짜 12/30 ▾</div>', 116)
+    b = _wf('재시험-추가 (고칠 방법)', '<div style="border:1.5px solid #2E9E5B;border-radius:4px;padding:3px 5px"><b>언제 다시 보나요?</b><br>[1/4(월)] [1/6(수)] [다른 날짜]</div><div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">학생 1</div>', 150, hl=True)
+    g = _grid(['순서 · 문제', '고른 방법', '버린 방법', '이유', '언제'],
+              [['1 날짜 고르는 곳', '날짜 칩을 맨 위로', '안내 문구', '문구는 바쁠 때 안 읽음', '1/1'], ['2 사진 더 넣는 버튼', '사진 옆에 ＋ 칸', '새 화면', '화면이 늘지 않음', '1/1']], '1.1fr 1fr .8fr 1.2fr 28px', 9)
+    return (win('다 된 모습 1 — 고칠 방법 기입표', g, '앱 기입표')
+            + win('이렇게 달라진다 (1/1에 Figma에서 고칠 모습)', f'<div style="display:flex;gap:10px;padding:8px">{a}{b}</div>', '캔버스')
+            + caption('문제와 화면은 지어낸 예시다'))
+
+@mini('test_1231')
+def test_1231():
+    g = _grid(['과업', '도움 없이', '시간 · 화면 수', '헷갈린 점', '한 말'],
+              [['U5 · 1', '예', '1:10 · 5', '', '“저는 올릴 일은 없는데 쉽네요”'], ['U5 · 2', '예', '0:50 · 3', '', ''], ['U5 · 3', '예', '1:25 · 5', '', '“채점할 땐 사진이 커야 해요”']],
+              '42px 40px 58px .8fr 1.5fr', 9)
+    return win('다 된 모습 — U5 기록 3줄', g, '앱 기입표') + caption(_EX + '채점하는 분이면 맡은 일도 같이 적는다')
+
+@mini('scope_1231')
+def scope_1231():
+    g = _grid(['고칠 것', '언제', '기록이 바뀌나', '이유'],
+              [['재시험 날짜 칩을 맨 위로', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 자리만 바꾸면 됨'], ['사진 옆 ＋ 칸', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 버튼 하나'],
+               ['재시험 점수까지 저장', ('출시 뒤', 'color:#B45309;font-weight:700'), '예', '저장된 기록을 바꿔야 함'], ['반 이름 글자 키우기', ('안 넣기', 'color:#6B7280'), '아니오', '한 분만 말함']], '1.3fr 46px 56px 1.3fr', 9)
+    return win('다 된 모습 — 실제 앱에 넣을 것', g, '앱 기입표') + caption('고칠 것은 지어낸 예시다')
