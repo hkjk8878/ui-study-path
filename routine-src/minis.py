@@ -2040,12 +2040,16 @@ def memo_1228():
 
 @mini('review_1228')
 def review_1228():
-    msg = ('<div style="padding:8px;font-size:9.5px;line-height:1.5"><div style="background:#FEF3C7;border-radius:8px;padding:6px 8px">'
-           '안녕하세요, UI/UX 디자이너로 이직을 준비하는 ○○입니다. … 특히 세 가지에서 부족한 점을 짚어 주시면 큰 도움이 됩니다. …<br>'
-           '<span style="color:#1D4ED8;text-decoration:underline">크리틱 요청 (Figma 링크)</span></div></div>')
-    g = _grid(['받는 사람', '보낸 날', '어디로', '답'], [['디자이너 지인', '12/28', '카톡', '기다림'], ['ADPList 멘토', '12/28', '예약', '1/3 저녁 상담']], '1.2fr 44px 50px 1fr', 9.5)
-    return (win('다 된 모습 1 — 보낸 메시지', msg, '캔버스') + win('다 된 모습 2 — 리뷰 요청 기록', g, '앱 기입표')
-            + caption('받는 사람과 날짜는 지어낸 예시다'))
+    # 12/27 밤: 디자인 화면이 아직 없어 12/28엔 부탁만, 화면은 12/30에 보낸다
+    g = _grid(['받는 사람', '부탁한 날', '화면 보낸 날', '답'], [['디자이너 지인', '12/28 카톡', '12/30', '기다림'], ['ADPList 멘토', '12/28 예약', '12/30', '1/3 저녁 상담']], '1.2fr 1fr 60px 1fr', 9.5)
+    return (win('다 된 모습 1 — 리뷰 요청 기록', g, '앱 기입표') + caption('받는 사람과 날짜는 지어낸 예시다')
+            + '<b>다 된 모습 2 — 색 후보 셋 중 하나로 정함 (12/27 AI 후보)</b>'
+            '<img src="/assets/examples/design-color-1227.png" alt="트임시험 색 방향 후보 A · B · C" style="width:100%;max-width:640px;border:1px solid #D1D5DB;border-radius:8px;display:block;margin:6px 0">')
+
+@mini('design_list_1229')
+def design_list_1229():
+    return ('<img src="/assets/examples/design-list-1227.png" alt="시험 목록-기본 디자인 예시" style="width:100%;max-width:280px;display:block;margin:6px auto">'
+            + caption('12/27에 AI가 그린 예시(트임시험_디자인_v1_1227.png)다. 위쪽 요약 배지와 카드 안 글 배지는 12/28에 넣기로 정했을 때만 넣는다'))
 
 @mini('ready_1229')
 def ready_1229():
@@ -2100,7 +2104,7 @@ def ready_1230():
     ok = 'color:#15803D;font-weight:700'
     g = _grid(['점검', '결과'],
               [['되물은 낱말', ('과업 3에서 한 낱말만 바꿈 ✓', ok)], ['테스트 링크가 처음 상태인가', ('안 올린 반이 빨간색으로 보임 ✓', ok)],
-               ['U3 · U4 선생님 시간', ('두 분 다 1시 30분 괜찮다고 하심 ✓', ok)], ['상태 화면 3장', ('시험 목록-수업 없음 · 빈 화면 · 공휴일 ✓', ok)]], '1fr 1.3fr', 9.5)
+               ['U3 · U4 선생님 시간', ('두 분 다 1시 30분 괜찮다고 하심 ✓', ok)], ['리뷰어에게 화면 보내기', ('크리틱 요청 링크 보냄, 시크릿 창에서 열림 ✓', ok)]], '1fr 1.3fr', 9.5)
     return win('다 된 모습 — U3 · U4 테스트 준비', g, '캔버스')
 
 @mini('test_1230')
