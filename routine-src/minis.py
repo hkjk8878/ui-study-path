@@ -2083,11 +2083,11 @@ def test_1229():
 # ═════════════ 12/26 밤 점검 — 12/30 · 12/31 테스트 2 · 3일차, 문제 목록, 고칠 방법 ═════════════
 _EX = '숫자와 말은 지어낸 예시다. '
 
-def _scene(name, who, said, mark='날짜  12/30(수) ▾'):
+def _scene(name, who, said, mark='2026-12-30(수)'):
     bar = '<div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">{}</div>'
-    ph = _wf('재시험-추가', bar.format('학생 1') + f'<div style="border:2px solid #E5484D;border-radius:4px;padding:2px 4px;margin-top:3px"><b>{E(mark)}</b></div>' + bar.format('저장'), 104)
+    ph = _wf('재시험-추가', f'<b>ABC 재시험</b><div style="border:2px solid #E5484D;border-radius:4px;padding:2px 4px;margin-top:3px"><b>{E(mark)}</b></div>' + bar.format('학생 1 · 학생 2') + bar.format('재시험 추가'), 104)
     return (f'<div style="font-size:9.5px;line-height:1.45;width:160px"><b style="color:#7C3AED">{E(name)}</b>'
-            f'<div style="display:flex;align-items:flex-start;gap:3px">{ph}<span style="color:#E5484D;font-size:18px;font-weight:700;margin-top:36px">←</span></div>'
+            f'<div style="display:flex;align-items:flex-start;gap:3px">{ph}<span style="color:#E5484D;font-size:18px;font-weight:700;margin-top:30px">←</span></div>'
             f'<div style="margin-top:4px">{E(who)}</div><div style="color:#1D4ED8">{E(said)}</div></div>')
 
 @mini('sum_1230')
@@ -2144,10 +2144,11 @@ def problem_1231():
 
 @mini('fixplan_1231')
 def fixplan_1231():
-    a = _wf('재시험-추가 (지금)', '<div style="background:#E5E7EB;border-radius:4px;padding:3px 5px">학생 1</div><div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">메모</div><div style="border:1.5px solid #E5484D;border-radius:4px;padding:3px 5px;margin-top:3px">날짜 12/30 ▾</div>', 116)
-    b = _wf('재시험-추가 (고칠 방법)', '<div style="border:1.5px solid #2E9E5B;border-radius:4px;padding:3px 5px"><b>언제 다시 보나요?</b><br>[1/4(월)] [1/6(수)] [다른 날짜]</div><div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">학생 1</div>', 150, hl=True)
+    box = '<div style="background:#E5E7EB;border-radius:4px;padding:3px 5px;margin-top:3px">{}</div>'
+    a = _wf('재시험-추가 (지금)', '<b>ABC 재시험</b><div style="border:1.5px solid #E5484D;border-radius:4px;padding:3px 5px;margin-top:3px">2026-12-30(수)</div>' + box.format('학생 1 · 학생 2') + box.format('재시험 추가'), 116)
+    b = _wf('재시험-추가 (고칠 방법)', '<b>ABC 재시험</b><div style="border:1.5px solid #2E9E5B;border-radius:4px;padding:3px 5px;margin-top:3px"><b>언제 다시 보나요?</b><br>[1/4(월)] [1/6(수)] [다른 날짜]</div>' + box.format('학생 1 · 학생 2') + box.format('재시험 추가'), 150, hl=True)
     g = _grid(['순서 · 문제', '고른 방법', '버린 방법', '이유', '언제'],
-              [['1 날짜 고르는 곳', '날짜 칩을 맨 위로', '안내 문구', '문구는 바쁠 때 안 읽음', '1/1'], ['2 사진 더 넣는 버튼', '사진 옆에 ＋ 칸', '새 화면', '화면이 늘지 않음', '1/1']], '1.1fr 1fr .8fr 1.2fr 28px', 9)
+              [['1 날짜 고르는 곳', '다음 수업 날짜 버튼', '안내 문구', '문구는 바쁠 때 안 읽음', '1/1'], ['2 사진 더 넣는 버튼', '사진 옆에 ＋ 칸', '새 화면', '화면이 늘지 않음', '1/1']], '1.1fr 1fr .8fr 1.2fr 28px', 9)
     return (win('다 된 모습 1 — 고칠 방법 기입표', g, '앱 기입표')
             + win('이렇게 달라진다 (1/1에 Figma에서 고칠 모습)', f'<div style="display:flex;gap:10px;padding:8px">{a}{b}</div>', '캔버스')
             + caption('문제와 화면은 지어낸 예시다'))
@@ -2162,6 +2163,28 @@ def test_1231():
 @mini('scope_1231')
 def scope_1231():
     g = _grid(['고칠 것', '언제', '기록이 바뀌나', '이유'],
-              [['재시험 날짜 칩을 맨 위로', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 자리만 바꾸면 됨'], ['사진 옆 ＋ 칸', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 버튼 하나'],
+              [['재시험 날짜를 다음 수업 버튼으로', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 날짜 칸만 바꾸면 됨'], ['사진 옆 ＋ 칸', ('1/8', 'color:#15803D;font-weight:700'), '아니오', '3점이고 버튼 하나'],
                ['재시험 점수까지 저장', ('출시 뒤', 'color:#B45309;font-weight:700'), '예', '저장된 기록을 바꿔야 함'], ['반 이름 글자 키우기', ('안 넣기', 'color:#6B7280'), '아니오', '한 분만 말함']], '1.3fr 46px 56px 1.3fr', 9)
     return win('다 된 모습 — 실제 앱에 넣을 것', g, '앱 기입표') + caption('고칠 것은 지어낸 예시다')
+
+
+# ═════════════ 12/28 밤 점검 — 12/29 22:00 시험 목록 상태 화면 (형진 님 12/28 캡처 · 실제 앱 문구) ═════════════
+@mini('state_list_1229')
+def state_list_1229():
+    def scr(name, day, search, body):
+        days = ''.join(f'<span style="color:{"#E5484D" if x == day else "#4E5968"}">{w}<br>{x}</span>' for w, x in zip('월화수목금토일', range(21, 28)))
+        return (f'<div style="width:176px;font-size:9.5px;color:#4E5968"><div style="color:#7C3AED;margin-bottom:3px">{name}</div>'
+                '<div style="background:#F2F4F6;border:1px solid #D1D6DB;border-radius:10px;padding:10px;min-height:210px">'
+                '<b style="color:#191F28;font-size:12px">2026년 12월 ▾</b>'
+                f'<div style="display:flex;justify-content:space-between;text-align:center;margin:8px 0">{days}</div>'
+                f'<div style="background:#fff;border-radius:8px;padding:5px 7px;display:flex;justify-content:space-between">{search}</div>{body}</div></div>')
+    empty = '<div style="text-align:center;padding:42px 0">{}</div>'
+    ph = '<span>반 검색 (예: ABC)</span>'
+    card = ('<div style="background:#fff;border-left:4px solid #D1D6DB;border-radius:8px;padding:7px;margin-top:7px"><b style="color:#191F28;font-size:11px">ABC · 5명</b><br>14:10-16:00 월금'
+            '<div style="background:#E8F1EC;color:#3F735C;border-radius:6px;text-align:center;padding:4px;margin-top:5px;font-weight:700">＋ 시험 추가</div></div>')
+    hol = '<div style="background:#FCEDEE;color:#191F28;border-radius:8px;padding:6px 7px;margin-top:7px"><b>성탄절</b> · 학원 쉬는 날이라 매주 시험은 안 나와요.</div>'
+    row = (scr('시험 목록-수업 없음', 0, ph, empty.format('이 날은 수업이 없어요.'))
+           + scr('시험 목록-찾는 반 없음', 0, '<span style="color:#191F28">zz</span><span>⊗</span>', empty.format('찾는 반이 없어요.'))
+           + scr('시험 목록-공휴일', 25, ph, hol + card))
+    return (win('다 된 모습 — 시험 목록 상태 화면 3장', f'<div style="display:flex;gap:12px;flex-wrap:wrap;padding:10px">{row}</div>', '캔버스')
+            + caption('문구는 실제 앱에 있는 그대로다. 색은 B로 정했을 때의 예시다'))
