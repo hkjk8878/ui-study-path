@@ -2222,3 +2222,64 @@ def ready_1230b():
 def scene_1231():
     s = '<div style="padding:8px">' + _scene('U1-과업3', 'U1이 날짜 바꾸는 곳을 못 찾고 멈춤. U3도 같은 곳', '“다음 수업이 언제더라?”') + '</div>'
     return win('다 된 모습 2 — Figma 테스트 결과 섹션', s, '캔버스') + caption(_EX)
+
+
+# ───────────── 12/30 다시 짠 일정 (week8f) · 이름은 11/23 확정판 그대로 ─────────────
+def _img8f(f, a, w):
+    return f'<img src="/assets/examples/{f}" alt="{a}" style="width:100%;max-width:{w}px;border:1px solid #D1D5DB;border-radius:8px;display:block;margin:6px 0">'
+
+@mini('vars_color_8f')
+def vars_color_8f():
+    return ('<b>다 된 모습 — Primitives · Semantic (디자인v1_Variables_이름표_확정판기준_1229.png 1 · 2번)</b>'
+            + _img8f('design-vars-color-1230.png', '확정판 이름 색 변수표', 640)
+            + caption('주황 ‘새로’ 표시는 확정판 규칙(속성/역할/변형)으로 새로 지은 이름이다. 이 표에 없는 이름은 만들지 않는다'))
+
+@mini('vars_size_8f')
+def vars_size_8f():
+    g = _grid(['이름', '값', '쓰는 곳'], [['space/100 · 200 · 300 · 400 · 600', '4 · 8 · 12 · 16 · 24', '간격 · 안쪽 여백'],
+              ['radius/200 · 300 · 400 · full', '8 · 12 · 16 · 9999', '칩 · 버튼 · 카드 · 알약 배지'],
+              ['border-width/default · strong', '2 · 4', '테두리 · 카드 왼쪽 상태 띠'], ['icon-size/medium', '24', '아이콘']], '1.6fr 1fr 1.2fr', 9)
+    return (win('다 된 모습 1 — Size 컬렉션', g, '캔버스')
+            + '<b>다 된 모습 2 — 글자 스타일 (변수 아님)</b>' + _img8f('design-text-style-1230.png', '글자 스타일 8개', 420))
+
+@mini('kit1_8f')
+def kit1_8f():
+    g = _grid(['부품', '바꾸는 곳', '연결할 변수'], [['button', '바탕 · 글자 · 모서리', 'background/brand/default · text/on-brand/default · radius/300'],
+              ['button (보조)', '바탕 · 글자', 'background/neutral/default · text/neutral/default'],
+              ['chip', '고름 · 안 고름', 'background/brand/default · background/neutral/subtle'],
+              ['search-field', '바탕 · 글자 · 모서리', 'background/neutral/subtle · text/default/subtle · radius/300']], '0.9fr 1fr 2fr', 8.5)
+    return win('다 된 모습 — component 페이지 부품에 변수 연결', g, '캔버스') + caption('부품 원본에 연결하면 wireframe · design 페이지의 Instance도 같이 바뀐다. 원본을 고치기 전에 component 페이지를 Ctrl+Alt+S로 버전 저장')
+
+@mini('kit2_8f')
+def kit2_8f():
+    return ('<b>다 된 모습 — card-class 네 가지 상태와 쓰는 이름</b>' + _img8f('design-vars-card-1230.png', '반 카드 부분별 변수', 640)
+            + caption('card-class status 값(success · danger · retest · none)은 그대로 두고, 띠 색만 border/success · danger · warning · neutral/default에 연결한다'))
+
+@mini('first_8f')
+def first_8f():
+    return ('<b>다 된 모습 — 시험 목록-기본</b>' + _img8f('design-list-1227.png', '시험 목록-기본 디자인 예시', 260)
+            + caption('12/27 AI 예시다. 칸과 순서는 형진 님 와이어 그대로, 색 · 간격만 변수로 바꾼다. 맨 위 요약 배지는 와이어에 없으니 넣지 않는다'))
+
+def _screens8f(title, names, note):
+    cells = ''.join(f'<div style="border:1px solid #D1D5DB;border-radius:6px;background:#F2F4F6;height:86px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:9px;padding:3px">{E(n)}</div>' for n in names)
+    body = f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px">{cells}</div>'
+    return win(title, body, '캔버스') + caption(note)
+
+@mini('core_8f')
+def core_8f():
+    return _screens8f('다 된 모습 — design 페이지 핵심 화면', ['시험 추가-기본', '시험 수정-기본', '재시험-추가', '재시험-수정'], 'wireframe Frame을 복제해 이름은 그대로 두고, 키트 부품 · 변수로만 바꾼다. Selection colors에 hex가 남지 않으면 성공')
+
+@mini('weekly_8f')
+def weekly_8f():
+    return _screens8f('다 된 모습 — 매주 시험 화면 5장', ['시험 추가-매주 시험', '매주 고름', '시험 수정-매주', '쉬기', '미룸'], '와이어에서 복제 → 키트 부품으로 바꾼다. 칩은 chip, 아래 버튼은 button')
+
+@mini('state_8f')
+def state_8f():
+    return _screens8f('다 된 모습 — 상태 · 오류 화면', ['시험 목록-빠짐', '-미룸 · -쉬기', '-수업 없음', '-찾는 반 없음', '-공휴일', '저장 실패 · 연결 실패 · 시험 추가-실패'],
+                      '오류 상자는 시험 추가-실패의 빨간 상자 하나를 부품으로 만들어 세 화면에 같이 쓴다(background/danger/subtle · border/danger/default · text/danger/default)')
+
+@mini('test_8f')
+def test_8f():
+    g = _grid(['과업', '도움 없이', '걸린 시간', '헷갈린 곳'], [['1 안 올린 반 답지 올리기', 'E ✓ · A ✓', '40초 · 55초', '없음'],
+              ['2 올린 시험에 사진 더 넣기', 'E ✓ · A △', '30초 · 70초', 'A: 수정 화면을 못 찾음'], ['3 재시험 넣기', 'E ✓ · A ✓', '35초 · 40초', '없음']], '1.6fr 0.8fr 0.9fr 1.2fr', 8.5)
+    return win('다 된 모습 — 디자인 테스트 기록 (예시 숫자)', g, '캔버스') + caption('인터뷰 기록 탭 42행 아래 빈 줄에 같은 칸으로 적는다. 새 탭은 만들지 않는다')
