@@ -2188,3 +2188,37 @@ def state_list_1229():
            + scr('시험 목록-공휴일', 25, ph, hol + card))
     return (win('다 된 모습 — 시험 목록 상태 화면 3장', f'<div style="display:flex;gap:12px;flex-wrap:wrap;padding:10px">{row}</div>', '캔버스')
             + caption('문구는 실제 앱에 있는 그대로다. 색은 B로 정했을 때의 예시다'))
+
+
+# ═════════════ 12/29 밤 점검 — 12/30 첫 화면 디자인(12/29 변수 이름표) · 12/31 막힌 장면 ═════════════
+@mini('design_card_1230')
+def design_card_1230():
+    im = lambda f, a, w: f'<img src="/assets/examples/{f}" alt="{a}" style="width:100%;max-width:{w}px;display:block;margin:6px 0">'
+    bd = lambda bg, c, t: f'<span style="background:{bg};color:{c};border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px">{t}</span>'
+    row = lambda k, v: f'<div style="display:flex;gap:6px;align-items:center;margin:4px 0"><span style="width:62px;flex:none;font-size:10px;color:#4E5968">{k}</span>{v}</div>'
+    b = ('<div style="padding:8px">' + row('이름표 색', bd('#FDECEC', '#E5484D', '안 올림') + bd('#E8F1EC', '#2EA65D', '✓ 올림') + bd('#FEF3E6', '#F08C1F', '재시험'))
+         + row('고친 색', bd('#FDECEC', '#C62F34', '안 올림') + bd('#E8F1EC', '#1E7A44', '✓ 올림') + bd('#FEF3E6', '#A85408', '재시험')) + '</div>')
+    return ('<b>다 된 모습 1 — 반 카드에 쓰는 변수 (디자인v1_Variables_이름표_1229.png)</b>' + im('design-vars-card-1229.png', '반 카드 색 예시', 300)
+            + im('design-vars-table-1229.png', '부분마다 쓰는 변수', 560)
+            + win('다 된 모습 2 — 배지 글자만 더 진하게', b, '캔버스') + caption('작은 글자는 바탕과 대비가 4.5:1은 돼야 읽기 편하다(웹 접근성 기준 WCAG AA)'))
+
+@mini('design_list_1230')
+def design_list_1230():
+    return ('<b>다 된 모습 3 — 시험 목록-기본</b><img src="/assets/examples/design-list-1227.png" alt="시험 목록-기본 디자인 예시" style="width:100%;max-width:280px;display:block;margin:6px auto">'
+            + caption('12/27에 AI가 그린 예시다. 칸과 순서는 형진 님 와이어를 따르고, 맨 위 요약 배지는 와이어에 없으니 넣지 않는다'))
+
+@mini('ready_1230b')
+def ready_1230b():
+    ok = 'color:#15803D;font-weight:700'
+    g = _grid(['점검', '결과'],
+              [['내 폰에서 과업 3개', ('끝까지 됨, 처음 상태로 되돌림 ✓', ok)], ['연습용 답지 사진 2장', ('카톡으로 보낼 준비 됨 ✓', ok)],
+               ['선생님 두 분 시간', ('두 분 다 1시 30분 괜찮다고 하심 ✓', ok)], ['리뷰어에게 화면 보내기', ('링크 보냄, 시크릿 창에서 열림 ✓', ok)]], '1fr 1.3fr', 9.5)
+    img = '<div style="width:92px;flex:none;border:1px solid #9CA3AF;border-radius:4px;background:#F2F4F6;height:120px;display:flex;align-items:center;justify-content:center;font-size:9px;text-align:center">시험 목록-기본<br>디자인</div>'
+    c = ('<div style="display:flex;gap:8px;padding:8px;font-size:9.5px;line-height:1.5">' + img + '<div><b style="font-size:11px">시험 답지 올리기 앱 · 크리틱 요청</b><br>사용자, 과업, 제약 한 줄씩<br><b>봐 주셨으면 하는 것</b><br>'
+         '1. 안 올린 반이 바로 눈에 들어오나요?<br>2. ‘시험 추가’와 톱니가 헷갈리지 않나요?<br>3. 무엇을 먼저 눌러야 할지 보이나요?</div></div>')
+    return win('다 된 모습 1 — 테스트 준비', g, '캔버스') + win('다 된 모습 2 — ‘크리틱 요청’ Frame', c, '캔버스')
+
+@mini('scene_1231')
+def scene_1231():
+    s = '<div style="padding:8px">' + _scene('U1-과업3', 'U1이 날짜 바꾸는 곳을 못 찾고 멈춤. U3도 같은 곳', '“다음 수업이 언제더라?”') + '</div>'
+    return win('다 된 모습 2 — Figma 테스트 결과 섹션', s, '캔버스') + caption(_EX)
