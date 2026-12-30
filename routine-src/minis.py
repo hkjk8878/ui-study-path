@@ -2283,3 +2283,144 @@ def test_8f():
     g = _grid(['과업', '도움 없이', '걸린 시간', '헷갈린 곳'], [['1 안 올린 반 답지 올리기', 'E ✓ · A ✓', '40초 · 55초', '없음'],
               ['2 올린 시험에 사진 더 넣기', 'E ✓ · A △', '30초 · 70초', 'A: 수정 화면을 못 찾음'], ['3 재시험 넣기', 'E ✓ · A ✓', '35초 · 40초', '없음']], '1.6fr 0.8fr 0.9fr 1.2fr', 8.5)
     return win('다 된 모습 — 디자인 테스트 기록 (예시 숫자)', g, '캔버스') + caption('인터뷰 기록 탭 42행 아래 빈 줄에 같은 칸으로 적는다. 새 탭은 만들지 않는다')
+
+
+# ───────────── 12/30 밤 점검 (week8g) · 형진 님 12/30 Figma 파일(Case01_시험앱-design)의 실제 Frame · 부품 · 글자에 이름표 색을 입힌 모습 ─────────────
+_C = dict(page='#F2F4F6', surf='#FFFFFF', brand='#3F735C', brand_s='#E8F1EC', neu='#F2F4F6', inv='#333D4B', t='#191F28', ts='#6B7684', tn='#4E5968',
+          red='#E5484D', red_s='#FDECEC', red_t='#C4262C', ok='#2EA65D', ok_t='#1C7340', wa='#F08C1F', wa_s='#FEF3E6', wa_t='#A35400', none='#D1D6DB', link='#7FB3FF')
+
+def _g8(t, bg, fg, st=''):
+    return f'<span style="display:inline-block;background:{bg};color:{fg};border-radius:5px;padding:3px 5px;font-weight:700;text-align:center;{st}">{t}</span>'
+
+def _btn8(t, on=True, st=''):
+    return _g8(t, _C['brand'] if on else _C['neu'], '#fff' if on else _C['tn'], st)
+
+def _sec8(title, body):
+    return f'<div style="background:#fff;border-radius:8px;padding:6px;display:flex;flex-direction:column;gap:4px">' + (f'<b style="font-size:8.5px">{title}</b>' if title else '') + body + '</div>'
+
+def _row8(*x, st=''):
+    return f'<div style="display:flex;gap:3px;align-items:center;flex-wrap:wrap;{st}">' + ''.join(x) + '</div>'
+
+def _inp8(t):
+    return f'<div style="background:{_C["neu"]};color:{_C["tn"]};border-radius:5px;padding:4px 5px">{t}</div>'
+
+def _ph8(name, head, body, foot='', w=158, h=0):
+    hd = f'<div style="display:flex;justify-content:space-between;font-weight:700;font-size:9.5px;padding:1px 2px"><span>{head}</span></div>' if head else ''
+    return (f'<div style="width:{w}px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">{E(name)}</div>'
+            f'<div style="background:{_C["page"]};color:{_C["t"]};border:1px solid #D1D5DB;border-radius:10px;padding:6px;display:flex;flex-direction:column;gap:5px;font-size:8px;line-height:1.35;min-height:{h}px">'
+            f'{hd}{body}' + (f'<div style="display:flex;gap:4px;margin-top:auto;padding-top:4px">{foot}</div>' if foot else '') + '</div></div>')
+
+def _sheet8(name, body, w=158):
+    return (f'<div style="width:{w}px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">{E(name)}</div>'
+            f'<div style="background:#fff;color:{_C["t"]};border:1px solid #D1D5DB;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:5px;font-size:8px;line-height:1.35">{body}</div></div>')
+
+def _wrap8(*x):
+    return '<div style="display:flex;flex-wrap:wrap;gap:10px;padding:8px;align-items:flex-start">' + ''.join(x) + '</div>'
+
+def _card8(status, body, badge=''):
+    c = {'success': _C['ok'], 'danger': _C['red'], 'retest': _C['wa'], 'neutral': _C['none']}[status]
+    return f'<div style="background:#fff;border-left:3px solid {c};border-radius:8px;padding:6px;display:flex;flex-direction:column;gap:4px"><div><b style="font-size:9px">ABC · 5명</b> <span style="color:{_C["ts"]};font-size:7px">Loopy T</span> {badge}</div>{body}</div>'
+
+def _bdg(t, k):
+    bg, fg = {'d': (_C['red_s'], _C['red_t']), 's': (_C['brand_s'], _C['ok_t']), 'w': (_C['wa_s'], _C['wa_t'])}[k]
+    return f'<span style="background:{bg};color:{fg};border-radius:99px;padding:1px 5px;font-weight:700;font-size:7px">{t}</span>'
+
+_TIME8 = f'<span style="color:{_C["tn"]}">14:10–16:00 월금</span>'
+
+def _exam8():
+    return (f'<div style="background:{_C["neu"]};border-radius:6px;padding:5px;display:flex;flex-direction:column;gap:3px"><div style="display:flex;gap:4px;align-items:center"><span style="width:14px;height:18px;background:#D1D6DB"></span>보카1800/unit5<span style="margin-left:auto;color:{_C["tn"]}">수정 ›</span></div>'
+            + _row8(_g8('+재시험', _C['brand_s'], _C['brand']), f'<span style="color:{_C["tn"]}">없음</span>') + '</div>')
+
+def _cards8(which):
+    m = {'retest': _card8('retest', f'<span style="color:{_C["tn"]}">12/04(금) 시험</span>' + _row8(_g8('김짱아', _C['neu'], _C['tn'])), _bdg('재시험', 'w')),
+         'success': _card8('success', _TIME8 + _exam8() + _row8(_g8('시험 없음', _C['neu'], _C['tn'], 'flex:1'), _g8('+ 시험 추가', _C['brand_s'], _C['brand'], 'flex:2')), _bdg('✓ 올림', 's')),
+         'danger': _card8('danger', _TIME8 + _row8(_g8('시험 없음', _C['neu'], _C['tn'], 'flex:1'), _g8('+ 시험 추가', _C['brand_s'], _C['brand'], 'flex:2')), _bdg('안 올림', 'd')),
+         'neutral': _card8('neutral', _TIME8 + f'<div style="background:{_C["inv"]};color:#fff;border-radius:6px;padding:4px 5px;display:flex">✓ 오늘 시험 없음<span style="margin-left:auto;color:{_C["link"]}">되돌리기</span></div>')}
+    return ''.join(m[k] for k in which)
+
+@mini('kit2_1231')
+def kit2_1231():
+    lab = lambda k: f'<div style="font-size:8px;color:#7C3AED;font-weight:700">status={k}</div>'
+    def one(k): return f'<div style="width:158px;flex:none">{lab(k)}<div style="background:{_C["page"]};padding:5px;border-radius:8px;color:{_C["t"]};font-size:8px;line-height:1.35">{_cards8([k])}</div></div>'
+    return win('다 된 모습 — card-class status 네 가지', _wrap8(one('danger'), one('success'), one('retest'), one('neutral')), '캔버스') + caption('12/30 Figma 파일의 카드 구성에 이름표 색을 입힌 모습이다. 글과 날짜는 예시')
+
+@mini('list_1231')
+def list_1231():
+    days = ''.join(f'<span style="flex:1;text-align:center;{"background:" + _C["brand"] + ";color:#fff;border-radius:6px" if i == 0 else "color:" + _C["tn"]}">{d}<br><b>{n}</b></span>' for i, (d, n) in enumerate(zip('월화수목금토일', range(14, 21))))
+    b = f'<div style="display:flex">{days}</div>' + _inp8('🔍 반 검색 (예: ABC, 에이비씨)') + _cards8(['retest', 'success', 'danger'])
+    return win('다 된 모습 — 시험 목록-기본', _wrap8(_ph8('시험 목록-기본', '2026년 12월 ▾', b, w=190)), '캔버스') + caption('칸과 순서는 형진 님 화면 그대로 두고 색과 글자만 바꾼다')
+
+def _dates8():
+    return _row8(_btn8('오늘'), _btn8('12/14(월)', False), _btn8('12/16(수)', False), _btn8('12/18(금)', False))
+
+def _photos8():
+    p = lambda n: f'<span style="position:relative;width:38px;height:46px;background:#D1D6DB;border-radius:4px"><b style="position:absolute;left:3px;top:3px;width:9px;height:9px;border-radius:9px;background:{_C["inv"]};color:#fff;font-size:6px;text-align:center;line-height:9px">{n}</b><b style="position:absolute;right:3px;top:3px;width:9px;height:9px;border-radius:9px;background:{_C["inv"]};color:#fff;font-size:6px;text-align:center;line-height:9px">✕</b></span>'
+    return _row8(p(1), p(2), f'<span style="width:38px;height:46px;background:{_C["neu"]};border-radius:4px;text-align:center;color:{_C["tn"]};font-size:7px;padding-top:12px;box-sizing:border-box">＋<br>사진추가</span>')
+
+@mini('add_0101')
+def add_0101():
+    body = _sec8('날짜', _dates8()) + _sec8('답안지', _photos8()) + _sec8('교재/시험범위', _inp8('예: English bus5 / unit5'))
+    a = _ph8('시험 추가-기본', '‹ ABC 시험추가', body, _btn8('취소', False, 'flex:1') + _btn8('올리기', True, 'flex:1'), h=230)
+    e = _ph8('시험 수정-기본', '‹ ABC 시험수정', body + f'<div style="text-align:center;color:{_C["red_t"]}">시험 삭제</div>', _btn8('저장', True, 'flex:1'), h=230)
+    return win('다 된 모습 — 시험 추가 · 수정', _wrap8(a, e), '캔버스') + caption('회색 칸(date-section · camera-section · task-section)이 흰 카드가 되고, 초록은 고른 날짜와 저장 · 올리기에만 쓴다')
+
+@mini('retest_0101')
+def retest_0101():
+    def d(name, title, btn, extra='', err=''):
+        return _sheet8(name, f'<b style="text-align:center;font-size:9px">{title}</b>' + _inp8('날짜 <span style="float:right">📅</span>') + _row8(_btn8('김짱아', not err), _btn8('김철수', False), _btn8('이형진', False)) + err
+                       + _row8(_btn8('취소', False), _btn8(btn), st='justify-content:flex-end') + extra, 150)
+    red = lambda t, a='center': f'<div style="text-align:{a};color:{_C["red_t"]}">{t}</div>'
+    v = (f'<div style="width:110px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">이미지 편집-자르기</div><div style="background:#191F28;border-radius:10px;padding:8px;height:120px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font-size:11px">'
+         '<div style="height:82px;background:#D1D6DB;border:1px dashed #fff"></div><div style="display:flex;justify-content:space-between"><span>✕</span><span>⟲</span><span>⇋</span><span>✓</span></div></div></div>')
+    return win('다 된 모습 — 재시험 창 세 장 · 사진 편집', _wrap8(d('재시험-추가', 'ABC 재시험', '재시험 추가'), d('재시험-추가 빠짐', 'ABC 재시험', '재시험 추가', err=red('학생을 한 명 이상 골라 주세요.', 'left')),
+               d('재시험-수정', 'ABC 재시험 수정', '저장', red('재시험 삭제')), v), '캔버스') + caption('세 창은 같은 dialog 부품이라 색이 똑같이 보여야 한다. 날짜와 이름은 예시')
+
+def _fixhead(tag=''):
+    return f'<div style="width:36px;height:3px;border-radius:3px;background:{_C["none"]};margin:0 auto"></div><div style="color:{_C["tn"]}">{tag}ABC · 12/21(월) · 형진 중등 실력</div><b style="font-size:12px">Day13 · 뜻만 쓰기</b>'
+
+@mini('fixed_0101')
+def fixed_0101():
+    ln = f'<div style="border-top:1px solid {_C["none"]};padding-top:4px;color:{_C["tn"]}">⚙ 고정 시험 설정</div>'
+    a = _sheet8('고정시험-기본', _fixhead() + _row8(_btn8('한동안 쉬기', False, 'flex:1'), _btn8('다음 시간에 보기', True, 'flex:1')) + ln)
+    b = _sheet8('고정시험-쉬는 중', _fixhead(_g8('쉬는 중', _C['neu'], _C['tn']) + ' ') + _btn8('오늘부터 다시 보기') + ln)
+    c = _sheet8('고정시험-미룸', _fixhead() + f'<div style="background:{_C["inv"]};color:#fff;border-radius:5px;padding:4px 6px;display:flex">12/28(월)로 미뤘어요<span style="margin-left:auto;color:{_C["link"]}">되돌리기</span></div>' + ln)
+    body = (_sec8('교재', _row8(_btn8('형진 보카 1200'), _btn8('형진 보카 1800', False), _btn8('+추가', False))) + _sec8('요일', _row8(*[_btn8(x, i == 0, 'padding:3px 7px') for i, x in enumerate('월화수목금')]))
+            + _sec8('종류', _row8(_btn8('영단어→뜻 번갈아'), _btn8('뜻만', False))) + _sec8('다음 시험', _dates8() + _row8('Day', _g8('− &nbsp;Day13&nbsp; ＋', _C['neu'], _C['tn'])) + _row8('먼저 볼 것', _btn8('영단어'), _btn8('뜻', False))))
+    e = _ph8('고정 시험-수정', '‹ ABC 고정시험', body + f'<div style="text-align:center;color:{_C["red_t"]}">고정 시험 삭제하기</div>', _btn8('취소', False, 'flex:1') + _btn8('저장', True, 'flex:1'))
+    return win('다 된 모습 — 고정 시험 창 세 장 · 수정 화면', _wrap8(a, b, c, e), '캔버스') + caption('고정 시험-설정은 수정 화면에서 빨간 글자가 없고 제목이 ‘첫 시험’인 모습이다. 교재 이름과 날짜는 예시')
+
+@mini('class_0101')
+def class_0101():
+    st = _sec8('특이사항', _inp8('예: oo는 시험 커트라인 70점')) + _sec8('학생', _row8(_btn8('김짱아', False), _btn8('김철수', False), _btn8('이형진', False)) + _row8(f'<span style="flex:1">{_inp8("새 학생 이름")}</span>', _btn8('추가')))
+    add = f'<div style="background:{_C["brand_s"]};color:{_C["brand"]};border-radius:5px;padding:5px;text-align:center;font-weight:700">＋ 고정 시험 추가</div>'
+    have = f'<div style="background:{_C["neu"]};border-radius:6px;padding:5px"><div style="display:flex"><b>형진 보카 1800</b><span style="margin-left:auto;color:{_C["brand"]};font-weight:700">수정</span></div><span style="color:{_C["tn"]}">매주 월, 수 · 영단어→뜻 번갈아<br>다음 시험 12/28(월) · Day13</span></div>'
+    ft = _btn8('취소', False, 'flex:1') + _btn8('저장', True, 'flex:1')
+    head = f'<div style="color:{_C["tn"]}">14:10–16:00 월금 (Loopy T)</div>'
+    m = _sheet8('학생 메뉴-기본', '<b style="text-align:center;font-size:9px">이형진</b>' + _row8(f'<span style="flex:1">{_inp8("ABC ▾")}</span>', _btn8('반 이동')) + f'<div style="display:flex;color:{_C["red_t"]}">퇴원<span style="margin-left:auto;color:{_C["tn"]}">취소</span></div>', 130)
+    return win('다 된 모습 — 반 설정', _wrap8(_ph8('반 설정-기본', '‹ ABC반 설정', head + st + _sec8('고정 시험', add), ft), _ph8('반 설정-고정 시험 있음', '‹ ABC반 설정', head + st + _sec8('고정 시험', have + add), ft), m), '캔버스') + caption('고정 시험 삭제 · 반 이동 · 삭제 완료 세 장은 이 화면에 toast가 뜬 모습이다. 이름과 날짜는 예시')
+
+@mini('critique_0101')
+def critique_0101():
+    b = lambda n: f'<div style="width:74px;height:110px;flex:none;border:1px solid #D1D5DB;border-radius:6px;background:#F2F4F6;display:flex;align-items:center;justify-content:center;text-align:center;font-size:9px">{n}</div>'
+    c = ('<div style="display:flex;flex-wrap:wrap;gap:8px;padding:8px;font-size:10px;line-height:1.5">' + b('시험 목록<br>-기본') + b('시험 추가<br>-기본')
+         + '<div style="flex:1;min-width:150px"><b style="font-size:11px">시험 답지 올리기 앱</b><br>학원 선생님이 수업 사이에 폰으로 씁니다<br><b>봐 주셨으면 하는 것</b><br>1. 안 올린 반이 바로 보이나요?<br>2. ‘시험 추가’와 톱니가 헷갈리지 않나요?<br>3. 무엇을 먼저 눌러야 할지 보이나요?</div></div>')
+    return win('다 된 모습 — ‘크리틱 요청’ Frame', c, '캔버스')
+
+@mini('viewer_0101')
+def viewer_0101():
+    def v(name, big, note):
+        th = ''.join(f'<span style="width:22px;height:28px;background:#D1D6DB;border-radius:3px;{"outline:2px solid #fff" if i == 1 else "opacity:.55"}"></span>' for i in range(3))
+        inner = (f'<div style="text-align:center;font-weight:700">2 / 3</div><div style="height:120px;background:#fff;color:#4E5968;border-radius:3px;overflow:hidden;font-size:{16 if big else 7}px;padding:5px;line-height:1.5">1. apple 사과<br>2. river 강<br>3. bright 밝은<br>4. carry 나르다</div>'
+                 + (f'<div style="display:flex;gap:5px;justify-content:center">{th}</div>' if not big else '')
+                 + _row8(_btn8('사진 저장', False, 'flex:1'), _btn8('닫기', True, 'flex:1')))
+        return f'<div style="width:150px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">{name}</div><div style="background:#191F28;color:#fff;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px;font-size:8px">{inner}</div><div style="font-size:9px;color:{SUB};margin-top:3px">{note}</div></div>'
+    return win('다 된 모습 — 휴대폰으로 답지 보기', _wrap8(v('이미지 크게 보기-기본', False, '몇 번째 장인지, 고른 사진이 무엇인지 보인다'), v('이미지 크게 보기-확대', True, '두 손가락으로 키워도 버튼은 아래에 남는다')), '캔버스') + caption('답지 글자는 지어낸 예시다')
+
+@mini('rule4_0101')
+def rule4_0101():
+    o = '#FF6F0F'
+    b = (f'<div style="height:64px;background:#D1D6DB;border-radius:4px"></div><b style="font-size:11px">우리 동네 벼룩시장</b><span style="color:#6B7280">1/16(토) 오후 2시 · 중앙공원</span><span>안 쓰는 물건을 가져와 이웃과 나눠요. 참가비는 없어요.</span>'
+         f'<span style="color:#6B7280">23명 참여 중</span><span style="background:{o};color:#fff;border-radius:4px;text-align:center;font-weight:700;padding:5px;margin-top:8px">참여하기</span>')
+    ph = f'<div style="width:140px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">동네 행사 상세</div><div style="border:1px solid #D1D5DB;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:4px;font-size:8px;background:#fff">{b}</div></div>'
+    r = '<div style="flex:1;min-width:130px;font-size:10px;line-height:1.6"><b>쓴 규칙</b><br>좌우 여백은 규칙 그대로<br>제목은 규칙의 제목 글자<br>강조색은 ‘참여하기’에만<br><b>새로 정한 규칙</b><br>날짜와 장소는 제목 바로 아래 회색 글자</div>'
+    return win('다 된 모습 — 규칙으로 만든 새 화면', _wrap8(ph, r), '캔버스') + caption('행사 내용과 값은 지어낸 예시다. 여백 · 글자 · 색은 12/31에 직접 잰 규칙 값을 쓴다')

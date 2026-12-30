@@ -448,6 +448,7 @@ def apply(weeks):
     week8d(weeks)   # 12/28 밤 점검: 테스트 링크가 아직 없을 때 12/29 아침 순서, 상태 화면은 실제 Frame 이름(찾는 반 없음) · 와이어 없는 공휴일, 재시험 날짜 예시를 실제 화면대로, 당근은 SEED 공식 문서와 견주기
     week8e(weeks)   # 12/29 밤 점검: 테스트 링크 · 디자인이 아직 없음 → 12/30 아침은 링크 요청 + 첫 화면 디자인(12/29 변수 이름표), 12/31은 몇 분이 했든 맞게
     week8f(weeks)   # 12/30 00시 형진 님 승인: 이미 한 테스트는 빼고 변수 → 키트 → 디자인 → 프로토타입 → 디자인 테스트 1/4 한 번 → 고치기 → 반영 → 1/8 출시
+    week8g(weeks)   # 12/30 밤 점검: 12/31 · 1/1 블록을 형진 님 12/30 Figma 파일의 실제 페이지 · Frame · 부품 이름으로
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -6242,3 +6243,121 @@ def week8f(weeks):
     assert left == gone, sorted(left ^ gone)
     for d_ in ('2027-01-09', '2027-01-10'):
         D(d_).blocks.sort(key=lambda b: b.t)
+
+
+def week8g(weeks):
+    import forms2
+    # 12/30 밤 점검: 형진 님이 12/30 18:29에 올린 Figma 파일(Case01_시험앱-design)을 읽어 12/31 · 1/1 블록을 실제 페이지 · Frame · 부품 이름으로 다시 씀.
+    # 페이지는 design · component 둘뿐이고(wireframe 없음), 화면은 design 페이지 ‘와이어프레임-피드백 후’ 섹션에 있다. 와이어 원래 모습은 따로 복사해 둔 파일에 남는다 → 화면을 복제하지 않고 그 자리에서 디자인한다.
+    D = lambda d: _day(weeks, d)
+    PD = '포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달'
+    VT = '디자인v1_Variables_이름표_확정판기준_1230.png'
+    SEC = 'design 페이지의 ‘와이어프레임-피드백 후’ 섹션'
+    NM = f'이름은 {VT}에 있는 것만 쓴다. 표에 없는 이름이 필요하면 만들기 전에 채팅에 묻는다.'
+    KEEP = '화면은 복제하지 않고 그 자리에서 바꾼다. 와이어 원래 모습은 따로 복사해 둔 Figma 파일에 남아 있다.'
+    def put(d, t, title, why, steps, out, chk, note='', place=PD):
+        b = next(x for x in D(d).blocks if x.t.startswith(t))
+        b.title = title; b.why = why; b.steps = steps; b.out = out; b.chk = chk; b.note = note
+        b.place = place; b.purpose_label = '목적'; b.guide = ''
+        return b
+
+    put('2026-12-31', '08:00', '키트 2: card-class · text-field · dialog · toast · error-banner',
+        '반 카드가 첫 화면의 거의 전부다. 부품 원본에 색을 입혀 두면 그 부품을 쓰는 화면이 한꺼번에 바뀐다.',
+        ('① 어제 못 끝낸 것부터 한다. 글자 스타일 8개, font-size 변수 4개 지우기, button · search-field 색 순서로 본다. 다 했으면 바로 ②로 간다(25분).\n'
+         '② component 페이지의 card-class에 아래 표대로 변수를 연결하고, 제목 줄 끝에 상태 배지를 넣는다(65분).\n'
+         '③ text-field, dialog, toast, error-banner에도 연결한다(30분).',
+         'card-class에서 바꿀 곳\n' + T(['레이어', '연결할 변수'],
+            ['status 바탕', 'background/surface/default · 모서리 radius/400'],
+            ['왼쪽 띠 (Stroke)', 'danger는 border/danger/default, success는 border/success/default, retest는 border/warning/default, neutral은 border/neutral/default · 굵기 border-width/strong'],
+            ['exam-section', 'background/neutral/subtle · radius/300'],
+            ['chip (+재시험)', 'background/brand/subtle · 글자 text/brand/default'],
+            ['no-exam-state', 'background/inverse/default · 글자 text/on-inverse/default · 되돌리기 text/on-inverse/strong'],
+            ['status-badge (새로)', '안 올림은 danger, ✓ 올림은 success, 재시험은 warning의 background/…/subtle과 text/…/default · radius/full']),
+         '나머지 부품\n' + T(['부품', '연결할 변수'],
+            ['text-field의 input', 'background/neutral/subtle · radius/300 · 안내 글자 text/neutral/default'],
+            ['dialog 제목', 'text/default/default · heading/medium'],
+            ['dialog의 student-error-text', 'text/danger/default · body/small'],
+            ['toast', 'background/inverse/default · 글자 text/on-inverse/default · 되돌리기 text/on-inverse/strong'],
+            ['error-banner', 'background/danger/subtle · border/danger/default · 글자 text/danger/default']),
+         '다 된 모습\n그림:kit2_1231'),
+        '변수가 연결된 card-class · text-field · dialog · toast · error-banner', '네 가지 status가 띠와 배지 글자로 구분되고, Selection colors에 hex가 없는가.',
+        '와이어를 아직 따로 복사해 두지 않았으면 시작 전에 파일 이름 옆 ▾ → Duplicate로 한 번 복사한다. 원본 부품을 고치면 화면이 모두 바뀌기 때문이다. ' + NM + ' 상태 배지는 지금 카드에 없는 부분이다. 색만으로 나누면 빨강과 초록을 구분하기 어려운 분이 알 수 없어서 글자를 같이 넣는다. status5는 어느 화면에서도 쓰지 않으니 필요 없으면 지워도 된다.')
+
+    put('2026-12-31', '10:10', '첫 화면 디자인 (시험 목록-기본)',
+        '사례 페이지에서 가장 먼저 보이는 화면이고, 1/1에 리뷰어에게 보낼 화면이다.',
+        (f'① {SEC}에서 ‘시험 목록-’으로 시작하는 화면을 Shift로 모두 고르고, Fill을 background/default/default로 한 번에 바꾼다(10분).\n'
+         '② 달 이름과 날짜는 component 페이지의 nav-selector · calendar-day 원본에서, 시험 · 시간표 · 달력 탭 글자는 화면에서 text 변수와 글자 스타일을 연결한다. 고른 날짜는 화면에서 그 하나만 바탕 background/brand/default, 글자 text/on-brand/default로 바꾼다(30분).\n'
+         '③ 화면 전체를 골라 Selection colors에 hex가 남았는지 본다(10분).',
+         '다 된 모습\n그림:list_1231'),
+        '디자인이 들어간 시험 목록-기본', '안 올린 반이 띠와 배지로 한눈에 보이고, hex가 남지 않았는가.', KEEP)
+
+    put('2027-01-01', '08:00', '시험 추가-기본 · 시험 수정-기본 디자인',
+        '선생님이 가장 많이 쓰는 화면이다. 1/4 테스트 과업 1 · 2가 이 두 장에서 일어난다.',
+        ('① 화면 바탕을 background/default/default로, date-section · camera-section · task-section을 background/surface/default와 radius/400으로 바꾼다(30분).\n'
+         '② 날짜 버튼은 고른 것만 초록인지, 답안지 사진의 번호 · ✕ · ✎ · 사진추가가 채팅에서 정한 크기와 색인지 맞춘다(60분).\n'
+         '③ 시험 수정-기본의 ‘시험 삭제’는 text/danger/default로 바꾸고, 두 장을 나란히 놓아 다른 곳이 없는지 본다(30분).',
+         '다 된 모습\n그림:add_0101'),
+        '시험 추가-기본 · 시험 수정-기본 디자인', '두 장의 같은 칸이 똑같이 생겼고, Selection colors에 hex가 없는가.', KEEP)
+
+    put('2027-01-01', '10:10', '재시험 창 · 사진 편집 화면 디자인',
+        '재시험 창은 1/4 테스트 과업 3에 쓴다. 사진 편집은 선생님들이 불편하다고 한 곳이라 사례 페이지에도 들어간다.',
+        ('① 재시험-추가, 재시험-추가 빠짐, 재시험-수정의 바탕을 background/surface/default로 바꾸고 ‘재시험 삭제’는 text/danger/default로 바꾼다. 안쪽은 dialog 부품이라 이미 바뀌어 있다(20분).\n'
+         '② 이미지 편집-기본 · 자르기 · 그림과 나가기 확인 창에 변수를 연결한다. 도구 버튼은 12/30에 정한 icon-button large 크기를 쓴다(25분).\n'
+         '③ 바꾼 화면을 모두 골라 hex가 남았는지 본다(5분).',
+         '다 된 모습\n그림:retest_0101'),
+        '재시험 창 3장 · 사진 편집 4장 디자인', '재시험 창 세 장이 같은 부품으로 보이고, Selection colors에 hex가 없는가.',
+        KEEP + ' 사진 편집 4장은 그동안 디자인할 시간이 잡혀 있지 않아 여기 넣었다. 재시험 창은 부품에서 대부분 끝나서 시간이 남는다.')
+
+    put('2027-01-01', '13:00', '고정 시험 화면 5장 디자인',
+        '고정 시험이 있는 반은 매주 이 화면을 본다. 디자인이 빠지면 사례 페이지의 흐름이 끊긴다.',
+        ('① 고정시험-기본, 고정시험-쉬는 중, 고정시험-미룸의 바탕을 background/surface/default로 바꾼다. 미룸의 ‘12/28(월)로 미뤘어요’ 줄은 toast와 같은 색을 쓴다(40분).\n'
+         '② 고정 시험-설정과 고정 시험-수정은 회색 칸 네 개를 흰 카드로 바꾸고, 고른 교재 · 요일 · 종류만 초록으로 둔다(60분).\n'
+         '③ 고정 시험-수정에 ‘첫 시험’이 그대로 있으면 ‘다음 시험’으로 바꾸고, 다섯 장에 hex가 남았는지 본다(20분).',
+         '다 된 모습\n그림:fixed_0101'),
+        '고정 시험 화면 5장 디자인', '다섯 장이 시험 추가 화면과 같은 칸 · 버튼을 쓰고, Selection colors에 hex가 없는가.',
+        KEEP + ' 버튼을 눌러 넘어가는 연결은 1/3 13:00 프로토타입에서 한꺼번에 한다.')
+
+    put('2027-01-01', '15:10', '반 설정 화면 디자인',
+        '자주 쓰지는 않지만 디자인에서 빠지면 전체 화면이 비고, 앱에 반영할 때 다시 정해야 한다.',
+        ('① 반 설정-기본과 반 설정-고정 시험 있음을 먼저 한다. task-section · student-section · fixed-section을 흰 카드로 바꾸고 이름 버튼과 추가 버튼을 맞춘다(50분).\n'
+         '② 반 설정-고정 시험 삭제 · 반 이동 · 삭제 완료에도 같은 색을 넣는다. 세 장은 toast 문구만 다르다(20분).\n'
+         '③ 학생 메뉴-기본의 바탕과 ‘퇴원’ 글자를 바꾸고, 여섯 장에 hex가 남았는지 본다(20분).',
+         '다 된 모습\n그림:class_0101'),
+        '반 설정 5장 · 학생 메뉴 디자인', '여섯 장이 같은 카드와 버튼을 쓰고, Selection colors에 hex가 없는가.',
+        KEEP + ' 1/9에서 1/1로 당긴 블록이다(12/30 형진 님 승인). 고정 시험은 반마다 하나로 그린다.')
+
+    put('2027-01-01', '16:50', '리뷰어에게 화면 보내기',
+        '다른 디자이너가 보면 내가 놓친 점이 나온다. 받은 의견은 1/2 저녁에 반영한다.',
+        ('① design 페이지 빈 곳에 ‘크리틱 요청’ Frame을 만들고 시험 목록-기본과 시험 추가-기본을 복사해 넣는다(20분).\n'
+         '② 그림처럼 누가 쓰는 앱인지 한 줄과 묻고 싶은 것 세 줄을 쓴다(15분).\n'
+         '③ 오른쪽 위 Share에서 링크를 가진 사람은 보기만 할 수 있게 바꾸고, 시크릿 창에서 열리는지 확인한 뒤 아래 메시지로 보낸다(15분).',
+         '그대로 보낼 메시지\n“안녕하세요. 학원 선생님이 수업 사이에 폰으로 시험 답지를 올리는 앱을 디자인하고 있어요. 화면 두 장인데 15분 정도 봐 주실 수 있을까요? '
+         '답지를 안 올린 반이 바로 보이는지, ‘시험 추가’와 톱니(반 설정)가 헷갈리지 않는지가 가장 궁금해요. 내일 저녁까지 알려 주시면 1월 8일 출시 전에 고칠 수 있어요. [링크]”',
+         '다 된 모습\n그림:critique_0101'),
+        '보낸 크리틱 링크', '링크가 시크릿 창에서도 열리는가.',
+        '아직 부탁한 분이 없으면 이 메시지로 처음 부탁한다. 연휴라 답이 늦을 수 있으니 1/2 저녁까지 온 의견만 먼저 반영한다.')
+
+    a = put('2027-01-01', '17:50', '휴대폰으로 답지 보기 화면',
+        'L 선생님은 휴대폰으로 답지를 보며 채점할 수도 있다. 답지 글씨가 크게 보이고, 여러 장 중 어디까지 봤는지 알 수 있어야 한다.',
+        ('① 이미지 크게 보기-기본에 변수를 연결하고, 사진 위에 ‘2 / 3’처럼 몇 번째 장인지 넣는다. 아래 작은 사진은 고른 것에만 테두리를 준다(25분).\n'
+         '② 이 화면을 복제해 이미지 크게 보기-확대를 만들고, 답지를 키운 모습으로 바꾼다. 사진 저장과 닫기 버튼은 엄지가 닿는 아래쪽에 그대로 둔다(20분).\n'
+         '③ 두 장을 휴대폰의 Figma 앱으로 열어 답지 글씨가 읽히는지 본다(5분).',
+         '다 된 모습\n그림:viewer_0101'),
+        '이미지 크게 보기-기본 · 이미지 크게 보기-확대', '휴대폰에서 답지 글씨가 읽히고, 몇 번째 장인지 보이는가.',
+        '이미 그려 둔 이미지 크게 보기-기본을 이어 쓴다. PC로 채점하는 화면은 1/2 14:10에 만든다.')
+    ff = copy.deepcopy(getattr(a, 'form_fix', None) or {})   # 앞에서 바꾼 이름표는 그대로 두고 화면 이름만 바꾼다
+    for v in ff.values():
+        if v.get('label') == '답지 보기 화면': v['fixed'] = ['이미지 크게 보기-기본', '이미지 크게 보기-확대']
+    a.form_fix = ff
+
+    r4 = put('2027-01-01', '22:00', '규칙 찾기 4 · 당근 새 화면 ‘동네 행사 상세’',
+        '찾은 규칙으로 당근에 없는 화면을 만들어 본다. 규칙만으로 같은 앱처럼 보이게 만들 수 있으면, 디자인 시스템이 있는 회사에서 새 화면을 맡았을 때와 같은 연습이 된다.',
+        ('① 행사 이름, 날짜, 장소, 소개, 참여 인원, 참여 버튼처럼 넣을 내용을 중요한 순서로 적는다(10분).\n'
+         '② 12/31에 적은 ‘규칙’ Frame만 보고 390×844 화면 한 장을 만든다. 규칙에 없는 것은 새로 정해 ‘규칙’ Frame에 더한다(35분).\n'
+         '③ 당근 캡처 네 장 옆에 놓고, 같은 앱처럼 안 보이는 곳 하나를 고친다(15분).',
+         '다 된 모습\n그림:rule4_0101'),
+        '동네 행사 상세 화면, 보완한 규칙 1장', '당근에 없는 화면인데도 같은 앱처럼 보이고, 그 이유를 규칙으로 말할 수 있는가.',
+        'Figma UI 따라 만들기 파일의 03 당근-규칙 페이지에서 이어서 한다. 12/31 규칙 찾기 3을 못 했으면 그것부터 한다.', '연습용 (면접에서 “디자인 시스템에 맞춰 화면을 만들어 봤나요?”에 답할 때)')
+    r4.no_out = True; r4.when = '01-01 22:00#8g'
+    forms2.FORMS[('01-01', '22:00#8g')] = [forms2.F('확인', ['볼 것', '결과'], fixed=['규칙에 없는 값을 쓴 곳', '같은 앱처럼 안 보이는 곳', '규칙 1장에 추가한 것'], key='st1')]
+    D('2027-01-01').title = '핵심 화면 · 고정 시험 · 반 설정 디자인'
