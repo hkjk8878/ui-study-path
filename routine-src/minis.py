@@ -2359,7 +2359,7 @@ def _photos8():
 
 @mini('add_0101')
 def add_0101():
-    body = _sec8('날짜', _dates8()) + _sec8('답안지', _photos8()) + _sec8('교재/시험범위', _inp8('예: English bus5 / unit5'))
+    body = _sec8('날짜', _dates8() + _btn8('📅 다른 날짜', False)) + _sec8('답안지', _photos8()) + _sec8('교재/시험범위', _inp8('예: English bus5 / unit5'))
     a = _ph8('시험 추가-기본', '‹ ABC 시험추가', body, _btn8('취소', False, 'flex:1') + _btn8('올리기', True, 'flex:1'), h=230)
     e = _ph8('시험 수정-기본', '‹ ABC 시험수정', body + f'<div style="text-align:center;color:{_C["red_t"]}">시험 삭제</div>', _btn8('저장', True, 'flex:1'), h=230)
     return win('다 된 모습 — 시험 추가 · 수정', _wrap8(a, e), '캔버스') + caption('회색 칸(date-section · camera-section · task-section)이 흰 카드가 되고, 초록은 고른 날짜와 저장 · 올리기에만 쓴다')
@@ -2391,7 +2391,7 @@ def fixed_0101():
 
 @mini('class_0101')
 def class_0101():
-    st = _sec8('특이사항', _inp8('예: oo는 시험 커트라인 70점')) + _sec8('학생', _row8(_btn8('김짱아', False), _btn8('김철수', False), _btn8('이형진', False)) + _row8(f'<span style="flex:1">{_inp8("새 학생 이름")}</span>', _btn8('추가')))
+    st = _sec8('특이사항', _inp8('예: oo는 시험 커트라인 70점')) + _sec8('학생', _row8(_btn8('김짱아', False), _btn8('김철수', False), _btn8('이형진', False)) + _row8(f'<span style="flex:1">{_inp8("새 학생 이름")}</span>', _g8('추가', _C['brand_s'], _C['brand'])))
     add = f'<div style="background:{_C["brand_s"]};color:{_C["brand"]};border-radius:5px;padding:5px;text-align:center;font-weight:700">＋ 고정 시험 추가</div>'
     have = f'<div style="background:{_C["neu"]};border-radius:6px;padding:5px"><div style="display:flex"><b>형진 보카 1800</b><span style="margin-left:auto;color:{_C["brand"]};font-weight:700">수정</span></div><span style="color:{_C["tn"]}">매주 월, 수 · 영단어→뜻 번갈아<br>다음 시험 12/28(월) · Day13</span></div>'
     ft = _btn8('취소', False, 'flex:1') + _btn8('저장', True, 'flex:1')
@@ -2424,3 +2424,79 @@ def rule4_0101():
     ph = f'<div style="width:140px;flex:none"><div style="font-size:9px;color:#7C3AED;font-weight:700;margin-bottom:2px">동네 행사 상세</div><div style="border:1px solid #D1D5DB;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:4px;font-size:8px;background:#fff">{b}</div></div>'
     r = '<div style="flex:1;min-width:130px;font-size:10px;line-height:1.6"><b>쓴 규칙</b><br>좌우 여백은 규칙 그대로<br>제목은 규칙의 제목 글자<br>강조색은 ‘참여하기’에만<br><b>새로 정한 규칙</b><br>날짜와 장소는 제목 바로 아래 회색 글자</div>'
     return win('다 된 모습 — 규칙으로 만든 새 화면', _wrap8(ph, r), '캔버스') + caption('행사 내용과 값은 지어낸 예시다. 여백 · 글자 · 색은 12/31에 직접 잰 규칙 값을 쓴다')
+
+
+# ───────────── 12/31 밤 점검 (week8h) · 1/2 상태 화면 · 문구 · PC · 접근성 · 크리틱 · 자체 점검 ─────────────
+def _ban8(t, d):
+    return f'<div style="background:{_C["red_s"]};border:1px solid {_C["red"]};color:{_C["red_t"]};border-radius:6px;padding:5px 6px;display:flex;gap:5px"><b>!</b><span><b>{t}</b><br>{d}</span></div>'
+
+def _tst8(t):
+    return f'<div style="background:{_C["inv"]};color:#fff;border-radius:6px;padding:5px 6px;display:flex;margin-top:auto">{t}<span style="margin-left:auto;color:{_C["link"]};white-space:nowrap">되돌리기</span></div>'
+
+@mini('state_0102')
+def state_0102():
+    sr = f'<div style="background:#fff;color:{_C["ts"]};border-radius:6px;padding:4px 5px">🔍 반 검색 (예: ABC, 에이비씨)</div>'
+    empty = lambda t: f'<div style="text-align:center;color:{_C["tn"]};padding:16px 0">{t}</div>'
+    H = '2026년 12월 ▾'
+    f = _ph8('시험 추가-실패', '‹ ABC 시험추가', _ban8('사진 업로드 실패', '인터넷 연결을 확인하고 다시 올려 주세요.') + _sec8('날짜', _dates8()) + _sec8('답안지', _photos8()), _btn8('취소', False, 'flex:1') + _btn8('올리기', True, 'flex:1'), h=190)
+    s_ = _ph8('시험 목록-저장 실패', H, _ban8('저장 실패', '인터넷 연결을 확인하고 다시 저장해 주세요.') + sr + _cards8(['danger']), h=190)
+    e = _ph8('시험 목록-수업 없음', H, sr + empty('이 날은 수업이 없어요.'), h=120)
+    d = _ph8('시험 목록-시험 삭제 완료', H, sr + _cards8(['danger']) + _tst8('ABC 12/15(화) 시험을 지웠어요.'), h=150)
+    return win('다 된 모습 — 실패 · 빈 화면 · 끝난 뒤', _wrap8(f, s_, e, d), '캔버스') + caption('실패는 제목 바로 아래 error-banner, 끝난 뒤는 아래쪽 toast로 통일한다. 문구는 형진 님 파일에 있는 그대로다')
+
+@mini('copy_0102')
+def copy_0102():
+    g = _grid(['화면', '지금 문구', '고친 예'],
+              [['시험 목록-연결 실패', '로딩 실패', ('시험을 불러오지 못했어요', 'color:#15803D;font-weight:700')],
+               ['시험 추가-빠짐', '사진이나 내용 중 하나는 꼭 넣어주세요', ('사진이나 시험범위 중 하나를 넣어 주세요.', 'color:#15803D;font-weight:700')],
+               ['시험 목록-찾는 반 없음', '찾는 반이 없어요.', ('찾는 반이 없어요. 반 이름을 다시 확인해 주세요.', 'color:#15803D;font-weight:700')]], '1fr 1.1fr 1.4fr', 9.5)
+    return win('다 된 모습 — 고치기 전후 표', g, '앱 기입표') + caption('고친 예는 AI 초안이다. 캡처해 온 문구와 견줘 보고 형진 님이 정한다')
+
+@mini('pc_0102')
+def pc_0102():
+    it = lambda n, k, b, on=False: f'<div style="background:#fff;border-left:3px solid {k};border-radius:6px;padding:5px;{"background:" + _C["brand_s"] if on else ""}"><b>{n}</b> {b}</div>'
+    left = (f'<div style="width:112px;flex:none;display:flex;flex-direction:column;gap:5px"><b>12/16(수) 시험</b>' + it('ABC', _C['ok'], _bdg('올림', 's'), True) + it('BCD', _C['ok'], _bdg('올림', 's')) + it('CDE', _C['red'], _bdg('안 올림', 'd')) + '</div>')
+    ans = ''.join(f'{i}. {w}<br>' for i, w in enumerate(['apple 사과', 'river 강', 'bright 밝은', 'carry 나르다'], 1))
+    th = ''.join(f'<span style="width:20px;height:26px;background:#D1D6DB;border-radius:3px;{"outline:2px solid " + _C["brand"] if i == 0 else ""}"></span>' for i in range(3))
+    right = (f'<div style="flex:1;min-width:0;background:#fff;border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px"><div style="display:flex"><b>ABC · 보카1800/unit5</b><span style="margin-left:auto">1 / 3</span></div>'
+             f'<div style="border:1px solid {_C["none"]};border-radius:4px;padding:8px;font-size:12px;line-height:1.7;max-width:170px;width:100%;box-sizing:border-box;margin:0 auto">{ans}</div><div style="display:flex;gap:5px;justify-content:center">{th}</div></div>')
+    return (win('다 된 모습 — 시험 목록-PC (1280×800)', f'<div style="background:{_C["page"]};color:{_C["t"]};padding:8px;display:flex;gap:8px;font-size:8.5px">{left}{right}</div>', '캔버스')
+            + caption('왼쪽에서 반을 고르면 오른쪽에 답지가 크게 나온다. 반 이름과 답지 글자는 예시'))
+
+@mini('a11y_0102')
+def a11y_0102():
+    ok = 'color:#15803D;font-weight:700'; no = 'color:#B91C1C;font-weight:700'
+    g = _grid(['글자 / 바탕', '대비', '판정 (4.5 이상)'],
+              [['흰 글자 / 초록 버튼', '5.5', ('통과', ok)],
+               ['초록 글자 / 연한 초록 버튼', '4.8', ('통과', ok)],
+               ['안 올림 배지', '5.0', ('통과', ok)],
+               ['올림 배지', '5.1', ('통과', ok)],
+               ['재시험 배지', '5.0', ('통과', ok)],
+               ['되돌리기 / toast', '5.1', ('통과', ok)],
+               ['연한 회색 글자 / 흰 카드', '4.6', ('통과', ok)],
+               ['연한 회색 글자 / 회색 화면 바탕', '4.2', ('고칠 것', no)]], '1.6fr 46px 1fr', 9.5)
+    return win('색 대비는 AI가 미리 계산함', g, '채팅') + caption('12/30 Figma 파일의 변수 값으로 계산했다. 연한 회색 = text/default/subtle, 회색 화면 바탕 = background/default/default')
+
+@mini('critique_fix_0102')
+def critique_fix_0102():
+    g = _grid(['지적', '판단', '이유', '고친 곳'],
+              [['‘시험 없음’이 눌러도 되는 버튼인지 모르겠다', ('반영', 'color:#15803D;font-weight:700'), '매일 쓰는 버튼이라 헷갈리면 안 된다', 'card-class 버튼 줄'],
+               ['시간표 탭을 맨 앞으로', ('안 함', 'color:#B45309;font-weight:700'), '선생님 두 분 다 시험 목록부터 보는 쪽을 좋아했다(12/18)', '없음']], '1.3fr 42px 1.4fr 1fr', 9)
+    return win('다 된 모습 — 크리틱 정리', g, '앱 기입표') + caption('지적은 지어낸 예시다. 안 한 것도 이유를 남기면 면접에서 말할 거리가 된다')
+
+@mini('heuristic_0102')
+def heuristic_0102():
+    g = _grid(['원칙 (뜻)', '어느 화면 · 질문', 'AI 판정', '형진 님'],
+              [['상태 가시성 (지금 어떤지 바로 보이나)', '시험 목록-기본 · 올렸는지 띠와 배지로 아나', '통과', '맞음'],
+               ['오류 방지 (실수를 미리 막나)', '시험 추가-기본 · 사진도 시험범위도 없이 올리기가 눌리나', '고칠 것', ('고침: 하나를 넣기 전에는 올리기 꺼짐', 'color:#15803D;font-weight:700')],
+               ['일관성 (같은 건 같은 모양인가)', '시험 수정-기본 · 버튼이 하나뿐인데 괜찮나', '고칠 것', ('아님: 일부러 다름(이유 한 줄)', 'color:#B45309')]],
+              '1.2fr 1.4fr 52px 1fr', 8.5)
+    return win('다 된 모습 — 점검표 (AI 초안 → 형진 님 판단)', g, '채팅') + caption('고친 것과 안 고친 이유를 함께 남긴다. 내용은 예시')
+
+@mini('weekly_0102')
+def weekly_0102():
+    g = _grid(['주차', '끝낸 것 (AI가 채팅 · 시트에서 정리)'],
+              [['5주차 12/7~12/13', '문제 정의와 HMW 3개, A안 · B안 테스트 화면, 바뀐 흐름 그림, 화면 목록'],
+               ['6주차 12/14~12/20', 'A안 와이어, 선생님 두 분 테스트(12/18), A안 선택(12/19), 시험 추가와 반 설정 버튼 나누기'],
+               ['사례에 쓸 결정', '문제: 무엇을 올려야 할지 안 보인다 → 선택지: 반 목록형, 만들기형 → 고른 이유: 두 분 모두 그날 반이 한눈에 보인다고 함 → 결과: 반 목록형']], '92px 1fr', 9.5)
+    return win('미리 정리해 둔 것', g, '앱 기입표')
