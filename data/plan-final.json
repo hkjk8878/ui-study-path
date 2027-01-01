@@ -13480,6 +13480,41 @@
      }
     },
     {
+     "id": "w8o01",
+     "label": "1/6 전에 꼭 고칠 것 3개",
+     "time": "12:00–12:50",
+     "minutes": 50,
+     "category": "build",
+     "categoryLabel": "제작",
+     "instructions": [
+      "① status-badge 원본에서 올림 · 안 올림 글자가 서로 바뀐 것을 고치고, 시험 목록 카드에 배지를 넣는다. 올린 카드에 남은 재시험 글자와 시험 없음 버튼을 지운다(25분).\n② 시험 목록-기본의 카드 세 개 반 이름과 학생 수를 서로 다르게 바꾼다(10분).\n③ calendar-day에 selected Variant(선택된 모습)를 만들고 오늘 날짜 칸에 넣는다(15분).",
+      "다 된 모습\n그림:fix3_0103"
+     ],
+     "output": "고친 화면",
+     "resourceKeys": [],
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">1/6 테스트 과업 두 개가 시험 목록 화면에서 일어난다. 반 이름이 같거나 배지가 바뀌어 있으면 테스트 결과를 믿을 수 없다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① status-badge 원본에서 올림 · 안 올림 글자가 서로 바뀐 것을 고치고, 시험 목록 카드에 배지를 넣는다. 올린 카드에 남은 재시험 글자와 시험 없음 버튼을 지운다(25분).<br>② 시험 목록-기본의 카드 세 개 반 이름과 학생 수를 서로 다르게 바꾼다(10분).<br>③ calendar-day에 selected Variant(선택된 모습)를 만들고 오늘 날짜 칸에 넣는다(15분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 1/6 전에 꼭 고칠 것 3개</div><div style=\"display:grid;grid-template-columns:1fr 2fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">고칠 것</span><span style=\"font-weight:700;color:#6B7280\">다 되면</span><span style=\"\">status-badge 글자 · 카드 배지</span><span style=\"\">올림 카드에 ✓ 올림, 안 올린 카드에 안 올림 배지. 올린 카드에 재시험 글자 · 시험 없음 버튼 없음</span><span style=\"\">시험 목록-기본 반 이름</span><span style=\"\">카드 세 개가 ABC · BCD · CDE처럼 서로 다름</span><span style=\"\">calendar-day 선택된 모습</span><span style=\"\">오늘 날짜 칸이 선택된 모습으로 보임</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">전후 그림은 CASE01 Figma 작업 채팅에 있다. 고친 .fig는 오늘 밤 21:30 블록에서 올린다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>고친 화면</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>세 가지 모두 전후 그림처럼 됐는가.</p></section>",
+     "acceptance": "세 가지 모두 전후 그림처럼 됐는가.",
+     "recordSections": {
+      "general": [
+       {
+        "key": "status",
+        "label": "확인: 세 가지 모두 전후 그림처럼 됐는가.",
+        "kind": "status"
+       },
+       {
+        "key": "evidence",
+        "label": "실패했거나 고친 내용",
+        "kind": "text"
+       }
+      ],
+      "output": []
+     },
+     "attachments": {
+      "html": false,
+      "images": true
+     }
+    },
+    {
      "id": "w10i7",
      "label": "화면 바꾸기 1: 시험 목록 · 시험 추가 · 수정 · 재시험 · 고정 시험 · 반 설정",
      "time": "13:00–15:00",
@@ -13518,7 +13553,7 @@
      }
     },
     {
-     "id": "w09d6b3",
+     "id": "w09d6b4",
      "label": "화면 바꾸기 2: 실패 · 빈 화면 · 끝난 뒤 화면",
      "time": "15:10–17:10",
      "minutes": 120,
@@ -13554,7 +13589,7 @@
      }
     },
     {
-     "id": "w09d6b4",
+     "id": "w09d6b5",
      "label": "오류 · 빈 화면 문구 다듬기",
      "time": "17:20–18:10",
      "minutes": 50,
@@ -13619,7 +13654,7 @@
      }
     },
     {
-     "id": "w09d6b5",
+     "id": "w09d6b6",
      "label": "PC에서 답지 보는 화면",
      "time": "18:20–20:20",
      "minutes": 120,
@@ -13716,17 +13751,17 @@
     {
      "id": "w10i9",
      "label": "남은 디자인 양 확인",
-     "time": "21:30–21:50",
-     "minutes": 20,
+     "time": "21:30–22:00",
+     "minutes": 30,
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① 최종_1231 그림 1~7과 피드백 후 화면 33장 중 남은 것을 메모에 적는다(10분).\n② 남은 것이 1/4 밤 개발자 확인 뒤 남는 30분(22:30~23:00)에 끝날 양이면 그대로 간다. 아니면 채팅에 남은 목록을 보내고, 출시를 1/15로 미루고 뒤 일정을 1주씩 옮길지 정한다(10분).",
+      "① 최종_1231 그림 1~7과 피드백 후 화면 33장 중 남은 것을 메모에 적는다(10분).\n② 남은 것이 1/4 밤 개발자 확인 뒤 남는 30분(22:30~23:00)에 끝날 양이면 그대로 간다. 아니면 채팅에 남은 목록을 보내고, 출시를 1/15로 미루고 뒤 일정을 1주씩 옮길지 정한다(10분).\n③ 지금 .fig를 채팅에 올린다. 이 파일로 새 화면 폰 링크를 만든다(10분).",
       "다 된 모습\n그림:left_check_0103"
      ],
      "output": "남은 양 메모 · 정한 것",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">테스트(1/6)는 디자인이 끝나야 할 수 있다. 오늘 밤에 정해야 1/4 아침 블록을 바로 고칠 수 있다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 일정 판단</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 최종_1231 그림 1~7과 피드백 후 화면 33장 중 남은 것을 메모에 적는다(10분).<br>② 남은 것이 1/4 밤 개발자 확인 뒤 남는 30분(22:30~23:00)에 끝날 양이면 그대로 간다. 아니면 채팅에 남은 목록을 보내고, 출시를 1/15로 미루고 뒤 일정을 1주씩 옮길지 정한다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 남은 양 메모 (예시)</div><div style=\"display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">확인</span><span style=\"font-weight:700;color:#6B7280\">끝남</span><span style=\"font-weight:700;color:#6B7280\">남음</span><span style=\"\">최종_1231 그림 1~7</span><span style=\"\">1 · 2 · 3 · 4 · 5 · 6</span><span style=\"\">7 (8px 글자 3개)</span><span style=\"\">피드백 후 화면 33장</span><span style=\"\">28장</span><span style=\"\">반 설정 5장</span><span style=\"\">PC 화면 · 답지 보기</span><span style=\"\">끝</span><span style=\"\">-</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">남은 것이 1/4 밤(22~23시) 한 칸으로 끝나면 1/11 출시 그대로, 아니면 채팅에 알려서 1/15 출시로 할지 정한다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 양 메모 · 정한 것</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>1/11 그대로인지, 1/15로 미룰지 정했는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 밤 CASE01 세부 일정 대조로 고쳤다.</p></section>",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">테스트(1/6)는 디자인이 끝나야 할 수 있다. 오늘 밤에 정해야 1/4 아침 블록을 바로 고칠 수 있다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 10 일정 판단</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① 최종_1231 그림 1~7과 피드백 후 화면 33장 중 남은 것을 메모에 적는다(10분).<br>② 남은 것이 1/4 밤 개발자 확인 뒤 남는 30분(22:30~23:00)에 끝날 양이면 그대로 간다. 아니면 채팅에 남은 목록을 보내고, 출시를 1/15로 미루고 뒤 일정을 1주씩 옮길지 정한다(10분).<br>③ 지금 .fig를 채팅에 올린다. 이 파일로 새 화면 폰 링크를 만든다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 남은 양 메모 (예시)</div><div style=\"display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">확인</span><span style=\"font-weight:700;color:#6B7280\">끝남</span><span style=\"font-weight:700;color:#6B7280\">남음</span><span style=\"\">최종_1231 그림 1~7</span><span style=\"\">1 · 2 · 3 · 4 · 5 · 6</span><span style=\"\">7 (8px 글자 3개)</span><span style=\"\">피드백 후 화면 33장</span><span style=\"\">28장</span><span style=\"\">반 설정 5장</span><span style=\"\">PC 화면 · 답지 보기</span><span style=\"\">끝</span><span style=\"\">-</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">남은 것이 1/4 밤(22~23시) 한 칸으로 끝나면 1/11 출시 그대로, 아니면 채팅에 알려서 1/15 출시로 할지 정한다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>남은 양 메모 · 정한 것</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>1/11 그대로인지, 1/15로 미룰지 정했는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 밤 CASE01 세부 일정 대조로 고쳤다. 1/1 밤 Figma 점검(1/6 전 고칠 것 3개 · 새 화면 링크)으로 고쳤다.</p></section>",
      "acceptance": "1/11 그대로인지, 1/15로 미룰지 정했는가.",
      "recordSections": {
       "general": [
@@ -13831,13 +13866,13 @@
      "category": "build",
      "categoryLabel": "제작",
      "instructions": [
-      "① design 페이지의 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 · 시험 목록-올리기 완료를 PNG로 내보내 아래 요청문과 함께 채팅에 보낸다(5분).\n② 받은 링크 두 개(새 화면 · 예전 화면)를 내 폰에서 열어 1/6 과업 두 개(안 올린 반 찾아 올리기, ○○반 오늘 시험 내용 찾기)를 끝까지 해 보고, Figma와 다른 곳을 적어 다시 요청한다(45분).",
+      "① design 페이지의 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 · 시험 목록-올리기 완료를 PNG로 내보내 아래 요청문과 함께 채팅에 보낸다(5분).\n② 1/3 밤 올린 .fig로 만든 새 화면 링크와 예전 화면 링크를 받아 내 폰에서 열어 1/6 과업 두 개(안 올린 반 찾아 올리기, ○○반 오늘 시험 내용 찾기)를 끝까지 해 보고, Figma와 다른 곳을 적어 다시 요청한다(45분).",
       "그대로 붙여 넣을 요청문\n“teuim 실제 앱(index.html)을 복사해서 디자인 테스트용 링크를 만들어 줘. Figma design 페이지 화면 캡처를 붙일게. 색 · 글자 · 간격만 캡처대로 바꾸고 기능은 그대로 둬. 저장하는 곳(ROOM)은 exam-tracker-test로 바꾸고, 학생 이름은 예시 이름으로, 문자 보내기는 막아 줘. 예전 화면과 비교할 수 있게 지금 실제 앱 그대로인 링크도 같은 ROOM으로 하나 더 만들어 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”",
       "다 된 모습\n그림:link_0104"
      ],
      "output": "디자인이 들어간 테스트 링크",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">선생님은 Figma가 아니라 폰 링크로 테스트한다. 실제 앱에 바로 넣으면 직원들 기록에 연습 답지가 섞인다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① design 페이지의 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 · 시험 목록-올리기 완료를 PNG로 내보내 아래 요청문과 함께 채팅에 보낸다(5분).<br>② 받은 링크 두 개(새 화면 · 예전 화면)를 내 폰에서 열어 1/6 과업 두 개(안 올린 반 찾아 올리기, ○○반 오늘 시험 내용 찾기)를 끝까지 해 보고, Figma와 다른 곳을 적어 다시 요청한다(45분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“teuim 실제 앱(index.html)을 복사해서 디자인 테스트용 링크를 만들어 줘. Figma design 페이지 화면 캡처를 붙일게. 색 · 글자 · 간격만 캡처대로 바꾸고 기능은 그대로 둬. 저장하는 곳(ROOM)은 exam-tracker-test로 바꾸고, 학생 이름은 예시 이름으로, 문자 보내기는 막아 줘. 예전 화면과 비교할 수 있게 지금 실제 앱 그대로인 링크도 같은 ROOM으로 하나 더 만들어 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 테스트 링크 점검</div><div style=\"display:grid;grid-template-columns:1.3fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">내 폰에서 볼 것</span><span style=\"font-weight:700;color:#6B7280\">결과</span><span style=\"\">안 올린 반에 답지 올리기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">올린 시험에 사진 더 넣기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">재시험을 다음 수업 날로 넣기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">Figma 디자인과 같은가</span><span style=\"color:#C4262C;font-weight:700\">사진 칸 간격이 좁음 → 다시 요청</span><span style=\"\">실제 앱에 연습 답지가 안 보이나</span><span style=\"color:#15803D;font-weight:700\">안 섞임 ✓</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">결과는 예시다. 마지막 줄은 실제 앱을 열어 방금 올린 연습 답지가 없는지 본다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>디자인이 들어간 테스트 링크</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>내 폰에서 과업 3개가 끝까지 되고, 화면이 Figma 디자인과 같은가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 형진 님: 선생님마다 시험을 직접 관리하게 되어 테스트 과업과 결과 확인 방법을 바꿨다.</p></section>",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">목적</h4><p style=\"margin:0\">선생님은 Figma가 아니라 폰 링크로 테스트한다. 실제 앱에 바로 넣으면 직원들 기록에 연습 답지가 섞인다.</p><p style=\"margin:6px 0 0\"><span style=\"display:inline-block;background:#fff;border:1px solid #F59E0B;border-radius:999px;padding:1px 10px;font-weight:700;color:#92400E\">넣을 곳: 포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달</span></p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① design 페이지의 시험 목록-기본 · 시험 추가-기본 · 시험 수정-기본 · 재시험-추가 · 시험 목록-올리기 완료를 PNG로 내보내 아래 요청문과 함께 채팅에 보낸다(5분).<br>② 1/3 밤 올린 .fig로 만든 새 화면 링크와 예전 화면 링크를 받아 내 폰에서 열어 1/6 과업 두 개(안 올린 반 찾아 올리기, ○○반 오늘 시험 내용 찾기)를 끝까지 해 보고, Figma와 다른 곳을 적어 다시 요청한다(45분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">그대로 붙여 넣을 요청문<br>“teuim 실제 앱(index.html)을 복사해서 디자인 테스트용 링크를 만들어 줘. Figma design 페이지 화면 캡처를 붙일게. 색 · 글자 · 간격만 캡처대로 바꾸고 기능은 그대로 둬. 저장하는 곳(ROOM)은 exam-tracker-test로 바꾸고, 학생 이름은 예시 이름으로, 문자 보내기는 막아 줘. 예전 화면과 비교할 수 있게 지금 실제 앱 그대로인 링크도 같은 ROOM으로 하나 더 만들어 줘. 실제 앱 파일과 실제 기록은 건드리지 마.”</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 테스트 링크 점검</div><div style=\"display:grid;grid-template-columns:1.3fr 1fr;gap:3px 5px;padding:6px 8px;font-size:9.5px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">내 폰에서 볼 것</span><span style=\"font-weight:700;color:#6B7280\">결과</span><span style=\"\">안 올린 반에 답지 올리기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">올린 시험에 사진 더 넣기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">재시험을 다음 수업 날로 넣기</span><span style=\"color:#15803D;font-weight:700\">끝까지 됨 ✓</span><span style=\"\">Figma 디자인과 같은가</span><span style=\"color:#C4262C;font-weight:700\">사진 칸 간격이 좁음 → 다시 요청</span><span style=\"\">실제 앱에 연습 답지가 안 보이나</span><span style=\"color:#15803D;font-weight:700\">안 섞임 ✓</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">결과는 예시다. 마지막 줄은 실제 앱을 열어 방금 올린 연습 답지가 없는지 본다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>디자인이 들어간 테스트 링크</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>내 폰에서 과업 3개가 끝까지 되고, 화면이 Figma 디자인과 같은가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 형진 님: 선생님마다 시험을 직접 관리하게 되어 테스트 과업과 결과 확인 방법을 바꿨다. 1/1 밤 Figma 점검(1/6 전 고칠 것 3개 · 새 화면 링크)으로 고쳤다.</p></section>",
      "acceptance": "내 폰에서 과업 3개가 끝까지 되고, 화면이 Figma 디자인과 같은가.",
      "recordSections": {
       "general": [
@@ -13959,12 +13994,12 @@
      "category": "practice",
      "categoryLabel": "검증",
      "instructions": [
-      "① E · A 선생님께 1/6 13:30에 10분씩 부탁한다(5분).\n② 과업 2개를 휴대폰 메모에 적는다. 1 답지를 안 올린 반을 찾아서 올려 보세요 · 2 ○○반 학부모에게 보낼 오늘 시험 내용을 찾아보세요. ○○반은 그날 시험을 본 반으로 정한다(15분).\n③ 시트 인터뷰 기록 탭 42행 아래 빈 줄에 기록 칸(과업 · 화면(예전 · 새) · 걸린 시간 · 헤맨 횟수 · 화면 수 · 한 말)을 만든다. 새 탭은 만들지 않는다(20분).",
+      "① E · A 선생님께 1/6 13:30에 10분씩 부탁한다(5분).\n② 과업 2개를 휴대폰 메모에 적는다. 1 답지를 안 올린 반을 찾아서 올려 보세요 · 2 ○○반 학부모에게 보낼 오늘 시험 내용을 찾아보세요. ○○반은 그날 시험을 본 반으로 정한다(15분).\n③ 시트 인터뷰 기록 탭 42행 아래 빈 줄에 기록 칸(과업 · 화면(예전 · 새) · 걸린 시간 · 헤맨 횟수 · 화면 수 · 한 말)을 만든다. 새 탭은 만들지 않는다(20분).\n④ 리허설: 새 화면 링크와 예전 화면 링크로 과업 두 개를 내가 한 번씩 해 본다. 안 되는 곳은 채팅에 바로 알린다(10분).",
       "다 된 모습\n그림:test_8f"
      ],
      "output": "부탁한 시간 · 과업 메모 · 기록 칸",
      "resourceKeys": [],
-     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">와이어 단계 테스트는 이미 했다(12/18 A·B, 이후 사용 확인). 이번에는 디자인이 들어간 화면에서 같은 일이 막히지 않는지만 본다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① E · A 선생님께 1/6 13:30에 10분씩 부탁한다(5분).<br>② 과업 2개를 휴대폰 메모에 적는다. 1 답지를 안 올린 반을 찾아서 올려 보세요 · 2 ○○반 학부모에게 보낼 오늘 시험 내용을 찾아보세요. ○○반은 그날 시험을 본 반으로 정한다(15분).<br>③ 시트 인터뷰 기록 탭 42행 아래 빈 줄에 기록 칸(과업 · 화면(예전 · 새) · 걸린 시간 · 헤맨 횟수 · 화면 수 · 한 말)을 만든다. 새 탭은 만들지 않는다(20분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 디자인 테스트 기록 (예시 숫자)</div><div style=\"display:grid;grid-template-columns:1.5fr 0.8fr 0.7fr 0.6fr 1.3fr;gap:3px 5px;padding:6px 8px;font-size:8px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업 · 화면</span><span style=\"font-weight:700;color:#6B7280\">걸린 시간</span><span style=\"font-weight:700;color:#6B7280\">헤맨 횟수</span><span style=\"font-weight:700;color:#6B7280\">화면 수</span><span style=\"font-weight:700;color:#6B7280\">한 말</span><span style=\"\">1 안 올린 반 찾아 올리기 · 예전</span><span style=\"\">55초 · 70초</span><span style=\"\">1 · 2</span><span style=\"\">5 · 6</span><span style=\"\">A: “어느 반이 안 했는지 몰라요”</span><span style=\"\">1 · 새 화면</span><span style=\"\">30초 · 35초</span><span style=\"\">0 · 0</span><span style=\"\">3 · 3</span><span style=\"\">-</span><span style=\"\">2 ○○반 오늘 시험 내용 찾기 · 예전</span><span style=\"\">40초 · 50초</span><span style=\"\">1 · 1</span><span style=\"\">4 · 4</span><span style=\"\">-</span><span style=\"\">2 · 새 화면</span><span style=\"\">15초 · 25초</span><span style=\"\">0 · 1</span><span style=\"\">2 · 3</span><span style=\"\">E: “내 반이 어디 있는지 찾았어요”</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">숫자는 예시다. 두 분 값을 · 로 나눠 적고, 인터뷰 기록 탭 42행 아래 빈 줄에 같은 칸으로 적는다. 새 탭은 만들지 않는다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>부탁한 시간 · 과업 메모 · 기록 칸</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>두 분 시간이 정해졌고, 기록 칸이 인터뷰 기록 탭에 있는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 형진 님: 선생님마다 시험을 직접 관리하게 되어 테스트 과업과 결과 확인 방법을 바꿨다.</p></section>",
+     "scheduleHtml": "<section class=\"sx sx-why\" style=\"background:#FFF7E6;border-left:4px solid #F59E0B;border-radius:6px;padding:8px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px;color:#B45309\">학습 목표</h4><p style=\"margin:0\">와이어 단계 테스트는 이미 했다(12/18 A·B, 이후 사용 확인). 이번에는 디자인이 들어간 화면에서 같은 일이 막히지 않는지만 본다.</p></section><section class=\"sx sx-steps\"><h4>할 일</h4><div class=\"step-block\" style=\"margin:0 0 10px\">① E · A 선생님께 1/6 13:30에 10분씩 부탁한다(5분).<br>② 과업 2개를 휴대폰 메모에 적는다. 1 답지를 안 올린 반을 찾아서 올려 보세요 · 2 ○○반 학부모에게 보낼 오늘 시험 내용을 찾아보세요. ○○반은 그날 시험을 본 반으로 정한다(15분).<br>③ 시트 인터뷰 기록 탭 42행 아래 빈 줄에 기록 칸(과업 · 화면(예전 · 새) · 걸린 시간 · 헤맨 횟수 · 화면 수 · 한 말)을 만든다. 새 탭은 만들지 않는다(20분).<br>④ 리허설: 새 화면 링크와 예전 화면 링크로 과업 두 개를 내가 한 번씩 해 본다. 안 되는 곳은 채팅에 바로 알린다(10분).</div><div class=\"step-block\" style=\"margin:0 0 10px\">다 된 모습<br><div style=\"max-width:360px;border:1px solid #D1D5DB;border-radius:8px;overflow:hidden;background:#fff;font-size:13px;line-height:1.4;margin:6px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)\"><div style=\"display:flex;align-items:center;gap:6px;padding:5px 8px;background:#F3F4F6;border-bottom:1px solid #E6E6E6;color:#374151;font-weight:700\"><span style=\"width:8px;height:8px;border-radius:4px;background:#374151\"></span>다 된 모습 — 디자인 테스트 기록 (예시 숫자)</div><div style=\"display:grid;grid-template-columns:1.5fr 0.8fr 0.7fr 0.6fr 1.3fr;gap:3px 5px;padding:6px 8px;font-size:8px;line-height:1.3\"><span style=\"font-weight:700;color:#6B7280\">과업 · 화면</span><span style=\"font-weight:700;color:#6B7280\">걸린 시간</span><span style=\"font-weight:700;color:#6B7280\">헤맨 횟수</span><span style=\"font-weight:700;color:#6B7280\">화면 수</span><span style=\"font-weight:700;color:#6B7280\">한 말</span><span style=\"\">1 안 올린 반 찾아 올리기 · 예전</span><span style=\"\">55초 · 70초</span><span style=\"\">1 · 2</span><span style=\"\">5 · 6</span><span style=\"\">A: “어느 반이 안 했는지 몰라요”</span><span style=\"\">1 · 새 화면</span><span style=\"\">30초 · 35초</span><span style=\"\">0 · 0</span><span style=\"\">3 · 3</span><span style=\"\">-</span><span style=\"\">2 ○○반 오늘 시험 내용 찾기 · 예전</span><span style=\"\">40초 · 50초</span><span style=\"\">1 · 1</span><span style=\"\">4 · 4</span><span style=\"\">-</span><span style=\"\">2 · 새 화면</span><span style=\"\">15초 · 25초</span><span style=\"\">0 · 1</span><span style=\"\">2 · 3</span><span style=\"\">E: “내 반이 어디 있는지 찾았어요”</span></div></div><div style=\"font-size:12px;color:#6B7280;margin:-2px 0 6px\">숫자는 예시다. 두 분 값을 · 로 나눠 적고, 인터뷰 기록 탭 42행 아래 빈 줄에 같은 칸으로 적는다. 새 탭은 만들지 않는다</div></div></section><section class=\"sx sx-out\"><h4>결과물</h4><p>부탁한 시간 · 과업 메모 · 기록 칸</p></section><section class=\"sx sx-chk\"><h4>확인</h4><p>두 분 시간이 정해졌고, 기록 칸이 인터뷰 기록 탭에 있는가.</p></section><section class=\"sx sx-note\"><h4>참고</h4><p>1/1 형진 님: 선생님마다 시험을 직접 관리하게 되어 테스트 과업과 결과 확인 방법을 바꿨다. 1/1 밤 Figma 점검(1/6 전 고칠 것 3개 · 새 화면 링크)으로 고쳤다.</p></section>",
      "acceptance": "두 분 시간이 정해졌고, 기록 칸이 인터뷰 기록 탭에 있는가.",
      "recordSections": {
       "general": [

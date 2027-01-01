@@ -456,6 +456,7 @@ def apply(weeks):
     week8l(weeks)   # 1/1 밤 형진 님 일정 승인: 지원 4/26 · 늦어도 5/10. 1/4 개발자 먼저, CASE01 결과는 측정 뒤 1/25~1/31, 2/1 뒤 3주 늘림(CASE02 +2주 · CASE03 +1주)
     week8m(weeks)   # 1/1 밤 형진 님: 선생님마다 시험 직접 관리 → 1/6 과업 2개(예전 vs 새 화면) · 앱 기록 · 2주 뒤 묻기 · 예전 숫자와 바로 비교 금지
     week8n(weeks)   # 1/1 밤 형진 님 'CASE01 세부 일정대로': 1/2~1/31 대조(리뷰어 질문, U5 없앰, 기존 데이터 확인은 출시 전 1/9, 1/13 버린 안 문장 등)
+    week8o(weeks)   # 1/1 밤 Figma 점검: 1/6 전 고칠 것 3개 → 1/3 12:00, .fig 올리기 1/3 21:30, 새 화면 링크 1/4, 리허설 1/5
     for w in weeks:
         for d in w.days:
             if d.date >= '2026-11-24':
@@ -7205,3 +7206,31 @@ def week8n(weeks):
     sub(fb, '2/28 이후 보완 목록에 넣는다', '보완 목록에 넣는다(3/15 주부터 평일 첫 시간 ‘대표 사례 보완’에서 한다)'); done.append(fb)
     for b in done: b.note = ((getattr(b, 'note', '') or '') + ' ' + NOTE).strip()
     for d_ in ('2027-01-09', '2027-01-14'): D(d_).blocks.sort(key=lambda b: b.t)
+
+
+# ───────────── 1/1 밤 CASE01 Figma 점검: 1/6 전에 꼭 고칠 것 3개 (week8o) ─────────────
+def week8o(weeks):
+    D = lambda d: _day(weeks, d)
+    def get(d, t):
+        for b in D(d).blocks:
+            if b.t.startswith(t): return b
+        raise KeyError((d, t))
+    def sub(b, old, new):
+        assert any(isinstance(x, str) and old in x for x in b.steps), (b.title, old)
+        b.steps = tuple(x.replace(old, new) if isinstance(x, str) else x for x in b.steps)
+    b = _new('12:00-12:50', '제작', '1/6 전에 꼭 고칠 것 3개', [], (
+        '① status-badge 원본에서 올림 · 안 올림 글자가 서로 바뀐 것을 고치고, 시험 목록 카드에 배지를 넣는다. 올린 카드에 남은 재시험 글자와 시험 없음 버튼을 지운다(25분).\n'
+        '② 시험 목록-기본의 카드 세 개 반 이름과 학생 수를 서로 다르게 바꾼다(10분).\n'
+        '③ calendar-day에 selected Variant(선택된 모습)를 만들고 오늘 날짜 칸에 넣는다(15분).',
+        '다 된 모습\n그림:fix3_0103'),
+        out='고친 화면', chk='세 가지 모두 전후 그림처럼 됐는가.', why='1/6 테스트 과업 두 개가 시험 목록 화면에서 일어난다. 반 이름이 같거나 배지가 바뀌어 있으면 테스트 결과를 믿을 수 없다.', when_date='2027-01-03')
+    b.purpose_label = '목적'; b.place = '포트폴리오 › 사례 페이지 › 11 디자인 · 개발 전달'; b.no_out = True; b.guide = ''; b.bid = 'w8o01'
+    D('2027-01-03').blocks.append(b)
+    lc = get('2027-01-03', '21:30'); lc.t = '21:30-22:00'
+    lc.steps = (lc.steps[0] + '\n③ 지금 .fig를 채팅에 올린다. 이 파일로 새 화면 폰 링크를 만든다(10분).',) + tuple(lc.steps[1:])
+    ln = get('2027-01-04', '10:10')
+    sub(ln, '② 받은 링크 두 개(새 화면 · 예전 화면)를', '② 1/3 밤 올린 .fig로 만든 새 화면 링크와 예전 화면 링크를 받아')
+    pr = get('2027-01-05', '10:10')
+    sub(pr, '새 탭은 만들지 않는다(20분).', '새 탭은 만들지 않는다(20분).\n④ 리허설: 새 화면 링크와 예전 화면 링크로 과업 두 개를 내가 한 번씩 해 본다. 안 되는 곳은 채팅에 바로 알린다(10분).')
+    for x in (lc, ln, pr): x.note = ((getattr(x, 'note', '') or '') + ' 1/1 밤 Figma 점검(1/6 전 고칠 것 3개 · 새 화면 링크)으로 고쳤다.').strip()
+    D('2027-01-03').blocks.sort(key=lambda b: b.t)
