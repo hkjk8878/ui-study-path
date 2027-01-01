@@ -84,6 +84,16 @@ PH = {'A': 'foundation', 'B': 'case01', 'C': 'case02', 'D': 'case03', 'E': 'subm
 start = dt.date(2026, 11, 2)
 days = plan['days']
 assert days[7]['date'] == '2026-11-09'
+# 1/1 지원 4/26안: 24주 뒤로 주가 늘어나면 날짜 칸 · 주 칸을 붙인다
+while len(days) < (len(WEEKS) + 1) * 7:
+    _d = (dt.date.fromisoformat(days[-1]['date']) + dt.timedelta(days=1)).isoformat()
+    days.append({'date': _d, 'weekday': '', 'week': 0, 'phase': 'submission', 'title': '', 'blocks': []})
+while len(plan['weeks']) < len(WEEKS) + 1:
+    _w = copy.deepcopy(plan['weeks'][-1]); _n = _w['week'] + 1
+    _w.update({'week': _n, 'code': f'W{_n}', 'start': (dt.date.fromisoformat(_w['start']) + dt.timedelta(days=7)).isoformat(),
+               'end': (dt.date.fromisoformat(_w['end']) + dt.timedelta(days=7)).isoformat()})
+    plan['weeks'].append(_w)
+plan['meta']['end'] = days[-1]['date']
 for w in WEEKS:
     for di, d in enumerate(w.days):
         idx = (w.n-1)*7 + di
@@ -157,18 +167,20 @@ ph['foundation'].update({'label': 'Figma 집중 · ‘하루’', 'short': '컴�
 ph['case01'].update({'label': 'CASE01 · 학원 직원의 실제 업무 개선', 'short': '실제 조사 → 출시 → 전후 측정'})
 ph['case02'].update({'label': 'CASE02 · 콘텐츠·소비자 과업 개선', 'short': '경쟁 리뷰 → 앱·웹 UI → 동작 링크'})
 ph['case03'].update({'label': 'CASE03 · 상태 이해와 오류 복구 인터랙션', 'short': '모션 명세 → 동작 링크·영상 → 테스트', 'endWeek': 21, 'end': '2027-03-28'})
-ph['submission'].update({'label': '사이트·과제형 연습·지원', 'short': '포트폴리오 사이트 · 과제 · 이력서 · 지원', 'startWeek': 22, 'start': '2027-03-29'})
+ph['case02'].update({'endWeek': 19, 'end': '2027-03-14'})  # 1/1 지원 4/26안
+ph['case03'].update({'startWeek': 20, 'start': '2027-03-15', 'endWeek': 23, 'end': '2027-04-11'})
+ph['submission'].update({'label': '사이트·과제형 연습·지원', 'short': '포트폴리오 사이트 · 과제 · 이력서 · 지원', 'startWeek': 24, 'start': '2027-04-12', 'endWeek': len(WEEKS) + 1, 'end': plan['meta']['end']})
 
 plan['gates'] = [
  {'id': 'g1', 'date': '2026-11-29', 'title': '‘하루’ 기초 완료 + CASE01 준비', 'check': '컴포넌트·변수·문서화·전달 명세, 조사 계획·질문지·세션 일정'},
  {'id': 'g2', 'date': '2026-12-13', 'title': 'CASE01 문제 정의 확정', 'check': '인터뷰 3·관찰 2, 원문 카드, 기준선, 문제 정의·성공 기준'},
  {'id': 'g3', 'date': '2027-01-15', 'title': '학원 도구에 실제 출시', 'check': '전달 명세·검증표 통과·직원 안내·측정 시작'},
  {'id': 'g4', 'date': '2027-01-24', 'title': 'CASE01 1차 완료', 'check': '출시 후 측정·사례 페이지·7분 발표·외부 피드백'},
- {'id': 'g5', 'date': '2027-02-23', 'title': 'CASE02 동작 링크 배포', 'check': '찜·이어보기 상태 동작, 모바일 확인'},
- {'id': 'g6', 'date': '2027-03-07', 'title': 'CASE02 1차 완료', 'check': '사례 페이지·전달 명세·두 사례 연속 발표'},
- {'id': 'g7', 'date': '2027-03-28', 'title': 'CASE03 완료', 'check': '모션 명세·동작 링크·시연 영상·테스트·사례 페이지'},
- {'id': 'g8', 'date': '2027-04-04', 'title': '포트폴리오 사이트·PDF판', 'check': '배포·외부 리뷰 2명 반영·기기별 확인'},
- {'id': 'g9', 'date': '2027-04-13', 'title': '지원 시작', 'check': '과제형 연습·이력서·모의 면접·공고별 맞춤 지원'}]
+ {'id': 'g5', 'date': '2027-03-02', 'title': 'CASE02 동작 링크 배포', 'check': '찜·이어보기 상태 동작, 모바일 확인'},
+ {'id': 'g6', 'date': '2027-03-14', 'title': 'CASE02 1차 완료', 'check': '사례 페이지·전달 명세·두 사례 연속 발표'},
+ {'id': 'g7', 'date': '2027-04-11', 'title': 'CASE03 완료', 'check': '모션 명세·동작 링크·시연 영상·테스트·사례 페이지'},
+ {'id': 'g8', 'date': '2027-04-18', 'title': '포트폴리오 사이트·PDF판', 'check': '배포·외부 리뷰 2명 반영·기기별 확인'},
+ {'id': 'g9', 'date': '2027-04-26', 'title': '지원 시작 (늦어도 5/10)', 'check': '과제형 연습·이력서·모의 면접·공고별 맞춤 지원'}]
 
 plan['deliverables'] = {
  'foundation': [{'title': '‘하루’ 컴포넌트·Variants·상호작용', 'week': 2}, {'title': '변수 3층 구조·텍스트 스타일·기초 문서', 'week': 3}, {'title': '사용 규칙·모션 2개·개발 전달 명세', 'week': 4}, {'title': 'CASE01 조사 계획·질문지 v2·세션 일정', 'week': 4}],
@@ -202,6 +214,7 @@ plan['researchCheckedAt'] = '2026-11-08'
 
 pay['plan'] = plan
 pay['js'] = forms_patch(js_patch(pay['js']))
+pay['js'] = pay['js'].replace('plan.days.length!==168', 'plan.days.length<168').replace('Math.min(24,', 'Math.min(plan.weeks.length,')
 css = pay['css']
 mk = '/* READABILITY-OVERRIDE'
 if mk in css: css = css[:css.index(mk)].rstrip('\n')
